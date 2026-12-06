@@ -1,0 +1,9 @@
+# Microdata and intermediate files are not part of the repository; see README.md.
+*.rds
+*.sav
+*.dta
+*.sas7bdat
+*.dat
+qc_analysis_file/qc_data/*
+!qc_analysis_file/qc_data/.gitkeep
+output/

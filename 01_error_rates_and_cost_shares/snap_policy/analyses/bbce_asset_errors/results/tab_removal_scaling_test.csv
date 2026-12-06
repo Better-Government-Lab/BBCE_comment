@@ -1,0 +1,4 @@
+"sample","state_years","states","slope","slope_se","slope_if_proportional","elasticity","elasticity_se","state_years_with_resource_error"
+"FY2002-2014, share of variances",357,42,0.0273,0.0045,0.0294,0.71,0.1,310
+"FY2019, FY2022, FY2023",28,11,0.0226,0.007,0.0828,0.3,0.19,25
+"FY2019, FY2022, FY2023 without Alaska",25,10,0.0609,0.0391,0.1091,0.59,0.26,22

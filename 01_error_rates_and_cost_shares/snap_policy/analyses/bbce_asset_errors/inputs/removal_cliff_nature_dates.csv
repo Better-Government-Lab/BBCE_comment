@@ -1,0 +1,36 @@
+table,side,kind,cases,benefits_pct_of_all,share_of_group_benefits,already_error_pct,points
+cliff by nature,agency,all income from the source known but not included,60,0.233,9.443,78.431,0.05
+cliff by nature,client,unreported source of income,312,0.846,34.307,85.876,0.119
+cliff by nature,client,went from unemployed to employed,62,0.214,8.686,91.949,0.017
+cliff by nature,leans agency,more income from a known source than budgeted,169,0.515,20.873,73.258,0.138
+cliff by nature,none,no error counted now,158,0.148,5.998,0,0.148
+cliff by nature,other,other natures,172,0.51,20.692,73.999,0.133
+no error now,,"median recorded difference, dollars",,,,,34
+no error now,,"largest recorded difference, dollars",,,,,56
+no error now,,"median verified gross income, percent of poverty",,,,,135.479
+when,all other households,after it,925,,,,36.377
+when,all other households,before the month of the most recent certification action,345,,,,14.326
+when,all other households,date unknown,8,,,,0.437
+when,all other households,in that month,1172,,,,48.86
+when,cliff,after it,420,,,,51.309
+when,cliff,before the month of the most recent certification action,69,,,,10.141
+when,cliff,date unknown,3,,,,0.29
+when,cliff,in that month,283,,,,38.26
+when,leave on income,after it,105,,,,51.059
+when,leave on income,before the month of the most recent certification action,26,,,,7.538
+when,leave on income,date unknown,1,,,,0.714
+when,leave on income,in that month,108,,,,40.69
+about,all other households,deductions,997,,,,31.492
+about,all other households,earned income,697,,,,34.383
+about,all other households,non-financial rules,222,,,,11.366
+about,all other households,other,18,,,,0.454
+about,all other households,unearned income,516,,,,22.305
+about,cliff,deductions,41,,,,4.275
+about,cliff,earned income,561,,,,73.876
+about,cliff,non-financial rules,44,,,,5.125
+about,cliff,unearned income,129,,,,16.725
+about,leave on income,deductions,52,,,,15.611
+about,leave on income,earned income,122,,,,52.781
+about,leave on income,non-financial rules,34,,,,22.034
+about,leave on income,other,1,,,,0.111
+about,leave on income,unearned income,31,,,,9.463

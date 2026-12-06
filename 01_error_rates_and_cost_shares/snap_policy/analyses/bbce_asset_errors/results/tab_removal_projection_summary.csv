@@ -1,0 +1,6 @@
+"group","states","file_cases","file_benefits_billions","error_rate_fy2024","overpayment_rate_fy2024","error_rate_fy2025","resource_share_now","resource_now","asset_errors_constant_share","asset_errors_flat","asset_errors","asset_errors_low","asset_errors_high","asset_errors_mississippi","caseload","change","change_low","change_high","file_error_rate_now","file_error_rate_after","file_share_of_benefits"
+"All BBCE states",41,34099,79.2,11.02,9.32,10.69,0.56,0.05,0.86,1,0.93,0.53,1.68,2.07,-0.02,0.91,0.51,1.66,7.39,8.3,93.44
+"BBCE, no asset test",37,30442,70.8,11.34,9.72,10.88,0.47,0.05,0.89,1,0.94,0.55,1.74,2.14,-0.04,0.91,0.52,1.7,7.6,8.5,93.31
+"BBCE, state asset limit",4,3657,8.4,8.28,5.92,9.12,1.39,0.1,0.58,0.95,0.76,0.34,1.2,1.48,0.12,0.89,0.46,1.32,5.68,6.56,94.55
+"No BBCE",8,6398,5.1,9.16,7.97,8.61,9.16,0.87,0,0,0,0,0,0,0,0,0,0,4.08,4.08,97.35
+"All states",49,40497,84.3,10.9,9.24,10.57,1.09,0.1,0.8,0.94,0.87,0.5,1.58,1.94,-0.02,0.85,0.48,1.56,7.19,8.04,93.68

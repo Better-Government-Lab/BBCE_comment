@@ -1,0 +1,62 @@
+SNAP units formed: 144.4M (households 130.8M). Units with a member reporting SNAP: 15.1M; of those simulated eligible: 11.6M (77%).
+Simulated eligible units: 38.8M, people 65.7M. Reporting 11.6M, not reporting 27.2M.
+
+Selected participants: 18.2M units (QC 18.6M), 35.4M people. Did not report SNAP: 59% of selected units. Mean probability: reporters 0.64, non-reporters 0.40.
+Selected against QC, percent difference (the model's own national figures in the working paper are in brackets where given):
+   size 1 -0%; size 2 -5%; size 3 -18% [-21]; size 4 -4% [-12]; size 5 +11%; size 6 +17% 
+   ne 0 -5%; ne 1 +2%; ne 2 +6% 
+   k04 0 +1%; k04 1 -15% [-18]; k04 2 -28% [-30]; k04 3 +3% 
+   k517 0 +1%; k517 1 -4%; k517 2 -18% [-17] 
+   dis FALSE -3%; dis TRUE +0% 
+   nc FALSE -3%; nc TRUE +5% [+14] 
+   br 1-20 +26%; br 21-40 -2%; br 41-60 -7%; br 61-80 -21% [-13]; br 81-99 -21% [-28]; br max -1% 
+   gp 0-50 -3%; gp 101-130 +4% [-3]; gp 131+ +15%; gp 51-100 -6% 
+   ep 0 -3%; ep 1-50 -6%; ep 101+ +3%; ep 51-100 -2% 
+   ssi FALSE -1%; ssi TRUE -6% [-5] 
+   tanf FALSE -1%; tanf TRUE -31% 
+   sh FALSE -9%; sh TRUE +0% 
+
+Equation sample (BBCE states, passes federal income tests, not pure PA): eligible 24.4M (reporting 6.6M), selected 12.0M, 66% of selected did not report SNAP.
+Over the federal limit: reporting units 6.6%, non-reporting eligible units 30.1%, selected sample 21.0%.
+Scenario B check: of selected over-limit units, 25% hold under $5,000 (USDA: 25%). Reporters only: 35%.
+
+== Applied to FY2023 QC. USDA: hh 11.5, pers 12.9, ben 14.3, children 13.3, elderly 10.7, disabled 3.7, earnings 14.0, nochild 10.6, avg_ben 411
+                                     model    hh  pers   ben children elderly disabled earnings nochild avg_ben abs_err
+                                    <char> <num> <num> <num>    <num>   <num>    <num>    <num>   <num>   <num>   <num>
+1:     Rebuilt model: documented selection  12.9  13.6  15.0     12.8    13.6      3.5     14.5    13.0     385    1.16
+2:     Rebuilt eligibility, reporters only   4.1   4.7   5.3      4.4     3.5      1.6      5.1     3.8     431    7.30
+3: Rebuilt eligibility, all eligible units  13.1  14.0  15.2     13.5    14.3      3.4     14.0    12.9     387    1.24
+4:  Rebuilt eligibility, 40% non-reporters   9.2   9.7  10.6      8.7    10.0      2.4     10.1     9.5     381    2.61
+5:  Rebuilt eligibility, 50% non-reporters  10.4  10.9  11.9     10.0    11.4      2.7     11.2    10.6     381    1.67
+6:  Rebuilt eligibility, 60% non-reporters  11.5  12.2  13.3     11.4    12.7      3.0     12.4    11.6     383    1.12
+
+== Same selected sample, different equations (USDA: hh 11.5, pers 12.9, ben 14.3, children 13.3, elderly 10.7, disabled 3.7, earnings 14.0, nochild 10.6, avg_ben 411)
+                                                                                     equation    hh  pers   ben children elderly disabled earnings nochild avg_ben abs_err
+                                                                                       <char> <num> <num> <num>    <num>   <num>    <num>    <num>   <num>   <num>   <num>
+1: ours: size, children, elderly, disabled, earnings, Social Security, SSI, TANF, income band  12.9  13.6  15.0     12.8    13.6      3.5     14.5    13.0     385    1.16
+2:                                                                    without Social Security  13.0  13.6  15.0     12.9    13.5      3.4     14.6    13.0     383    1.17
+3:                                                        without elderly and Social Security  13.1  13.7  15.1     12.9    14.5      3.4     14.7    13.2     381    1.38
+4:                                                           size, earnings, income band only  13.4  13.9  15.2     15.7    12.3      9.8     15.8    12.2     377    2.17
+5:                                                                           income band only  13.3  14.6  15.8     16.0    11.9      9.8     15.8    11.8     395    2.25
+6:                                                           ours plus elderly by income band  12.9  13.6  15.0     12.9    13.5      3.4     14.6    12.9     385    1.16
+7:                                                           no predictors (one rate for all)  13.4  14.4  15.9     15.6    11.6      9.4     14.4    12.3     393    2.01
+
+Louisiana and Virginia (USDA household totals 8.7 and 11.3, nearly all resources): rebuilt Louisiana 15.5; Virginia 14.1 
+42 BBCE states: correlation of USDA total with ours (FY2019 income + rebuilt assets) 0.62; of implied assets 0.27; mean USDA minus ours -0.7
+
+== Bootstrap (100 draws of eligible units), 95% range
+        hh nonrep_all nonrep_eq
+2.5%  11.8       58.2      65.0
+50%   12.9       59.4      66.5
+97.5% 14.2       60.9      68.1
+
+Elderly units in the equation sample: share of selected weight, percent not reporting, percent over the limit, by benefit as a percent of the maximum
+       br share nonrep  over over_rpt
+   <char> <num>  <num> <num>    <num>
+1:   1-20  22.4     73  18.5      7.0
+2:  21-40  14.6     72  28.9      4.1
+3:  41-60  16.2     61  22.8     10.6
+4:  61-80  15.2     61  22.0      1.5
+5:  81-99  11.1     72  25.1      8.8
+6:    max  20.5     76  30.0      6.4
+SUMMARY ssfix+medfull+national | hh 12.9 pers 13.6 ben 15.0 child 12.8 eld 13.6 dis 3.5 earn 14.5 nochild 13.0 avg 385 | nonrep 59% eq 66% | br1-20 +26% gp131 +15% | scenB 25% | LA 15.5 VA 14.1

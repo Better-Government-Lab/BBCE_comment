@@ -1,0 +1,14 @@
+      dec       regime units  wt_m exposed inc_ok_exposed
+    <int>       <char> <int> <num>   <int>          <int>
+ 1:  2019 BBCE no test  1918 11.36    1431            987
+ 2:  2019      No BBCE   321  1.87     239            188
+ 3:  2019   State test   372  2.01     278            219
+ 4:  2022 BBCE no test  1822 14.03    1387            885
+ 5:  2022      No BBCE   192  1.32     154            113
+ 6:  2022   State test   334  2.52     254            167
+ 7:  2023 BBCE no test  1616 13.64    1241            807
+ 8:  2023      No BBCE   143  1.23     106             82
+ 9:  2023   State test   205  1.47     163            105
+10:  2024 BBCE no test  1585 15.01    1230            776
+11:  2024      No BBCE   118  1.18      86             67
+12:  2024   State test   177  1.61     142             98

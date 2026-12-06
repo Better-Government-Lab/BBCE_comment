@@ -1,0 +1,6 @@
+"fiscal_year","group","public_file_states","file_states","public_file_cases","file_cases","cases_left_out_pct","benefits_left_out_pct","public_file_error_rate","file_error_rate","left_out_error_rate"
+2019,"All states",53,49,43258,39239,9.3,8.3,5.24,5.17,6.07
+2022,"All states",53,49,41391,37680,9,7.9,6.56,6.46,7.69
+2023,"All states",53,49,43776,40070,8.5,7.2,6.72,6.59,8.4
+2024,"All states",53,49,44891,40497,9.8,7.7,7.21,7.19,7.5
+2024,"BBCE states",44,41,37576,34099,9.3,7.8,7.41,7.39,7.59

@@ -1,0 +1,1114 @@
+fiscal_year,state,fips,payment_error_rate,overpayment_rate,underpayment_rate,error_rate_source,resource_share_all,resource_share_over,resource_share_under,share_basis,resource_pp_all,resource_pp_over,resource_pp_under,bbce_months,bbce_no_asset_test_months,bbce_asset_test,bbce_asset_limit,bbce_source
+2002,Alabama,1,8.74,7.57,1.16,annual_report_table_3,3.47,4.44,0,variance_count,0.303,0.336,0,0,0,federal,,bbce_limits_by_state_month
+2002,Alaska,2,10.99,8.23,2.76,annual_report_table_3,2.9,4.35,0,variance_count,0.319,0.358,0,0,0,federal,,bbce_limits_by_state_month
+2002,Arizona,4,5.27,3.86,1.41,annual_report_table_3,3.09,4.76,0,variance_count,0.163,0.184,0,0,0,federal,,bbce_limits_by_state_month
+2002,Arkansas,5,4.29,3.53,0.75,annual_report_table_3,5.41,7.14,0,variance_count,0.232,0.252,0,0,0,federal,,bbce_limits_by_state_month
+2002,California,6,14.84,10.15,4.69,annual_report_table_3,1.11,1.69,0,variance_count,0.165,0.172,0,0,0,federal,,bbce_limits_by_state_month
+2002,Colorado,8,9.66,7.23,2.43,annual_report_table_3,1.87,2.66,0,variance_count,0.181,0.192,0,0,0,federal,,bbce_limits_by_state_month
+2002,Connecticut,9,11.7,8.74,2.96,annual_report_table_3,2.28,3.32,0,variance_count,0.267,0.29,0,0,0,federal,,bbce_limits_by_state_month
+2002,Delaware,10,8.46,5.23,3.24,annual_report_table_3,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2002,District of Columbia,11,8.75,6.62,2.14,annual_report_table_3,0.9,1.37,0,variance_count,0.079,0.091,0,0,0,federal,,bbce_limits_by_state_month
+2002,Florida,12,9.61,7.42,2.19,annual_report_table_3,5.28,7.14,0,variance_count,0.507,0.53,0,0,0,federal,,bbce_limits_by_state_month
+2002,Georgia,13,6.73,5.59,1.14,annual_report_table_3,0.64,0.83,0,variance_count,0.043,0.046,0,0,0,federal,,bbce_limits_by_state_month
+2002,Guam,66,6.05,4.14,1.91,annual_report_table_3,8.75,7.25,9.89,variance_count,0.529,0.3,0.189,0,0,federal,,bbce_asset_csv
+2002,Hawaii,15,5.03,3.67,1.36,annual_report_table_3,3.42,5.88,0,variance_count,0.172,0.216,0,0,0,federal,,bbce_limits_by_state_month
+2002,Idaho,16,9.04,5.66,3.39,annual_report_table_3,3.45,5.56,0,variance_count,0.312,0.315,0,0,0,federal,,bbce_limits_by_state_month
+2002,Illinois,17,8.75,7.32,1.42,annual_report_table_3,0.78,1.05,0,variance_count,0.068,0.077,0,0,0,federal,,bbce_limits_by_state_month
+2002,Indiana,18,8.31,5.9,2.4,annual_report_table_3,2.16,3.45,0,variance_count,0.179,0.204,0,0,0,federal,,bbce_limits_by_state_month
+2002,Iowa,19,6.44,4.79,1.65,annual_report_table_3,2.15,3.03,0,variance_count,0.138,0.145,0,0,0,federal,,bbce_limits_by_state_month
+2002,Kansas,20,11.7,8.95,2.75,annual_report_table_3,2.59,3.85,0,variance_count,0.303,0.345,0,0,0,federal,,bbce_limits_by_state_month
+2002,Kentucky,21,7.71,6.27,1.44,annual_report_table_3,2.47,3.36,0,variance_count,0.19,0.211,0,0,0,federal,,bbce_limits_by_state_month
+2002,Louisiana,22,5.78,3.88,1.9,annual_report_table_3,1.54,2.72,0,variance_count,0.089,0.106,0,0,0,federal,,bbce_limits_by_state_month
+2002,Maine,23,6.26,4.19,2.07,annual_report_table_3,2.31,3.23,0,variance_count,0.145,0.135,0,12,12,none,,bbce_limits_by_state_month
+2002,Maryland,24,8.8,6.05,2.75,annual_report_table_3,1.79,2.72,0,variance_count,0.158,0.165,0,12,12,none,,bbce_limits_by_state_month
+2002,Massachusetts,25,8.4,6.28,2.11,annual_report_table_3,0,0,0,variance_count,0,0,0,11,11,mixed,,bbce_limits_by_state_month
+2002,Michigan,26,14.1,9.54,4.56,annual_report_table_3,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2002,Minnesota,27,5.73,4.51,1.22,annual_report_table_3,3.19,4.43,0,variance_count,0.183,0.2,0,0,0,federal,,bbce_limits_by_state_month
+2002,Mississippi,28,4.39,3.5,0.89,annual_report_table_3,5.68,7.46,0,variance_count,0.249,0.261,0,0,0,federal,,bbce_limits_by_state_month
+2002,Missouri,29,9.77,7.88,1.89,annual_report_table_3,5.24,7.19,0,variance_count,0.512,0.567,0,0,0,federal,,bbce_limits_by_state_month
+2002,Montana,30,8.18,6.53,1.64,annual_report_table_3,5.48,7.84,0,variance_count,0.448,0.512,0,0,0,federal,,bbce_limits_by_state_month
+2002,Nebraska,31,7.02,5.2,1.82,annual_report_table_3,4.11,6.44,0,variance_count,0.289,0.335,0,0,0,federal,,bbce_limits_by_state_month
+2002,Nevada,32,6.41,5.49,0.92,annual_report_table_3,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2002,New Hampshire,33,12.03,10.56,1.46,annual_report_table_3,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2002,New Jersey,34,4.08,3.2,0.87,annual_report_table_3,0.93,1.27,0,variance_count,0.038,0.041,0,0,0,federal,,bbce_limits_by_state_month
+2002,New Mexico,35,6.71,5.54,1.17,annual_report_table_3,2.22,2.86,0,variance_count,0.149,0.158,0,0,0,federal,,bbce_limits_by_state_month
+2002,New York,36,7.75,5.33,2.41,annual_report_table_3,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2002,North Carolina,37,4.7,3.59,1.11,annual_report_table_3,1.66,2.26,0,variance_count,0.078,0.081,0,0,0,federal,,bbce_limits_by_state_month
+2002,North Dakota,38,6.14,3.99,2.14,annual_report_table_3,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2002,Ohio,39,6.5,4.51,1.99,annual_report_table_3,1.14,1.63,0,variance_count,0.074,0.074,0,0,0,federal,,bbce_limits_by_state_month
+2002,Oklahoma,40,7.94,6.1,1.84,annual_report_table_3,1.66,2.33,0,variance_count,0.132,0.142,0,0,0,federal,,bbce_limits_by_state_month
+2002,Oregon,41,11.07,8.4,2.66,annual_report_table_3,0.97,1.36,0,variance_count,0.107,0.114,0,12,12,none,,bbce_limits_by_state_month
+2002,Pennsylvania,42,9.49,7.54,1.95,annual_report_table_3,0.36,0.5,0,variance_count,0.034,0.038,0,0,0,federal,,bbce_limits_by_state_month
+2002,Rhode Island,44,10.21,7.58,2.63,annual_report_table_3,2.17,3.37,0,variance_count,0.222,0.255,0,0,0,federal,,bbce_limits_by_state_month
+2002,South Carolina,45,4.4,4.18,0.23,annual_report_table_3,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2002,South Dakota,46,2.12,1.73,0.39,annual_report_table_3,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2002,Tennessee,47,7.02,6.06,0.97,annual_report_table_3,4,4.93,0,variance_count,0.281,0.299,0,0,0,federal,,bbce_limits_by_state_month
+2002,Texas,48,4.85,3.47,1.38,annual_report_table_3,0.63,0.86,0,variance_count,0.031,0.03,0,12,0,raised,5000,bbce_limits_by_state_month
+2002,Utah,49,6.6,4.88,1.72,annual_report_table_3,0.95,1.23,0,variance_count,0.063,0.06,0,0,0,federal,,bbce_limits_by_state_month
+2002,Vermont,50,7.68,6.83,0.85,annual_report_table_3,3.51,4.17,0,variance_count,0.27,0.285,0,0,0,federal,,bbce_limits_by_state_month
+2002,Virgin Islands,78,5.72,4.16,1.55,annual_report_table_3,8.06,12.82,0,variance_count,0.461,0.533,0,0,0,federal,,bbce_asset_csv
+2002,Virginia,51,6.74,4.82,1.92,annual_report_table_3,2.23,3.51,0,variance_count,0.15,0.169,0,0,0,federal,,bbce_limits_by_state_month
+2002,Washington,53,8.16,5.96,2.2,annual_report_table_3,0.74,1.12,0,variance_count,0.06,0.067,0,0,0,federal,,bbce_limits_by_state_month
+2002,West Virginia,54,7.13,5.47,1.66,annual_report_table_3,3.82,5.45,0,variance_count,0.272,0.298,0,0,0,federal,,bbce_limits_by_state_month
+2002,Wisconsin,55,12.69,9.19,3.49,annual_report_table_3,1.17,1.65,0,variance_count,0.148,0.152,0,0,0,federal,,bbce_limits_by_state_month
+2002,Wyoming,56,3.29,2.84,0.45,annual_report_table_3,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2003,Alabama,1,8.02,6.87,1.14,payment_error_rate_sheet,8.18,10.66,0,variance_count,0.656,0.732,0,0,0,federal,,bbce_limits_by_state_month
+2003,Alaska,2,13.88,10.84,3.04,payment_error_rate_sheet,2.94,4.35,0,variance_count,0.408,0.472,0,0,0,federal,,bbce_limits_by_state_month
+2003,Arizona,4,5.83,4.71,1.13,payment_error_rate_sheet,3.57,5,0,variance_count,0.208,0.236,0,0,0,federal,,bbce_limits_by_state_month
+2003,Arkansas,5,4.02,3.52,0.5,payment_error_rate_sheet,2.63,3.57,0,variance_count,0.106,0.126,0,0,0,federal,,bbce_limits_by_state_month
+2003,California,6,7.96,5.71,2.25,payment_error_rate_sheet,2.68,4.26,0,variance_count,0.213,0.243,0,0,0,federal,,bbce_limits_by_state_month
+2003,Colorado,8,7.4,6.08,1.32,payment_error_rate_sheet,1.24,1.76,0,variance_count,0.092,0.107,0,0,0,federal,,bbce_limits_by_state_month
+2003,Connecticut,9,8.77,7.02,1.75,payment_error_rate_sheet,1.48,2.04,0,variance_count,0.13,0.143,0,0,0,federal,,bbce_limits_by_state_month
+2003,Delaware,10,5.38,4.07,1.31,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,District of Columbia,11,8.97,7.08,1.89,payment_error_rate_sheet,1,1.41,0,variance_count,0.09,0.1,0,0,0,federal,,bbce_limits_by_state_month
+2003,Florida,12,7.93,5.5,2.5,payment_error_rate_sheet,0.99,1.79,0,variance_count,0.079,0.098,0,0,0,federal,,bbce_limits_by_state_month
+2003,Georgia,13,5.15,4,1.16,payment_error_rate_sheet,1.49,1.94,0,variance_count,0.077,0.078,0,0,0,federal,,bbce_limits_by_state_month
+2003,Guam,66,7.04,4.64,2.4,payment_error_rate_sheet,12.2,13.51,11.11,variance_count,0.859,0.627,0.267,0,0,federal,,bbce_asset_csv
+2003,Hawaii,15,4.78,3.45,1.33,payment_error_rate_sheet,1.94,3.03,0,variance_count,0.093,0.105,0,0,0,federal,,bbce_limits_by_state_month
+2003,Idaho,16,11.31,7.9,3.41,payment_error_rate_sheet,3.98,6.67,0,variance_count,0.45,0.527,0,0,0,federal,,bbce_limits_by_state_month
+2003,Illinois,17,4.87,4.1,0.77,payment_error_rate_sheet,0.84,1.17,0,variance_count,0.041,0.048,0,0,0,federal,,bbce_limits_by_state_month
+2003,Indiana,18,10,7.94,2.06,payment_error_rate_sheet,2.11,3.06,0,variance_count,0.211,0.243,0,0,0,federal,,bbce_limits_by_state_month
+2003,Iowa,19,5.23,4.13,1.1,payment_error_rate_sheet,2.48,3.36,0,variance_count,0.13,0.139,0,0,0,federal,,bbce_limits_by_state_month
+2003,Kansas,20,10.45,8.04,2.41,payment_error_rate_sheet,2.21,3.41,0,variance_count,0.231,0.274,0,0,0,federal,,bbce_limits_by_state_month
+2003,Kentucky,21,6.32,5.1,1.22,payment_error_rate_sheet,3.69,5.41,0,variance_count,0.233,0.276,0,0,0,federal,,bbce_limits_by_state_month
+2003,Louisiana,22,5.79,4.41,1.38,payment_error_rate_sheet,2.53,3.65,0,variance_count,0.146,0.161,0,0,0,federal,,bbce_limits_by_state_month
+2003,Maine,23,13.29,10.16,3.13,payment_error_rate_sheet,1.65,2.31,0,variance_count,0.219,0.235,0,12,12,none,,bbce_limits_by_state_month
+2003,Maryland,24,7.23,5.12,2.11,payment_error_rate_sheet,1.4,2.15,0,variance_count,0.101,0.11,0,12,12,none,,bbce_limits_by_state_month
+2003,Massachusetts,25,4.99,3.57,1.42,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,Michigan,26,11.1,8.25,2.85,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,Minnesota,27,7.96,5.99,1.98,payment_error_rate_sheet,1.89,2.8,0,variance_count,0.15,0.168,0,0,0,federal,,bbce_limits_by_state_month
+2003,Mississippi,28,4.07,3.07,1,payment_error_rate_sheet,5.68,9.09,0,variance_count,0.231,0.279,0,0,0,federal,,bbce_limits_by_state_month
+2003,Missouri,29,6.75,5.37,1.38,payment_error_rate_sheet,4.73,6.35,0,variance_count,0.319,0.341,0,0,0,federal,,bbce_limits_by_state_month
+2003,Montana,30,5.78,4.92,0.86,payment_error_rate_sheet,3.45,4.41,0,variance_count,0.199,0.217,0,0,0,federal,,bbce_limits_by_state_month
+2003,Nebraska,31,7.24,5.67,1.57,payment_error_rate_sheet,4.39,6.02,0,variance_count,0.318,0.341,0,0,0,federal,,bbce_limits_by_state_month
+2003,Nevada,32,8.25,6.46,1.79,payment_error_rate_sheet,3.81,5.56,0,variance_count,0.314,0.359,0,0,0,federal,,bbce_limits_by_state_month
+2003,New Hampshire,33,7.52,6.27,1.25,payment_error_rate_sheet,6.9,9.3,0,variance_count,0.519,0.583,0,0,0,federal,,bbce_limits_by_state_month
+2003,New Jersey,34,2.43,1.83,0.6,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2003,New Mexico,35,6.16,4.86,1.3,payment_error_rate_sheet,3.71,4.98,0,variance_count,0.229,0.242,0,0,0,federal,,bbce_limits_by_state_month
+2003,New York,36,5.88,3.67,2.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2003,North Carolina,37,4.94,3.94,1,payment_error_rate_sheet,2.68,3.9,0,variance_count,0.132,0.154,0,0,0,federal,,bbce_limits_by_state_month
+2003,North Dakota,38,4.85,3.8,1.04,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,Ohio,39,6.61,5.09,1.52,payment_error_rate_sheet,1.09,1.54,0,variance_count,0.072,0.078,0,0,0,federal,,bbce_limits_by_state_month
+2003,Oklahoma,40,8.98,7.83,1.15,payment_error_rate_sheet,4.47,5.58,0,variance_count,0.401,0.437,0,0,0,federal,,bbce_limits_by_state_month
+2003,Oregon,41,13,10.7,2.3,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,Pennsylvania,42,8.21,6.24,1.97,payment_error_rate_sheet,1.98,2.78,0,variance_count,0.163,0.173,0,0,0,federal,,bbce_limits_by_state_month
+2003,Rhode Island,44,8.94,7.04,1.9,payment_error_rate_sheet,3.25,5.13,0,variance_count,0.291,0.361,0,0,0,federal,,bbce_limits_by_state_month
+2003,South Carolina,45,4.94,4.22,0.71,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2003,South Dakota,46,1.16,0.9,0.25,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2003,Tennessee,47,7.2,6.13,1.07,payment_error_rate_sheet,5.73,6.69,0,variance_count,0.413,0.41,0,0,0,federal,,bbce_limits_by_state_month
+2003,Texas,48,3.29,2.23,1.06,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2003,Utah,49,5,3.4,1.6,payment_error_rate_sheet,2.02,3.08,0,variance_count,0.101,0.105,0,0,0,federal,,bbce_limits_by_state_month
+2003,Vermont,50,8.52,6.99,1.53,payment_error_rate_sheet,6.25,7.84,0,variance_count,0.532,0.548,0,0,0,federal,,bbce_limits_by_state_month
+2003,Virgin Islands,78,6.88,5.87,1,payment_error_rate_sheet,17.65,23.68,0,variance_count,1.214,1.39,0,0,0,federal,,bbce_asset_csv
+2003,Virginia,51,5.46,4.13,1.33,payment_error_rate_sheet,2.8,4.04,0,variance_count,0.153,0.167,0,0,0,federal,,bbce_limits_by_state_month
+2003,Washington,53,6.28,5.02,1.26,payment_error_rate_sheet,1,1.41,0,variance_count,0.063,0.071,0,0,0,federal,,bbce_limits_by_state_month
+2003,West Virginia,54,6.21,4.8,1.42,payment_error_rate_sheet,5.26,6.54,0,variance_count,0.327,0.314,0,0,0,federal,,bbce_limits_by_state_month
+2003,Wisconsin,55,9.32,6.78,2.54,payment_error_rate_sheet,1.88,2.7,0,variance_count,0.175,0.183,0,0,0,federal,,bbce_limits_by_state_month
+2003,Wyoming,56,4.23,3.03,1.2,payment_error_rate_sheet,9.68,15,0,variance_count,0.409,0.454,0,0,0,federal,,bbce_limits_by_state_month
+2004,Alabama,1,8,7.02,0.98,payment_error_rate_sheet,6.11,7.55,0,variance_count,0.489,0.53,0,0,0,federal,,bbce_limits_by_state_month
+2004,Alaska,2,6.96,4.98,1.98,payment_error_rate_sheet,1.49,2.17,0,variance_count,0.104,0.108,0,0,0,federal,,bbce_limits_by_state_month
+2004,Arizona,4,6.54,5.12,1.42,payment_error_rate_sheet,6.59,9.31,0,variance_count,0.431,0.477,0,0,0,federal,,bbce_limits_by_state_month
+2004,Arkansas,5,5.34,4.07,1.26,payment_error_rate_sheet,0.72,0.99,0,variance_count,0.038,0.04,0,0,0,federal,,bbce_limits_by_state_month
+2004,California,6,6.32,4.73,1.6,payment_error_rate_sheet,0.82,1.23,0,variance_count,0.052,0.058,0,0,0,federal,,bbce_limits_by_state_month
+2004,Colorado,8,2.93,2.33,0.6,payment_error_rate_sheet,0.88,1.32,0,variance_count,0.026,0.031,0,0,0,federal,,bbce_limits_by_state_month
+2004,Connecticut,9,4.94,3.62,1.32,payment_error_rate_sheet,0.87,1.35,0,variance_count,0.043,0.049,0,0,0,federal,,bbce_limits_by_state_month
+2004,Delaware,10,6.24,4.29,1.95,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2004,District of Columbia,11,5.65,4.75,0.9,payment_error_rate_sheet,2.35,1.61,4.35,variance_count,0.133,0.076,0.039,0,0,federal,,bbce_limits_by_state_month
+2004,Florida,12,6.16,5.24,0.92,payment_error_rate_sheet,4.38,5.57,0,variance_count,0.27,0.292,0,0,0,federal,,bbce_limits_by_state_month
+2004,Georgia,13,6.21,5.26,0.95,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2004,Guam,66,6.61,3.81,2.8,payment_error_rate_sheet,11.52,13.68,8.57,variance_count,0.761,0.521,0.24,0,0,federal,,bbce_asset_csv
+2004,Hawaii,15,4.35,3.45,0.9,payment_error_rate_sheet,4.4,6.67,0,variance_count,0.191,0.23,0,0,0,federal,,bbce_limits_by_state_month
+2004,Idaho,16,9.05,6.13,2.92,payment_error_rate_sheet,2.44,4.17,0,variance_count,0.221,0.256,0,0,0,federal,,bbce_limits_by_state_month
+2004,Illinois,17,5.61,4.66,0.95,payment_error_rate_sheet,0.71,0.92,0,variance_count,0.04,0.043,0,0,0,federal,,bbce_limits_by_state_month
+2004,Indiana,18,5.84,4.35,1.48,payment_error_rate_sheet,2.2,3.74,0,variance_count,0.128,0.163,0,0,0,federal,,bbce_limits_by_state_month
+2004,Iowa,19,6.19,4.98,1.2,payment_error_rate_sheet,1.94,2.54,0,variance_count,0.12,0.126,0,0,0,federal,,bbce_limits_by_state_month
+2004,Kansas,20,5.11,4.16,0.95,payment_error_rate_sheet,2.83,3.92,0,variance_count,0.145,0.163,0,0,0,federal,,bbce_limits_by_state_month
+2004,Kentucky,21,5.63,4.67,0.96,payment_error_rate_sheet,4.83,6.14,0,variance_count,0.272,0.287,0,0,0,federal,,bbce_limits_by_state_month
+2004,Louisiana,22,4.81,3.69,1.13,payment_error_rate_sheet,4.49,6.9,0,variance_count,0.216,0.255,0,0,0,federal,,bbce_limits_by_state_month
+2004,Maine,23,10.97,8.93,2.04,payment_error_rate_sheet,5.05,7.04,0,variance_count,0.554,0.629,0,12,12,none,,bbce_limits_by_state_month
+2004,Maryland,24,5.83,4.4,1.43,payment_error_rate_sheet,0.24,0.34,0,variance_count,0.014,0.015,0,12,12,none,,bbce_limits_by_state_month
+2004,Massachusetts,25,4.76,2.98,1.78,payment_error_rate_sheet,2.04,3.7,0,variance_count,0.097,0.11,0,12,12,none,,bbce_limits_by_state_month
+2004,Michigan,26,7.19,4.82,2.37,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2004,Minnesota,27,6.94,4.98,1.96,payment_error_rate_sheet,2.01,2.91,0,variance_count,0.139,0.145,0,0,0,federal,,bbce_limits_by_state_month
+2004,Mississippi,28,5.89,4.31,1.58,payment_error_rate_sheet,1.9,2.86,0,variance_count,0.112,0.123,0,0,0,federal,,bbce_limits_by_state_month
+2004,Missouri,29,7.42,6.42,1,payment_error_rate_sheet,2.86,3.42,0,variance_count,0.212,0.22,0,0,0,federal,,bbce_limits_by_state_month
+2004,Montana,30,4.6,3.59,1.01,payment_error_rate_sheet,2.94,4.35,0,variance_count,0.135,0.156,0,0,0,federal,,bbce_limits_by_state_month
+2004,Nebraska,31,5.6,4.24,1.36,payment_error_rate_sheet,1.63,2.33,0,variance_count,0.091,0.099,0,0,0,federal,,bbce_limits_by_state_month
+2004,Nevada,32,7.51,6.16,1.36,payment_error_rate_sheet,2.6,3.51,0,variance_count,0.195,0.216,0,0,0,federal,,bbce_limits_by_state_month
+2004,New Hampshire,33,7.1,5.78,1.32,payment_error_rate_sheet,1.79,2.63,0,variance_count,0.127,0.152,0,0,0,federal,,bbce_limits_by_state_month
+2004,New Jersey,34,3.01,2.03,0.99,payment_error_rate_sheet,1.67,2.78,0,variance_count,0.05,0.056,0,0,0,federal,,bbce_limits_by_state_month
+2004,New Mexico,35,5.59,4.36,1.23,payment_error_rate_sheet,3.41,4.68,0,variance_count,0.191,0.204,0,0,0,federal,,bbce_limits_by_state_month
+2004,New York,36,5.74,3.25,2.49,payment_error_rate_sheet,2.7,4.65,0,variance_count,0.155,0.151,0,0,0,federal,,bbce_limits_by_state_month
+2004,North Carolina,37,3.17,2.16,1.01,payment_error_rate_sheet,1.42,2.35,0,variance_count,0.045,0.051,0,0,0,federal,,bbce_limits_by_state_month
+2004,North Dakota,38,4.15,2.68,1.46,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2004,Ohio,39,8.43,6.98,1.46,payment_error_rate_sheet,2.36,3.14,0,variance_count,0.199,0.219,0,0,0,federal,,bbce_limits_by_state_month
+2004,Oklahoma,40,5.9,4.97,0.93,payment_error_rate_sheet,2.37,3.08,0,variance_count,0.14,0.153,0,0,0,federal,,bbce_limits_by_state_month
+2004,Oregon,41,7.86,6.04,1.83,payment_error_rate_sheet,0.44,0.6,0,variance_count,0.035,0.036,0,12,12,none,,bbce_limits_by_state_month
+2004,Pennsylvania,42,4,2.86,1.14,payment_error_rate_sheet,4.36,6.07,0,variance_count,0.174,0.174,0,0,0,federal,,bbce_limits_by_state_month
+2004,Rhode Island,44,13.3,10.45,2.85,payment_error_rate_sheet,1.69,2.59,0,variance_count,0.225,0.271,0,0,0,federal,,bbce_limits_by_state_month
+2004,South Carolina,45,6.25,5.53,0.73,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2004,South Dakota,46,1.97,1.69,0.28,payment_error_rate_sheet,12.5,16.67,0,variance_count,0.246,0.282,0,0,0,federal,,bbce_limits_by_state_month
+2004,Tennessee,47,6.69,4.98,1.71,payment_error_rate_sheet,5.31,7.41,0,variance_count,0.355,0.369,0,0,0,federal,,bbce_limits_by_state_month
+2004,Texas,48,4.12,2.85,1.27,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2004,Utah,49,3.76,2.73,1.03,payment_error_rate_sheet,3.26,4.92,0,variance_count,0.123,0.134,0,0,0,federal,,bbce_limits_by_state_month
+2004,Vermont,50,5.13,4.07,1.06,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2004,Virgin Islands,78,4.78,3.76,1.02,payment_error_rate_sheet,10.26,16,0,variance_count,0.49,0.602,0,0,0,federal,,bbce_asset_csv
+2004,Virginia,51,6.59,5.2,1.39,payment_error_rate_sheet,1.99,2.73,0,variance_count,0.131,0.142,0,0,0,federal,,bbce_limits_by_state_month
+2004,Washington,53,7.62,5.88,1.74,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,5,5,mixed,,bbce_limits_by_state_month
+2004,West Virginia,54,6.58,5.49,1.1,payment_error_rate_sheet,7.53,9.57,0,variance_count,0.495,0.525,0,0,0,federal,,bbce_limits_by_state_month
+2004,Wisconsin,55,6.65,4.84,1.81,payment_error_rate_sheet,1.67,2.26,0,variance_count,0.111,0.109,0,3,3,mixed,,bbce_limits_by_state_month
+2004,Wyoming,56,4.69,3.03,1.66,payment_error_rate_sheet,11.54,20,0,variance_count,0.541,0.606,0,0,0,federal,,bbce_limits_by_state_month
+2005,Alabama,1,3.68,3.25,0.43,payment_error_rate_sheet,2.53,3.03,0,variance_count,0.093,0.098,0,0,0,federal,,bbce_limits_by_state_month
+2005,Alaska,2,6.51,5.64,0.87,payment_error_rate_sheet,4.29,5.36,0,variance_count,0.279,0.302,0,0,0,federal,,bbce_limits_by_state_month
+2005,Arizona,4,7.61,6.02,1.59,payment_error_rate_sheet,2.07,3.06,0,variance_count,0.158,0.184,0,0,0,federal,,bbce_limits_by_state_month
+2005,Arkansas,5,5.43,4.72,0.71,payment_error_rate_sheet,0.75,0.94,0,variance_count,0.041,0.044,0,0,0,federal,,bbce_limits_by_state_month
+2005,California,6,6.38,4.27,2.12,payment_error_rate_sheet,0.77,1.28,0,variance_count,0.049,0.055,0,0,0,federal,,bbce_limits_by_state_month
+2005,Colorado,8,7.42,5.02,2.4,payment_error_rate_sheet,0.46,0.72,0,variance_count,0.034,0.036,0,0,0,federal,,bbce_limits_by_state_month
+2005,Connecticut,9,6.61,5.01,1.61,payment_error_rate_sheet,2.26,3.66,0,variance_count,0.149,0.183,0,0,0,federal,,bbce_limits_by_state_month
+2005,Delaware,10,6.46,4.3,2.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,District of Columbia,11,9.89,8.21,1.69,payment_error_rate_sheet,2,2.5,0,variance_count,0.198,0.205,0,0,0,federal,,bbce_limits_by_state_month
+2005,Florida,12,7.19,5.88,1.32,payment_error_rate_sheet,5.84,7.84,0,variance_count,0.42,0.461,0,0,0,federal,,bbce_limits_by_state_month
+2005,Georgia,13,4.89,4.31,0.58,payment_error_rate_sheet,2.7,3.37,0,variance_count,0.132,0.145,0,0,0,federal,,bbce_limits_by_state_month
+2005,Guam,66,6.2,4.08,2.12,payment_error_rate_sheet,11.18,14.94,6.76,variance_count,0.693,0.61,0.143,0,0,federal,,bbce_asset_csv
+2005,Hawaii,15,5.63,3.95,1.68,payment_error_rate_sheet,1.67,2.63,0,variance_count,0.094,0.104,0,0,0,federal,,bbce_limits_by_state_month
+2005,Idaho,16,8.34,6.03,2.31,payment_error_rate_sheet,3.91,6.02,0,variance_count,0.326,0.363,0,0,0,federal,,bbce_limits_by_state_month
+2005,Illinois,17,5.75,4.76,1,payment_error_rate_sheet,1.69,2.02,0,variance_count,0.097,0.096,0,0,0,federal,,bbce_limits_by_state_month
+2005,Indiana,18,6.58,5.47,1.11,payment_error_rate_sheet,2.3,3.28,0,variance_count,0.151,0.179,0,0,0,federal,,bbce_limits_by_state_month
+2005,Iowa,19,6.03,5.22,0.8,payment_error_rate_sheet,2.65,3.27,0,variance_count,0.16,0.171,0,0,0,federal,,bbce_limits_by_state_month
+2005,Kansas,20,4.37,3.47,0.91,payment_error_rate_sheet,3.05,4.49,0,variance_count,0.133,0.156,0,0,0,federal,,bbce_limits_by_state_month
+2005,Kentucky,21,4.56,3.57,0.99,payment_error_rate_sheet,2.78,3.8,0,variance_count,0.127,0.136,0,0,0,federal,,bbce_limits_by_state_month
+2005,Louisiana,22,5.83,4.95,0.88,payment_error_rate_sheet,7.32,9.68,0,variance_count,0.427,0.479,0,0,0,federal,,bbce_limits_by_state_month
+2005,Maine,23,7.59,6.17,1.43,payment_error_rate_sheet,6.59,8.66,0,variance_count,0.5,0.534,0,12,12,none,,bbce_limits_by_state_month
+2005,Maryland,24,5.49,4.03,1.45,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Massachusetts,25,3.88,2.91,0.97,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Michigan,26,7.34,5.94,1.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Minnesota,27,7.6,5.52,2.08,payment_error_rate_sheet,5.26,6.76,0,variance_count,0.4,0.373,0,0,0,federal,,bbce_limits_by_state_month
+2005,Mississippi,28,3,2.02,0.98,payment_error_rate_sheet,1.85,2.94,0,variance_count,0.056,0.059,0,0,0,federal,,bbce_limits_by_state_month
+2005,Missouri,29,5.1,4,1.09,payment_error_rate_sheet,1.73,2.48,0,variance_count,0.088,0.099,0,0,0,federal,,bbce_limits_by_state_month
+2005,Montana,30,4.05,3.38,0.67,payment_error_rate_sheet,4.55,6,0,variance_count,0.184,0.203,0,0,0,federal,,bbce_limits_by_state_month
+2005,Nebraska,31,4.45,3.65,0.8,payment_error_rate_sheet,3.49,4.41,0,variance_count,0.155,0.161,0,0,0,federal,,bbce_limits_by_state_month
+2005,Nevada,32,2.86,2.12,0.74,payment_error_rate_sheet,2.44,3.57,0,variance_count,0.07,0.076,0,0,0,federal,,bbce_limits_by_state_month
+2005,New Hampshire,33,5.91,4.68,1.22,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2005,New Jersey,34,4.79,3.58,1.21,payment_error_rate_sheet,1.41,1.92,0,variance_count,0.068,0.069,0,0,0,federal,,bbce_limits_by_state_month
+2005,New Mexico,35,5.99,4.98,1.01,payment_error_rate_sheet,0.56,0.87,0,variance_count,0.034,0.043,0,0,0,federal,,bbce_limits_by_state_month
+2005,New York,36,7.23,4.9,2.33,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2005,North Carolina,37,2.97,2.31,0.66,payment_error_rate_sheet,3.7,5,0,variance_count,0.11,0.116,0,0,0,federal,,bbce_limits_by_state_month
+2005,North Dakota,38,3.59,2.26,1.33,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Ohio,39,8.65,6.96,1.69,payment_error_rate_sheet,3.48,4.73,0,variance_count,0.301,0.329,0,0,0,federal,,bbce_limits_by_state_month
+2005,Oklahoma,40,7.42,6.62,0.81,payment_error_rate_sheet,4.82,6.11,0,variance_count,0.358,0.404,0,0,0,federal,,bbce_limits_by_state_month
+2005,Oregon,41,5.71,4.73,0.97,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Pennsylvania,42,4.51,3.64,0.87,payment_error_rate_sheet,3.15,4.82,0,variance_count,0.142,0.175,0,0,0,federal,,bbce_limits_by_state_month
+2005,Rhode Island,44,9.84,7.12,2.71,payment_error_rate_sheet,3.6,5.56,0,variance_count,0.354,0.396,0,0,0,federal,,bbce_limits_by_state_month
+2005,South Carolina,45,5.44,4.73,0.71,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,South Dakota,46,1.19,1.01,0.18,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2005,Tennessee,47,6.01,5.28,0.73,payment_error_rate_sheet,8,9.41,0,variance_count,0.481,0.497,0,0,0,federal,,bbce_limits_by_state_month
+2005,Texas,48,5.03,3.58,1.46,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2005,Utah,49,4.41,3.12,1.29,payment_error_rate_sheet,2.11,3.23,0,variance_count,0.093,0.101,0,0,0,federal,,bbce_limits_by_state_month
+2005,Vermont,50,5.64,4.61,1.03,payment_error_rate_sheet,1.64,2.13,0,variance_count,0.092,0.098,0,0,0,federal,,bbce_limits_by_state_month
+2005,Virgin Islands,78,2.11,1.98,0.13,payment_error_rate_sheet,25,30.77,0,variance_count,0.527,0.609,0,0,0,federal,,bbce_asset_csv
+2005,Virginia,51,5.79,4.75,1.03,payment_error_rate_sheet,2.27,3.37,0,variance_count,0.131,0.16,0,0,0,federal,,bbce_limits_by_state_month
+2005,Washington,53,2.72,1.67,1.05,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,West Virginia,54,5.94,4.89,1.05,payment_error_rate_sheet,7.09,8.91,0,variance_count,0.421,0.436,0,0,0,federal,,bbce_limits_by_state_month
+2005,Wisconsin,55,5.61,3.45,2.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2005,Wyoming,56,7.03,5.87,1.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,Alabama,1,3.8,3.05,0.75,payment_error_rate_sheet,1.23,1.79,0,variance_count,0.047,0.055,0,0,0,federal,,bbce_limits_by_state_month
+2006,Alaska,2,5.81,5.25,0.56,payment_error_rate_sheet,1.45,1.89,0,variance_count,0.084,0.099,0,0,0,federal,,bbce_limits_by_state_month
+2006,Arizona,4,8.26,6.84,1.42,payment_error_rate_sheet,7.84,10.34,0,variance_count,0.648,0.707,0,0,0,federal,,bbce_limits_by_state_month
+2006,Arkansas,5,7.15,6.33,0.82,payment_error_rate_sheet,4.32,5.26,0,variance_count,0.309,0.333,0,0,0,federal,,bbce_limits_by_state_month
+2006,California,6,6.98,5.28,1.7,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,Colorado,8,6.68,5.27,1.41,payment_error_rate_sheet,1.02,1.56,0,variance_count,0.068,0.082,0,0,0,federal,,bbce_limits_by_state_month
+2006,Connecticut,9,5.46,3.89,1.57,payment_error_rate_sheet,3.43,5.53,0,variance_count,0.187,0.215,0,0,0,federal,,bbce_limits_by_state_month
+2006,Delaware,10,7.92,6.56,1.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,District of Columbia,11,9.62,7.74,1.88,payment_error_rate_sheet,0.94,1.22,0,variance_count,0.09,0.094,0,0,0,federal,,bbce_limits_by_state_month
+2006,Florida,12,8.59,6.95,1.65,payment_error_rate_sheet,6.38,8.3,0,variance_count,0.548,0.577,0,0,0,federal,,bbce_limits_by_state_month
+2006,Georgia,13,7.16,6.38,0.78,payment_error_rate_sheet,3.79,4.76,0,variance_count,0.271,0.304,0,0,0,federal,,bbce_limits_by_state_month
+2006,Guam,66,6.45,4.71,1.75,payment_error_rate_sheet,16.54,15.48,18.37,variance_count,1.067,0.729,0.321,0,0,federal,,bbce_asset_csv
+2006,Hawaii,15,3.4,2.33,1.06,payment_error_rate_sheet,1.67,2.56,0,variance_count,0.057,0.06,0,0,0,federal,,bbce_limits_by_state_month
+2006,Idaho,16,4.64,3.78,0.87,payment_error_rate_sheet,2.41,3.51,0,variance_count,0.112,0.133,0,0,0,federal,,bbce_limits_by_state_month
+2006,Illinois,17,6.09,4.61,1.48,payment_error_rate_sheet,1.31,1.98,0,variance_count,0.08,0.091,0,0,0,federal,,bbce_limits_by_state_month
+2006,Indiana,18,6.64,4.98,1.66,payment_error_rate_sheet,3.3,4.7,0,variance_count,0.219,0.234,0,0,0,federal,,bbce_limits_by_state_month
+2006,Iowa,19,6.4,4.71,1.69,payment_error_rate_sheet,1.69,2.7,0,variance_count,0.108,0.127,0,0,0,federal,,bbce_limits_by_state_month
+2006,Kansas,20,6.39,5.09,1.3,payment_error_rate_sheet,0.66,0.87,0,variance_count,0.042,0.044,0,0,0,federal,,bbce_limits_by_state_month
+2006,Kentucky,21,5.95,5.1,0.85,payment_error_rate_sheet,3.09,3.84,0,variance_count,0.184,0.196,0,0,0,federal,,bbce_limits_by_state_month
+2006,Louisiana,22,8,7.11,0.89,payment_error_rate_sheet,7.87,10.1,0,variance_count,0.63,0.718,0,0,0,federal,,bbce_limits_by_state_month
+2006,Maine,23,9.55,7.94,1.61,payment_error_rate_sheet,5.18,6.33,0,variance_count,0.495,0.503,0,12,12,none,,bbce_limits_by_state_month
+2006,Maryland,24,6.04,4.97,1.07,payment_error_rate_sheet,2.26,3.07,0,variance_count,0.137,0.153,0,12,12,none,,bbce_limits_by_state_month
+2006,Massachusetts,25,3.55,2.17,1.38,payment_error_rate_sheet,1.28,2.38,0,variance_count,0.045,0.052,0,12,12,none,,bbce_limits_by_state_month
+2006,Michigan,26,7.53,5.53,2,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,Minnesota,27,7.56,5.94,1.61,payment_error_rate_sheet,2.02,2.84,0,variance_count,0.153,0.169,0,0,0,federal,,bbce_limits_by_state_month
+2006,Mississippi,28,2.61,1.8,0.81,payment_error_rate_sheet,2.38,4.17,0,variance_count,0.062,0.075,0,0,0,federal,,bbce_limits_by_state_month
+2006,Missouri,29,2.59,2.14,0.45,payment_error_rate_sheet,2.27,3.03,0,variance_count,0.059,0.065,0,0,0,federal,,bbce_limits_by_state_month
+2006,Montana,30,6.82,5.73,1.09,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,Nebraska,31,3.44,2.97,0.47,payment_error_rate_sheet,4,5,0,variance_count,0.138,0.149,0,0,0,federal,,bbce_limits_by_state_month
+2006,Nevada,32,3.87,2.69,1.18,payment_error_rate_sheet,3.57,5.88,0,variance_count,0.138,0.158,0,0,0,federal,,bbce_limits_by_state_month
+2006,New Hampshire,33,6.16,5.4,0.76,payment_error_rate_sheet,1.92,2.38,0,variance_count,0.118,0.129,0,0,0,federal,,bbce_limits_by_state_month
+2006,New Jersey,34,4.15,2.51,1.65,payment_error_rate_sheet,1.59,2.17,0,variance_count,0.066,0.054,0,0,0,federal,,bbce_limits_by_state_month
+2006,New Mexico,35,6.78,5.22,1.55,payment_error_rate_sheet,2.76,4.21,0,variance_count,0.187,0.22,0,0,0,federal,,bbce_limits_by_state_month
+2006,New York,36,4.56,3.77,0.78,payment_error_rate_sheet,2.9,3.78,0,variance_count,0.132,0.143,0,0,0,federal,,bbce_limits_by_state_month
+2006,North Carolina,37,2.83,2.22,0.61,payment_error_rate_sheet,1.67,2.44,0,variance_count,0.047,0.054,0,0,0,federal,,bbce_limits_by_state_month
+2006,North Dakota,38,3.67,2.65,1.01,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,Ohio,39,7.1,5.62,1.48,payment_error_rate_sheet,5.11,6.77,0,variance_count,0.363,0.38,0,0,0,federal,,bbce_limits_by_state_month
+2006,Oklahoma,40,7.17,5.9,1.26,payment_error_rate_sheet,1.42,1.97,0,variance_count,0.102,0.116,0,0,0,federal,,bbce_limits_by_state_month
+2006,Oregon,41,5.28,4.51,0.77,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,Pennsylvania,42,3.64,3.13,0.51,payment_error_rate_sheet,1.39,1.89,0,variance_count,0.051,0.059,0,0,0,federal,,bbce_limits_by_state_month
+2006,Rhode Island,44,4.02,2.91,1.1,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,South Carolina,45,6.21,5.33,0.88,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,South Dakota,46,1.83,1.51,0.32,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,Tennessee,47,5.57,5.13,0.44,payment_error_rate_sheet,1.92,2.2,0,variance_count,0.107,0.113,0,0,0,federal,,bbce_limits_by_state_month
+2006,Texas,48,6.46,5.11,1.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2006,Utah,49,4.22,3,1.22,payment_error_rate_sheet,2.2,3.64,0,variance_count,0.093,0.109,0,0,0,federal,,bbce_limits_by_state_month
+2006,Vermont,50,5.25,3.78,1.47,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2006,Virgin Islands,78,1.93,1.55,0.38,payment_error_rate_sheet,18.75,30,0,variance_count,0.362,0.465,0,0,0,federal,,bbce_asset_csv
+2006,Virginia,51,6.96,6.13,0.83,payment_error_rate_sheet,1.61,2.04,0,variance_count,0.112,0.125,0,0,0,federal,,bbce_limits_by_state_month
+2006,Washington,53,2.59,2.24,0.36,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,West Virginia,54,7.34,6.25,1.1,payment_error_rate_sheet,7.95,9.76,0,variance_count,0.584,0.61,0,0,0,federal,,bbce_limits_by_state_month
+2006,Wisconsin,55,6.17,4.29,1.88,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2006,Wyoming,56,5.39,3.98,1.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,Alabama,1,4.78,3.75,1.03,payment_error_rate_sheet,2.11,2.78,0,variance_count,0.101,0.104,0,0,0,federal,,bbce_limits_by_state_month
+2007,Alaska,2,4.04,2.86,1.19,payment_error_rate_sheet,4.62,8.21,0,variance_count,0.187,0.235,0,0,0,federal,,bbce_limits_by_state_month
+2007,Arizona,4,4.87,3.73,1.14,payment_error_rate_sheet,3.09,4.35,0,variance_count,0.15,0.162,0,4,4,mixed,,bbce_limits_by_state_month
+2007,Arkansas,5,7.01,6.09,0.92,payment_error_rate_sheet,5.17,6.67,0,variance_count,0.362,0.406,0,0,0,federal,,bbce_limits_by_state_month
+2007,California,6,5.31,4.08,1.23,payment_error_rate_sheet,3.64,5.8,0,variance_count,0.193,0.237,0,0,0,federal,,bbce_limits_by_state_month
+2007,Colorado,8,7.05,5.15,1.89,payment_error_rate_sheet,0.53,0.85,0,variance_count,0.037,0.044,0,0,0,federal,,bbce_limits_by_state_month
+2007,Connecticut,9,6.51,4.41,2.1,payment_error_rate_sheet,2.56,3.96,0,variance_count,0.167,0.175,0,0,0,federal,,bbce_limits_by_state_month
+2007,Delaware,10,9.36,7.46,1.9,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,District of Columbia,11,8.34,6.53,1.8,payment_error_rate_sheet,2.02,2.78,0,variance_count,0.168,0.182,0,0,0,federal,,bbce_limits_by_state_month
+2007,Florida,12,4.15,3.94,0.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,Georgia,13,8.13,7.22,0.91,payment_error_rate_sheet,6.8,8.81,0,variance_count,0.553,0.636,0,0,0,federal,,bbce_limits_by_state_month
+2007,Guam,66,6.55,4.45,2.1,payment_error_rate_sheet,20.5,25.64,13.25,variance_count,1.343,1.141,0.278,0,0,federal,,bbce_asset_csv
+2007,Hawaii,15,3.2,2.61,0.59,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,Idaho,16,4.44,3.54,0.9,payment_error_rate_sheet,3.77,5.56,0,variance_count,0.167,0.197,0,0,0,federal,,bbce_limits_by_state_month
+2007,Illinois,17,5.15,4.44,0.71,payment_error_rate_sheet,3.37,4.33,0,variance_count,0.174,0.192,0,0,0,federal,,bbce_limits_by_state_month
+2007,Indiana,18,6.94,5.52,1.42,payment_error_rate_sheet,2.22,3.03,0,variance_count,0.154,0.167,0,0,0,federal,,bbce_limits_by_state_month
+2007,Iowa,19,6.85,5.32,1.53,payment_error_rate_sheet,2.99,4.13,0,variance_count,0.205,0.22,0,0,0,federal,,bbce_limits_by_state_month
+2007,Kansas,20,3.7,3.03,0.67,payment_error_rate_sheet,3.23,4.41,0,variance_count,0.12,0.134,0,0,0,federal,,bbce_limits_by_state_month
+2007,Kentucky,21,4.93,4.25,0.68,payment_error_rate_sheet,1.94,2.56,0,variance_count,0.096,0.109,0,0,0,federal,,bbce_limits_by_state_month
+2007,Louisiana,22,6.94,5.95,0.99,payment_error_rate_sheet,1.6,2.03,0,variance_count,0.111,0.121,0,0,0,federal,,bbce_limits_by_state_month
+2007,Maine,23,10.54,9.11,1.42,payment_error_rate_sheet,5.35,6.23,0,variance_count,0.564,0.568,0,12,12,none,,bbce_limits_by_state_month
+2007,Maryland,24,7.2,5.97,1.23,payment_error_rate_sheet,0.75,1.02,0,variance_count,0.054,0.061,0,12,12,none,,bbce_limits_by_state_month
+2007,Massachusetts,25,4.38,3.11,1.26,payment_error_rate_sheet,1.32,1.96,0,variance_count,0.058,0.061,0,12,12,none,,bbce_limits_by_state_month
+2007,Michigan,26,8.5,6.41,2.08,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,Minnesota,27,6.53,4.74,1.79,payment_error_rate_sheet,3.68,5.56,0,variance_count,0.24,0.264,0,10,0,mixed,7000,bbce_limits_by_state_month
+2007,Mississippi,28,2.66,2.24,0.42,payment_error_rate_sheet,1.96,2.78,0,variance_count,0.052,0.062,0,0,0,federal,,bbce_limits_by_state_month
+2007,Missouri,29,2.31,2.04,0.28,payment_error_rate_sheet,2.27,2.78,0,variance_count,0.052,0.057,0,0,0,federal,,bbce_limits_by_state_month
+2007,Montana,30,6.81,5.49,1.32,payment_error_rate_sheet,2.38,3.28,0,variance_count,0.162,0.18,0,0,0,federal,,bbce_limits_by_state_month
+2007,Nebraska,31,1.73,1.3,0.43,payment_error_rate_sheet,4.55,6.25,0,variance_count,0.079,0.081,0,0,0,federal,,bbce_limits_by_state_month
+2007,Nevada,32,4.84,3.86,0.98,payment_error_rate_sheet,1.92,3.03,0,variance_count,0.093,0.117,0,0,0,federal,,bbce_limits_by_state_month
+2007,New Hampshire,33,6.16,4.8,1.36,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,New Jersey,34,6.26,4.68,1.58,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,New Mexico,35,7.42,5.46,1.96,payment_error_rate_sheet,4.24,6.26,0,variance_count,0.315,0.342,0,0,0,federal,,bbce_limits_by_state_month
+2007,New York,36,5.51,4.38,1.12,payment_error_rate_sheet,4.97,6.94,0,variance_count,0.274,0.304,0,0,0,federal,,bbce_limits_by_state_month
+2007,North Carolina,37,2.23,1.72,0.52,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2007,North Dakota,38,3.29,2.36,0.93,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,Ohio,39,9.17,7.26,1.91,payment_error_rate_sheet,3.34,4.91,0,variance_count,0.306,0.356,0,0,0,federal,,bbce_limits_by_state_month
+2007,Oklahoma,40,6.11,4.81,1.3,payment_error_rate_sheet,3.13,4.72,0,variance_count,0.191,0.227,0,0,0,federal,,bbce_limits_by_state_month
+2007,Oregon,41,5.41,3.94,1.47,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,Pennsylvania,42,2.71,2.45,0.26,payment_error_rate_sheet,1.13,1.3,0,variance_count,0.031,0.032,0,0,0,federal,,bbce_limits_by_state_month
+2007,Rhode Island,44,5.35,4,1.34,payment_error_rate_sheet,1.2,2.13,0,variance_count,0.064,0.085,0,0,0,federal,,bbce_limits_by_state_month
+2007,South Carolina,45,5.41,4.15,1.26,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,South Dakota,46,1.28,1.02,0.26,payment_error_rate_sheet,5.56,8.33,0,variance_count,0.071,0.085,0,0,0,federal,,bbce_limits_by_state_month
+2007,Tennessee,47,5.13,4.37,0.76,payment_error_rate_sheet,6.52,8.33,0,variance_count,0.334,0.364,0,0,0,federal,,bbce_limits_by_state_month
+2007,Texas,48,6.38,5.39,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2007,Utah,49,3.8,2.55,1.25,payment_error_rate_sheet,1.28,2,0,variance_count,0.049,0.051,0,0,0,federal,,bbce_limits_by_state_month
+2007,Vermont,50,6.24,5.39,0.85,payment_error_rate_sheet,3.45,4.26,0,variance_count,0.215,0.23,0,0,0,federal,,bbce_limits_by_state_month
+2007,Virgin Islands,78,3.03,2.82,0.22,payment_error_rate_sheet,5,6.25,0,variance_count,0.152,0.176,0,0,0,federal,,bbce_asset_csv
+2007,Virginia,51,6.47,5.5,0.97,payment_error_rate_sheet,1.45,1.89,0,variance_count,0.094,0.104,0,0,0,federal,,bbce_limits_by_state_month
+2007,Washington,53,2.93,2.44,0.49,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,West Virginia,54,9.59,8.28,1.31,payment_error_rate_sheet,6.96,8.46,0,variance_count,0.667,0.7,0,0,0,federal,,bbce_limits_by_state_month
+2007,Wisconsin,55,5.9,4.42,1.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2007,Wyoming,56,6.42,4.91,1.51,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,Alabama,1,4.23,3.27,0.96,payment_error_rate_sheet,3.19,4.69,0,variance_count,0.135,0.153,0,0,0,federal,,bbce_limits_by_state_month
+2008,Alaska,2,7.48,4.97,2.51,payment_error_rate_sheet,2.25,3.92,0,variance_count,0.168,0.195,0,0,0,federal,,bbce_limits_by_state_month
+2008,Arizona,4,4.68,3.24,1.44,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Arkansas,5,6.1,5.2,0.9,payment_error_rate_sheet,4.11,5.04,0,variance_count,0.251,0.262,0,0,0,federal,,bbce_limits_by_state_month
+2008,California,6,5.77,4.07,1.7,payment_error_rate_sheet,0.8,1.33,0,variance_count,0.046,0.054,0,0,0,federal,,bbce_limits_by_state_month
+2008,Colorado,8,3.32,2.6,0.72,payment_error_rate_sheet,3.36,4.76,0,variance_count,0.112,0.124,0,0,0,federal,,bbce_limits_by_state_month
+2008,Connecticut,9,8.16,6.18,1.97,payment_error_rate_sheet,1.59,2.31,0,variance_count,0.13,0.143,0,0,0,federal,,bbce_limits_by_state_month
+2008,Delaware,10,5.52,4.36,1.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,District of Columbia,11,6.26,4.61,1.65,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,Florida,12,0.85,0.81,0.04,payment_error_rate_sheet,12.5,13.64,0,variance_count,0.106,0.11,0,0,0,federal,,bbce_limits_by_state_month
+2008,Georgia,13,2.5,2.02,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,7,7,mixed,,bbce_limits_by_state_month
+2008,Guam,66,9.36,6.93,2.43,payment_error_rate_sheet,23.81,22.05,26.51,variance_count,2.229,1.528,0.644,0,0,federal,,bbce_asset_csv
+2008,Hawaii,15,3.45,2.15,1.3,payment_error_rate_sheet,1.24,2.32,0,variance_count,0.043,0.05,0,0,0,federal,,bbce_limits_by_state_month
+2008,Idaho,16,3.59,2.78,0.8,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,Illinois,17,4.3,3.39,0.91,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,Indiana,18,7.51,5.91,1.6,payment_error_rate_sheet,2.7,3.85,0,variance_count,0.203,0.228,0,0,0,federal,,bbce_limits_by_state_month
+2008,Iowa,19,8.01,6.43,1.57,payment_error_rate_sheet,3.7,4.83,0,variance_count,0.296,0.311,0,0,0,federal,,bbce_limits_by_state_month
+2008,Kansas,20,4.01,3.6,0.41,payment_error_rate_sheet,4.65,5.71,0,variance_count,0.186,0.206,0,0,0,federal,,bbce_limits_by_state_month
+2008,Kentucky,21,6.36,5.12,1.24,payment_error_rate_sheet,2.19,3.03,0,variance_count,0.139,0.155,0,0,0,federal,,bbce_limits_by_state_month
+2008,Louisiana,22,6.71,5.49,1.22,payment_error_rate_sheet,4.05,5.47,0,variance_count,0.272,0.3,0,0,0,federal,,bbce_limits_by_state_month
+2008,Maine,23,8.36,7.56,0.81,payment_error_rate_sheet,5.38,6.03,0,variance_count,0.45,0.456,0,12,12,none,,bbce_limits_by_state_month
+2008,Maryland,24,6.94,5.19,1.75,payment_error_rate_sheet,0.72,1.13,0,variance_count,0.05,0.059,0,12,12,none,,bbce_limits_by_state_month
+2008,Massachusetts,25,4.53,4.03,0.5,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Michigan,26,5.88,5.09,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Minnesota,27,6.16,4.78,1.38,payment_error_rate_sheet,0.74,1.12,0,variance_count,0.046,0.054,0,12,0,raised,7000,bbce_limits_by_state_month
+2008,Mississippi,28,2.64,1.65,0.99,payment_error_rate_sheet,5.66,9.38,0,variance_count,0.149,0.155,0,0,0,federal,,bbce_limits_by_state_month
+2008,Missouri,29,6.03,5.17,0.87,payment_error_rate_sheet,1.48,1.83,0,variance_count,0.089,0.095,0,0,0,federal,,bbce_limits_by_state_month
+2008,Montana,30,3.74,2.73,1.02,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,Nebraska,31,2.75,2.23,0.52,payment_error_rate_sheet,1.85,2.7,0,variance_count,0.051,0.06,0,0,0,federal,,bbce_limits_by_state_month
+2008,Nevada,32,4.73,3.64,1.09,payment_error_rate_sheet,3.8,5.56,0,variance_count,0.18,0.202,0,0,0,federal,,bbce_limits_by_state_month
+2008,New Hampshire,33,4.15,3.48,0.67,payment_error_rate_sheet,6.06,8.7,0,variance_count,0.251,0.303,0,0,0,federal,,bbce_limits_by_state_month
+2008,New Jersey,34,5.23,4.21,1.02,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2008,New Mexico,35,6.34,5.09,1.25,payment_error_rate_sheet,1.61,2.17,0,variance_count,0.102,0.11,0,0,0,federal,,bbce_limits_by_state_month
+2008,New York,36,4.5,3.62,0.89,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,9,9,mixed,,bbce_limits_by_state_month
+2008,North Carolina,37,2.65,2.2,0.45,payment_error_rate_sheet,1.25,1.89,0,variance_count,0.033,0.042,0,0,0,federal,,bbce_limits_by_state_month
+2008,North Dakota,38,5.68,4.15,1.53,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Ohio,39,4.29,3.75,0.53,payment_error_rate_sheet,2.29,2.85,0,variance_count,0.098,0.107,0,0,0,federal,,bbce_limits_by_state_month
+2008,Oklahoma,40,5.72,4.7,1.02,payment_error_rate_sheet,4.19,5.38,0,variance_count,0.24,0.253,0,0,0,federal,,bbce_limits_by_state_month
+2008,Oregon,41,5.3,4.87,0.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Pennsylvania,42,3.37,3.03,0.34,payment_error_rate_sheet,7.14,9.38,0,variance_count,0.241,0.284,0,0,0,federal,,bbce_limits_by_state_month
+2008,Rhode Island,44,3.97,3.12,0.86,payment_error_rate_sheet,2.86,3.92,0,variance_count,0.114,0.122,0,0,0,federal,,bbce_limits_by_state_month
+2008,South Carolina,45,6.27,5.48,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,South Dakota,46,1,0.74,0.25,payment_error_rate_sheet,5.56,8.33,0,variance_count,0.056,0.062,0,0,0,federal,,bbce_limits_by_state_month
+2008,Tennessee,47,4.89,4.47,0.41,payment_error_rate_sheet,8.99,10.53,0,variance_count,0.44,0.471,0,0,0,federal,,bbce_limits_by_state_month
+2008,Texas,48,7.11,5.38,1.74,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2008,Utah,49,4.02,2.84,1.18,payment_error_rate_sheet,2.86,4.92,0,variance_count,0.115,0.14,0,0,0,federal,,bbce_limits_by_state_month
+2008,Vermont,50,5.52,4.56,0.96,payment_error_rate_sheet,5.17,6.98,0,variance_count,0.285,0.318,0,0,0,federal,,bbce_limits_by_state_month
+2008,Virgin Islands,78,3.22,2.08,1.14,payment_error_rate_sheet,6.25,12.5,0,variance_count,0.201,0.26,0,0,0,federal,,bbce_asset_csv
+2008,Virginia,51,5.75,4.33,1.42,payment_error_rate_sheet,2.74,4.21,0,variance_count,0.158,0.182,0,0,0,federal,,bbce_limits_by_state_month
+2008,Washington,53,3.86,3.32,0.54,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,West Virginia,54,7.4,6.52,0.87,payment_error_rate_sheet,6.34,7.56,0,variance_count,0.469,0.493,0,0,0,federal,,bbce_limits_by_state_month
+2008,Wisconsin,55,7.38,5.29,2.09,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2008,Wyoming,56,2.69,1.86,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2009,Alabama,1,3.57,3.03,0.54,payment_error_rate_sheet,3.76,4.93,0,variance_count,0.134,0.149,0,0,0,federal,,bbce_limits_by_state_month
+2009,Alaska,2,3.81,2.29,1.52,payment_error_rate_sheet,1.85,3.03,0,variance_count,0.07,0.069,0,0,0,federal,,bbce_limits_by_state_month
+2009,Arizona,4,5.99,3.57,2.42,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Arkansas,5,4.74,3.99,0.74,payment_error_rate_sheet,4.96,6.12,0,variance_count,0.235,0.244,0,0,0,federal,,bbce_limits_by_state_month
+2009,California,6,4.36,3.07,1.29,payment_error_rate_sheet,0.96,1.45,0,variance_count,0.042,0.045,0,3,3,mixed,,bbce_limits_by_state_month
+2009,Colorado,8,2.72,2.05,0.67,payment_error_rate_sheet,0.99,1.54,0,variance_count,0.027,0.032,0,0,0,federal,,bbce_limits_by_state_month
+2009,Connecticut,9,5.15,4.3,0.85,payment_error_rate_sheet,3.01,4.08,0,variance_count,0.155,0.175,0,3,3,mixed,,bbce_limits_by_state_month
+2009,Delaware,10,1.15,0.77,0.37,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,District of Columbia,11,3.92,3.35,0.57,payment_error_rate_sheet,1.89,2.38,0,variance_count,0.074,0.08,0,0,0,federal,,bbce_limits_by_state_month
+2009,Florida,12,0.7,0.53,0.16,payment_error_rate_sheet,7.14,10,0,variance_count,0.05,0.053,0,0,0,federal,,bbce_limits_by_state_month
+2009,Georgia,13,2.1,1.91,0.19,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Guam,66,4.24,3.23,1,payment_error_rate_sheet,12.17,12,12.5,variance_count,0.516,0.388,0.125,0,0,federal,,bbce_asset_csv
+2009,Hawaii,15,3.48,2.92,0.56,payment_error_rate_sheet,5.06,7.84,0,variance_count,0.176,0.229,0,0,0,federal,,bbce_limits_by_state_month
+2009,Idaho,16,2.69,2.05,0.65,payment_error_rate_sheet,3.23,4.17,0,variance_count,0.087,0.085,0,4,4,mixed,,bbce_limits_by_state_month
+2009,Illinois,17,6.17,5.6,0.57,payment_error_rate_sheet,4.63,5.76,0,variance_count,0.286,0.323,0,0,0,federal,,bbce_limits_by_state_month
+2009,Indiana,18,7.13,5.45,1.68,payment_error_rate_sheet,3.2,4.76,0,variance_count,0.228,0.259,0,0,0,federal,,bbce_limits_by_state_month
+2009,Iowa,19,6.49,5.62,0.86,payment_error_rate_sheet,3.31,4.31,0,variance_count,0.215,0.242,0,0,0,federal,,bbce_limits_by_state_month
+2009,Kansas,20,4.37,3.55,0.82,payment_error_rate_sheet,2.65,3.61,0,variance_count,0.116,0.128,0,0,0,federal,,bbce_limits_by_state_month
+2009,Kentucky,21,4.7,3.72,0.98,payment_error_rate_sheet,4.64,6.36,0,variance_count,0.218,0.237,0,0,0,federal,,bbce_limits_by_state_month
+2009,Louisiana,22,4.81,4.03,0.78,payment_error_rate_sheet,1.96,2.56,0,variance_count,0.094,0.103,0,0,0,federal,,bbce_limits_by_state_month
+2009,Maine,23,2.51,2.15,0.37,payment_error_rate_sheet,6.67,7.89,0,variance_count,0.167,0.17,0,12,12,none,,bbce_limits_by_state_month
+2009,Maryland,24,7.11,5.66,1.45,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Massachusetts,25,4.39,3.52,0.87,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Michigan,26,6.75,4.67,2.08,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Minnesota,27,3.95,3.29,0.66,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,7000,bbce_limits_by_state_month
+2009,Mississippi,28,2.77,2.31,0.47,payment_error_rate_sheet,2.08,2.7,0,variance_count,0.058,0.062,0,0,0,federal,,bbce_limits_by_state_month
+2009,Missouri,29,5.29,4.42,0.87,payment_error_rate_sheet,2.98,3.88,0,variance_count,0.158,0.171,0,0,0,federal,,bbce_limits_by_state_month
+2009,Montana,30,3.77,3.16,0.6,payment_error_rate_sheet,3.23,4,0,variance_count,0.122,0.126,0,7,7,mixed,,bbce_limits_by_state_month
+2009,Nebraska,31,1.54,1.05,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2009,Nevada,32,4.28,3.2,1.09,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,6,6,mixed,,bbce_limits_by_state_month
+2009,New Hampshire,33,3.01,2.26,0.76,payment_error_rate_sheet,4.44,6.9,0,variance_count,0.134,0.156,0,5,5,mixed,,bbce_limits_by_state_month
+2009,New Jersey,34,3.64,2.6,1.04,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2009,New Mexico,35,4.79,4.04,0.76,payment_error_rate_sheet,2.47,3.3,0,variance_count,0.118,0.133,0,0,0,federal,,bbce_limits_by_state_month
+2009,New York,36,5.39,4.94,0.45,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,North Carolina,37,2.53,1.87,0.66,payment_error_rate_sheet,1.8,2.83,0,variance_count,0.046,0.053,0,0,0,federal,,bbce_limits_by_state_month
+2009,North Dakota,38,3.42,2.36,1.06,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Ohio,39,2.3,1.45,0.85,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Oklahoma,40,3.78,3.12,0.66,payment_error_rate_sheet,1.79,2.3,0,variance_count,0.068,0.072,0,4,4,mixed,,bbce_limits_by_state_month
+2009,Oregon,41,3.54,3.06,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Pennsylvania,42,4.43,4.08,0.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Rhode Island,44,3.67,3.08,0.6,payment_error_rate_sheet,7.25,9.43,0,variance_count,0.266,0.29,0,6,6,mixed,,bbce_limits_by_state_month
+2009,South Carolina,45,4.56,3.96,0.6,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,South Dakota,46,0.94,0.69,0.25,payment_error_rate_sheet,5,7.69,0,variance_count,0.047,0.053,0,0,0,federal,,bbce_limits_by_state_month
+2009,Tennessee,47,3.28,3.03,0.25,payment_error_rate_sheet,4.92,5.66,0,variance_count,0.161,0.171,0,0,0,federal,,bbce_limits_by_state_month
+2009,Texas,48,6.9,5.83,1.07,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2009,Utah,49,3.8,2.97,0.82,payment_error_rate_sheet,0.78,1.23,0,variance_count,0.03,0.037,0,0,0,federal,,bbce_limits_by_state_month
+2009,Vermont,50,5.42,4.25,1.17,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,9,9,mixed,,bbce_limits_by_state_month
+2009,Virgin Islands,78,2.83,2.66,0.18,payment_error_rate_sheet,10.34,12,0,variance_count,0.293,0.319,0,0,0,federal,,bbce_asset_csv
+2009,Virginia,51,5.74,4.68,1.06,payment_error_rate_sheet,1.46,2.14,0,variance_count,0.084,0.1,0,0,0,federal,,bbce_limits_by_state_month
+2009,Washington,53,1.81,1.39,0.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,West Virginia,54,5.42,4.47,0.95,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Wisconsin,55,1.11,0.79,0.32,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2009,Wyoming,56,3.23,2.85,0.38,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2010,Alabama,1,3.75,3.31,0.44,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,8,8,mixed,,bbce_limits_by_state_month
+2010,Alaska,2,2.15,2,0.14,payment_error_rate_sheet,3.85,4.76,0,variance_count,0.083,0.095,0,0,0,federal,,bbce_limits_by_state_month
+2010,Arizona,4,6.69,4.93,1.76,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Arkansas,5,5.64,4.79,0.85,payment_error_rate_sheet,6.7,9.09,0,variance_count,0.378,0.435,0,0,0,federal,,bbce_limits_by_state_month
+2010,California,6,4.81,3.56,1.26,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Colorado,8,3.18,1.72,1.46,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2010,Connecticut,9,7.66,6.23,1.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Delaware,10,1.52,1.11,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,District of Columbia,11,4.47,3.76,0.71,payment_error_rate_sheet,1.04,1.36,0,variance_count,0.046,0.051,0,6,6,mixed,,bbce_limits_by_state_month
+2010,Florida,12,0.78,0.74,0.04,payment_error_rate_sheet,30.77,36.36,0,variance_count,0.24,0.269,0,3,3,mixed,,bbce_limits_by_state_month
+2010,Georgia,13,1.99,1.64,0.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Guam,66,5.42,4.17,1.25,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2010,Hawaii,15,3.04,2.28,0.76,payment_error_rate_sheet,2.75,4.17,0,variance_count,0.084,0.095,0,0,0,federal,,bbce_limits_by_state_month
+2010,Idaho,16,3.32,2.53,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Illinois,17,1.7,1.29,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,7,7,mixed,,bbce_limits_by_state_month
+2010,Indiana,18,2.6,2.05,0.55,payment_error_rate_sheet,1.01,1.41,0,variance_count,0.026,0.029,0,0,0,federal,,bbce_limits_by_state_month
+2010,Iowa,19,3.36,2.72,0.64,payment_error_rate_sheet,6.35,8.89,0,variance_count,0.213,0.242,0,0,0,federal,,bbce_limits_by_state_month
+2010,Kansas,20,4.79,3.93,0.86,payment_error_rate_sheet,2.11,3.33,0,variance_count,0.101,0.131,0,0,0,federal,,bbce_limits_by_state_month
+2010,Kentucky,21,4.09,3.08,1.01,payment_error_rate_sheet,1.27,1.87,0,variance_count,0.052,0.058,0,4,4,mixed,,bbce_limits_by_state_month
+2010,Louisiana,22,5.03,4.41,0.61,payment_error_rate_sheet,1.12,1.47,0,variance_count,0.056,0.065,0,4,4,mixed,,bbce_limits_by_state_month
+2010,Maine,23,3.49,3.14,0.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Maryland,24,7.68,6.11,1.57,payment_error_rate_sheet,1.22,1.69,0,variance_count,0.094,0.103,0,12,12,none,,bbce_limits_by_state_month
+2010,Massachusetts,25,5.9,4.91,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Michigan,26,3.31,2.17,1.14,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Minnesota,27,4.76,3.54,1.22,payment_error_rate_sheet,0.79,1.54,0,variance_count,0.038,0.055,0,12,0,raised,7000,bbce_limits_by_state_month
+2010,Mississippi,28,1.92,1.56,0.36,payment_error_rate_sheet,1.79,2.44,0,variance_count,0.034,0.038,0,4,4,mixed,,bbce_limits_by_state_month
+2010,Missouri,29,5.65,4.65,1,payment_error_rate_sheet,1.69,2.19,0,variance_count,0.095,0.102,0,0,0,federal,,bbce_limits_by_state_month
+2010,Montana,30,4.12,3.42,0.7,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Nebraska,31,3.52,2.89,0.63,payment_error_rate_sheet,8.36,10.04,0,variance_count,0.294,0.29,0,0,0,federal,,bbce_limits_by_state_month
+2010,Nevada,32,6.57,5.23,1.34,payment_error_rate_sheet,0.7,1.01,0,variance_count,0.046,0.053,0,12,12,none,,bbce_limits_by_state_month
+2010,New Hampshire,33,5.31,4.19,1.12,payment_error_rate_sheet,1.15,1.72,0,variance_count,0.061,0.072,0,12,12,none,,bbce_limits_by_state_month
+2010,New Jersey,34,4.62,3.95,0.67,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,6,6,mixed,,bbce_limits_by_state_month
+2010,New Mexico,35,4.5,3.64,0.86,payment_error_rate_sheet,1.75,2.4,0,variance_count,0.079,0.087,0,6,6,mixed,,bbce_limits_by_state_month
+2010,New York,36,5.51,4.92,0.59,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,North Carolina,37,2.7,2.04,0.66,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,3,3,mixed,,bbce_limits_by_state_month
+2010,North Dakota,38,4.38,3.23,1.14,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Ohio,39,3.31,2.62,0.69,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Oklahoma,40,4.22,3.38,0.84,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Oregon,41,4.88,4.52,0.36,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Pennsylvania,42,3.93,2.96,0.97,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Rhode Island,44,5.98,4.76,1.22,payment_error_rate_sheet,0.55,0.77,0,variance_count,0.033,0.037,0,12,12,none,,bbce_limits_by_state_month
+2010,South Carolina,45,5.14,4.25,0.89,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,South Dakota,46,1.31,0.94,0.37,payment_error_rate_sheet,3.33,6.25,0,variance_count,0.044,0.059,0,0,0,federal,,bbce_limits_by_state_month
+2010,Tennessee,47,4.39,3.96,0.43,payment_error_rate_sheet,2.74,3.16,0,variance_count,0.12,0.125,0,0,0,federal,,bbce_limits_by_state_month
+2010,Texas,48,2.13,1.54,0.59,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2010,Utah,49,4.33,2.8,1.54,payment_error_rate_sheet,1.28,2.79,0,variance_count,0.055,0.078,0,0,0,federal,,bbce_limits_by_state_month
+2010,Vermont,50,6.59,5.6,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Virgin Islands,78,3.1,2.62,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2010,Virginia,51,5.87,5.04,0.83,payment_error_rate_sheet,1.43,1.92,0,variance_count,0.084,0.097,0,0,0,federal,,bbce_limits_by_state_month
+2010,Washington,53,3.3,2.7,0.61,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,West Virginia,54,7.14,5.96,1.18,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Wisconsin,55,1.97,1.37,0.6,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2010,Wyoming,56,4.76,3.54,1.22,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2011,Alabama,1,5.1,4.18,0.91,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Alaska,2,0.76,0.53,0.24,payment_error_rate_sheet,2.86,3.85,0,variance_count,0.022,0.02,0,0,0,federal,,bbce_limits_by_state_month
+2011,Arizona,4,6.34,4.65,1.69,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Arkansas,5,5.79,4.71,1.08,payment_error_rate_sheet,4.86,6.48,0,variance_count,0.281,0.305,0,0,0,federal,,bbce_limits_by_state_month
+2011,California,6,4.58,2.65,1.92,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Colorado,8,4.45,3.25,1.19,payment_error_rate_sheet,0.74,1.19,0,variance_count,0.033,0.039,0,7,7,mixed,,bbce_limits_by_state_month
+2011,Connecticut,9,6.46,4.42,2.04,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Delaware,10,2.53,2.01,0.52,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,District of Columbia,11,3.03,1.83,1.2,payment_error_rate_sheet,1.22,2.56,0,variance_count,0.037,0.047,0,12,12,none,,bbce_limits_by_state_month
+2011,Florida,12,0.87,0.68,0.19,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Georgia,13,2.71,1.97,0.74,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Guam,66,6.25,4.6,1.65,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2011,Hawaii,15,3.37,2.76,0.61,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Idaho,16,2.52,1.94,0.58,payment_error_rate_sheet,1.49,2.26,0,variance_count,0.038,0.044,0,12,8,mixed,5000,bbce_limits_by_state_month
+2011,Illinois,17,3.15,2.47,0.68,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Indiana,18,3.29,2.7,0.59,payment_error_rate_sheet,0.92,1.27,0,variance_count,0.03,0.034,0,0,0,federal,,bbce_limits_by_state_month
+2011,Iowa,19,3.97,3.53,0.44,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,9,9,mixed,,bbce_limits_by_state_month
+2011,Kansas,20,5,3.83,1.17,payment_error_rate_sheet,2.4,3.9,0,variance_count,0.12,0.149,0,0,0,federal,,bbce_limits_by_state_month
+2011,Kentucky,21,4.5,3.92,0.58,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Louisiana,22,3.97,3.56,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Maine,23,3.28,2.81,0.47,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Maryland,24,6.06,4.82,1.24,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Massachusetts,25,4.4,3.87,0.53,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Michigan,26,3.12,2.34,0.78,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Minnesota,27,5.02,4.2,0.82,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,11,mixed,7000,bbce_limits_by_state_month
+2011,Mississippi,28,2.83,2.37,0.45,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Missouri,29,5.88,4.68,1.2,payment_error_rate_sheet,0.47,0.64,0,variance_count,0.028,0.03,0,0,0,federal,,bbce_limits_by_state_month
+2011,Montana,30,3.1,2.34,0.75,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Nebraska,31,4.5,3.41,1.09,payment_error_rate_sheet,3.77,5.63,0,variance_count,0.17,0.192,0,0,0,federal,,bbce_limits_by_state_month
+2011,Nevada,32,6.29,4.46,1.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,New Hampshire,33,4.82,4.03,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,New Jersey,34,4.33,3.3,1.03,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,New Mexico,35,4.35,3.57,0.77,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,New York,36,4.32,3.82,0.5,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,North Carolina,37,2.65,2.01,0.65,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,North Dakota,38,4.34,3.86,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Ohio,39,3.4,2.81,0.59,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Oklahoma,40,3.94,3.1,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Oregon,41,3.99,3.8,0.19,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Pennsylvania,42,3.3,2.74,0.56,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Rhode Island,44,7.89,6.34,1.55,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,South Carolina,45,3.14,2.95,0.19,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,South Dakota,46,1.59,1.29,0.3,payment_error_rate_sheet,4,6.06,0,variance_count,0.064,0.078,0,0,0,federal,,bbce_limits_by_state_month
+2011,Tennessee,47,5.46,4.87,0.58,payment_error_rate_sheet,3.59,4.36,0,variance_count,0.196,0.212,0,0,0,federal,,bbce_limits_by_state_month
+2011,Texas,48,3.48,2.63,0.85,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2011,Utah,49,4.19,2.82,1.37,payment_error_rate_sheet,0.74,1.49,0,variance_count,0.031,0.042,0,0,0,federal,,bbce_limits_by_state_month
+2011,Vermont,50,8.53,7.02,1.51,payment_error_rate_sheet,1.46,1.87,0,variance_count,0.125,0.131,0,12,12,none,,bbce_limits_by_state_month
+2011,Virgin Islands,78,4.77,3.33,1.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2011,Virginia,51,3.41,3.07,0.35,payment_error_rate_sheet,4.92,6,0,variance_count,0.168,0.184,0,0,0,federal,,bbce_limits_by_state_month
+2011,Washington,53,3.81,3.34,0.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,West Virginia,54,6.31,5.27,1.04,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Wisconsin,55,2.02,1.78,0.23,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2011,Wyoming,56,9.63,7.63,1.99,payment_error_rate_sheet,2.02,2.74,0,variance_count,0.195,0.209,0,0,0,federal,,bbce_limits_by_state_month
+2012,Alabama,1,1.85,1.62,0.23,payment_error_rate_sheet,2.78,3.33,0,variance_count,0.051,0.054,0,12,12,none,,bbce_limits_by_state_month
+2012,Alaska,2,1.07,0.85,0.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2012,Arizona,4,5.6,4.27,1.33,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Arkansas,5,4.76,4.06,0.7,payment_error_rate_sheet,6.06,7.5,0,variance_count,0.288,0.304,0,0,0,federal,,bbce_limits_by_state_month
+2012,California,6,3.98,3.06,0.93,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Colorado,8,4.55,3.23,1.32,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Connecticut,9,5.99,4.75,1.24,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Delaware,10,3.41,2.99,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,District of Columbia,11,3.91,3.24,0.67,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Florida,12,0.77,0.59,0.17,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Georgia,13,3.18,2.41,0.78,payment_error_rate_sheet,0.99,1.32,0,variance_count,0.031,0.032,0,12,12,none,,bbce_limits_by_state_month
+2012,Guam,66,7.33,5.83,1.51,payment_error_rate_sheet,0.55,0.71,0,variance_count,0.04,0.041,0,0,0,federal,,bbce_asset_csv
+2012,Hawaii,15,4.84,3.88,0.96,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Idaho,16,2.49,2.16,0.33,payment_error_rate_sheet,1.86,2.25,0,variance_count,0.046,0.049,0,12,0,raised,5000,bbce_limits_by_state_month
+2012,Illinois,17,1.74,1.24,0.5,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Indiana,18,3.02,2.66,0.36,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2012,Iowa,19,3.43,3.13,0.3,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Kansas,20,5.45,4.59,0.85,payment_error_rate_sheet,5.56,7.35,0,variance_count,0.303,0.337,0,0,0,federal,,bbce_limits_by_state_month
+2012,Kentucky,21,4.93,4.13,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Louisiana,22,1.45,1.45,0,payment_error_rate_sheet,0,0,,variance_count,0,0,,12,12,none,,bbce_limits_by_state_month
+2012,Maine,23,2.16,1.83,0.34,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Maryland,24,3.4,2.8,0.61,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Massachusetts,25,4.03,3.62,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Michigan,26,3.55,2.61,0.94,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2012,Minnesota,27,5.07,4.05,1.02,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Mississippi,28,2.1,1.89,0.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Missouri,29,7.18,6.44,0.73,payment_error_rate_sheet,1.9,2.27,0,variance_count,0.136,0.146,0,0,0,federal,,bbce_limits_by_state_month
+2012,Montana,30,2.71,2.07,0.64,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Nebraska,31,3.19,2.52,0.67,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,25000,bbce_limits_by_state_month
+2012,Nevada,32,6.01,4.78,1.23,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,New Hampshire,33,5.09,4.1,1,payment_error_rate_sheet,4.62,6,0,variance_count,0.235,0.246,0,12,12,none,,bbce_limits_by_state_month
+2012,New Jersey,34,3.49,2.85,0.64,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,New Mexico,35,3.73,2.97,0.76,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,New York,36,5.09,4.37,0.72,payment_error_rate_sheet,1.25,1.61,0,variance_count,0.064,0.07,0,12,12,none,,bbce_limits_by_state_month
+2012,North Carolina,37,2.32,2.05,0.27,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,North Dakota,38,2.94,2.45,0.49,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Ohio,39,3.39,2.24,1.15,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Oklahoma,40,4.94,3.97,0.97,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Oregon,41,4.66,4.32,0.34,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Pennsylvania,42,3.08,2.49,0.59,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,8,mixed,5500,bbce_limits_by_state_month
+2012,Rhode Island,44,7.36,6.5,0.86,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,South Carolina,45,1.59,1.43,0.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,South Dakota,46,1.37,1.28,0.09,payment_error_rate_sheet,6.45,7.14,0,variance_count,0.088,0.091,0,0,0,federal,,bbce_limits_by_state_month
+2012,Tennessee,47,3.25,2.72,0.53,payment_error_rate_sheet,1.54,2,0,variance_count,0.05,0.054,0,0,0,federal,,bbce_limits_by_state_month
+2012,Texas,48,3.63,2.92,0.71,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2012,Utah,49,2.39,1.49,0.91,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2012,Vermont,50,6.96,5.76,1.2,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Virgin Islands,78,4.2,3.86,0.34,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2012,Virginia,51,1.76,1.33,0.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2012,Washington,53,2.49,2.13,0.36,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,West Virginia,54,7.06,5.94,1.13,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Wisconsin,55,2.07,1.39,0.68,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2012,Wyoming,56,7.18,5.45,1.74,payment_error_rate_sheet,2.86,4,0,variance_count,0.205,0.218,0,0,0,federal,,bbce_limits_by_state_month
+2013,Alabama,1,1.7,1.43,0.27,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Alaska,2,1.27,1.21,0.06,payment_error_rate_sheet,13.33,14.29,0,variance_count,0.169,0.173,0,0,0,federal,,bbce_limits_by_state_month
+2013,Arizona,4,5.48,3.99,1.49,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Arkansas,5,4.34,3.51,0.84,payment_error_rate_sheet,7.29,9.86,0,variance_count,0.316,0.346,0,0,0,federal,,bbce_limits_by_state_month
+2013,California,6,3.63,2.82,0.81,payment_error_rate_sheet,3.17,4.76,0,variance_count,0.115,0.134,0,12,12,none,,bbce_limits_by_state_month
+2013,Colorado,8,5.59,4.12,1.47,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Connecticut,9,7.13,5.58,1.55,payment_error_rate_sheet,0.55,0.77,0,variance_count,0.039,0.043,0,12,12,none,,bbce_limits_by_state_month
+2013,Delaware,10,3.53,2.7,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,District of Columbia,11,6.87,5.98,0.89,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Florida,12,0.81,0.52,0.28,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Georgia,13,5.11,4.48,0.63,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Guam,66,6.65,5.47,1.18,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2013,Hawaii,15,4.39,3.85,0.54,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Idaho,16,1.86,1.56,0.3,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2013,Illinois,17,4.27,3.46,0.81,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Indiana,18,3.72,3.22,0.49,payment_error_rate_sheet,0.98,1.25,0,variance_count,0.036,0.04,0,0,0,federal,,bbce_limits_by_state_month
+2013,Iowa,19,4.12,3.75,0.37,payment_error_rate_sheet,2.08,2.5,0,variance_count,0.086,0.094,0,12,12,none,,bbce_limits_by_state_month
+2013,Kansas,20,3.99,3.24,0.75,payment_error_rate_sheet,1.54,1.89,0,variance_count,0.061,0.061,0,0,0,federal,,bbce_limits_by_state_month
+2013,Kentucky,21,5.78,5.32,0.45,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Louisiana,22,1.44,1.15,0.29,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Maine,23,2.48,2.37,0.11,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Maryland,24,2.12,1.68,0.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Massachusetts,25,2.87,2.4,0.47,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Michigan,26,2.7,2.39,0.31,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2013,Minnesota,27,4.08,3.11,0.97,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Mississippi,28,1.48,1.24,0.24,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Missouri,29,1.62,1.31,0.3,payment_error_rate_sheet,5.13,7.41,0,variance_count,0.083,0.097,0,0,0,federal,,bbce_limits_by_state_month
+2013,Montana,30,6,4.56,1.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Nebraska,31,2.87,2.44,0.43,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,25000,bbce_limits_by_state_month
+2013,Nevada,32,5.51,4.4,1.1,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,New Hampshire,33,3.82,3.02,0.8,payment_error_rate_sheet,3.45,4.65,0,variance_count,0.132,0.14,0,12,12,none,,bbce_limits_by_state_month
+2013,New Jersey,34,1.32,0.99,0.33,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,New Mexico,35,4.55,3.99,0.57,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,New York,36,4.79,4.09,0.7,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,North Carolina,37,4.75,3.22,1.52,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,North Dakota,38,2.3,1.47,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Ohio,39,4.12,3.03,1.09,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Oklahoma,40,3.99,3.11,0.88,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Oregon,41,4.17,3.91,0.26,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Pennsylvania,42,3.56,2.73,0.84,payment_error_rate_sheet,2.94,4.26,0,variance_count,0.105,0.116,0,12,0,raised,5500,bbce_limits_by_state_month
+2013,Rhode Island,44,8.25,7.19,1.07,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,South Carolina,45,1.75,1.56,0.19,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,South Dakota,46,0.99,0.71,0.28,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2013,Tennessee,47,1.32,1.22,0.1,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2013,Texas,48,1.44,1.24,0.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2013,Utah,49,2.11,1.49,0.62,payment_error_rate_sheet,2.13,3.45,0,variance_count,0.045,0.051,0,0,0,federal,,bbce_limits_by_state_month
+2013,Vermont,50,9.66,8.62,1.05,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Virgin Islands,78,3.58,3.26,0.32,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,,,,,
+2013,Virginia,51,0.44,0.35,0.09,payment_error_rate_sheet,9.09,9.09,,variance_count,0.04,0.032,,0,0,federal,,bbce_limits_by_state_month
+2013,Washington,53,1.71,1.45,0.26,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,West Virginia,54,5.24,4.52,0.72,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Wisconsin,55,2.4,2.18,0.23,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2013,Wyoming,56,4.99,4.22,0.77,payment_error_rate_sheet,3.13,4.35,0,variance_count,0.156,0.184,0,0,0,federal,,bbce_limits_by_state_month
+2014,Alabama,1,2.03,1.26,0.77,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Alaska,2,0.89,0.77,0.13,payment_error_rate_sheet,9.09,11.11,0,variance_count,0.081,0.086,0,0,0,federal,,bbce_limits_by_state_month
+2014,Arizona,4,5.18,4.07,1.11,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Arkansas,5,5.58,4.81,0.77,payment_error_rate_sheet,5.56,6.67,0,variance_count,0.31,0.321,0,0,0,federal,,bbce_limits_by_state_month
+2014,California,6,5.13,4.14,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Colorado,8,4.26,3.27,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Connecticut,9,5.84,4.89,0.95,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Delaware,10,2.78,2.25,0.53,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,District of Columbia,11,7.38,6.14,1.24,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Florida,12,0.42,0.38,0.05,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Georgia,13,6.49,4.93,1.55,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Guam,66,7.08,5.13,1.96,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_asset_csv
+2014,Hawaii,15,4.13,3.44,0.69,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Idaho,16,2.74,2.4,0.33,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2014,Illinois,17,5.27,4.34,0.93,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Indiana,18,4.76,3.84,0.92,payment_error_rate_sheet,3.26,4.17,0,variance_count,0.155,0.16,0,0,0,federal,,bbce_limits_by_state_month
+2014,Iowa,19,4.6,3.59,1.01,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Kansas,20,0.75,0.6,0.14,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2014,Kentucky,21,6,5,1,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Louisiana,22,1.55,1.06,0.49,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,10,10,mixed,,bbce_limits_by_state_month
+2014,Maine,23,2.52,2.24,0.29,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Maryland,24,3.41,2.88,0.54,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Massachusetts,25,5.09,4.29,0.79,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Michigan,26,2.99,2.24,0.75,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2014,Minnesota,27,6.87,5.38,1.48,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Mississippi,28,1.16,0.95,0.21,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Missouri,29,1.5,1.32,0.18,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2014,Montana,30,7.25,5,2.25,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Nebraska,31,2.98,2.32,0.66,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,25000,bbce_limits_by_state_month
+2014,Nevada,32,7.61,6.32,1.3,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,New Hampshire,33,4.81,3.97,0.85,payment_error_rate_sheet,1.59,2.08,0,variance_count,0.076,0.083,0,12,12,none,,bbce_limits_by_state_month
+2014,New Jersey,34,1.43,0.9,0.53,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,New Mexico,35,6.22,5.23,0.99,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,New York,36,5.23,4.4,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,North Carolina,37,4.98,3.75,1.23,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,North Dakota,38,1.73,1.57,0.16,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Ohio,39,4.67,3.85,0.82,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Oklahoma,40,5.58,4.66,0.92,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Oregon,41,5.11,4.76,0.35,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Pennsylvania,42,4.27,3.34,0.93,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5500,bbce_limits_by_state_month
+2014,Rhode Island,44,5.97,5.17,0.8,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,South Carolina,45,1.09,0.99,0.1,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,South Dakota,46,1.26,1.13,0.13,payment_error_rate_sheet,9.52,11.76,0,variance_count,0.12,0.133,0,0,0,federal,,bbce_limits_by_state_month
+2014,Tennessee,47,1.08,1,0.08,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2014,Texas,48,0.63,0.33,0.3,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2014,Utah,49,2.79,2.06,0.73,payment_error_rate_sheet,2.94,4.62,0,variance_count,0.082,0.095,0,0,0,federal,,bbce_limits_by_state_month
+2014,Vermont,50,2.76,2.35,0.41,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Virgin Islands,78,3.18,2.51,0.67,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_asset_csv
+2014,Virginia,51,4.73,4.68,0.05,payment_error_rate_sheet,19.22,19.22,,variance_count,0.909,0.899,,0,0,federal,,bbce_limits_by_state_month
+2014,Washington,53,0.77,0.77,0,payment_error_rate_sheet,0,0,,variance_count,0,0,,12,12,none,,bbce_limits_by_state_month
+2014,West Virginia,54,4.9,4.37,0.52,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Wisconsin,55,2.55,1.99,0.56,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,12,12,none,,bbce_limits_by_state_month
+2014,Wyoming,56,5.19,4.35,0.83,payment_error_rate_sheet,0,0,0,variance_count,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2015,Alabama,1,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Alaska,2,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Arizona,4,4.7,3.7,1.01,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Arkansas,5,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,California,6,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Colorado,8,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Connecticut,9,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Delaware,10,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,District of Columbia,11,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Florida,12,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Georgia,13,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Guam,66,8.53,6.41,2.12,payment_error_rate_sheet,,,,,,,,,,,,
+2015,Hawaii,15,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Idaho,16,,,,,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2015,Illinois,17,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Indiana,18,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Iowa,19,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Kansas,20,1.04,0.69,0.34,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Kentucky,21,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Louisiana,22,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Maine,23,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Maryland,24,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Massachusetts,25,5.25,4.59,0.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Michigan,26,,,,,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2015,Minnesota,27,5.98,4.74,1.24,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Mississippi,28,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Missouri,29,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Montana,30,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Nebraska,31,,,,,,,,,,,,12,0,raised,25000,bbce_limits_by_state_month
+2015,Nevada,32,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,New Hampshire,33,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,New Jersey,34,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,New Mexico,35,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,New York,36,3.33,2.66,0.67,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,North Carolina,37,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,North Dakota,38,2.73,2.02,0.71,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Ohio,39,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Oklahoma,40,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Oregon,41,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Pennsylvania,42,,,,,,,,,,,,12,5,mixed,5500,bbce_limits_by_state_month
+2015,Rhode Island,44,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,South Carolina,45,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,South Dakota,46,0.75,0.61,0.14,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Tennessee,47,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Texas,48,,,,,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2015,Utah,49,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Vermont,50,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Virgin Islands,78,2.36,2.05,0.31,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2015,Virginia,51,,,,,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2015,Washington,53,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,West Virginia,54,5.41,4.75,0.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Wisconsin,55,,,,,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2015,Wyoming,56,4.94,3.96,0.97,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Alabama,1,4.19,3.15,1.04,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Alaska,2,7.27,5.8,1.47,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Arizona,4,9.08,7.55,1.54,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Arkansas,5,6.85,5.17,1.68,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,California,6,7.93,6.61,1.33,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Colorado,8,6.22,4.75,1.48,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Connecticut,9,5.58,4.71,0.87,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Delaware,10,13.95,12.27,1.67,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,District of Columbia,11,10.7,8.72,1.99,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Florida,12,6.42,5.28,1.14,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Georgia,13,6.53,5.5,1.03,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Guam,66,7.56,5,2.56,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2017,Hawaii,15,5.84,4.74,1.1,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Idaho,16,2.38,2.05,0.33,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2017,Illinois,17,5.73,5.01,0.71,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Indiana,18,9.89,8.84,1.05,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Iowa,19,9.61,8.36,1.25,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Kansas,20,3.85,2.9,0.95,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Kentucky,21,6.32,5.63,0.69,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Louisiana,22,6.56,5.51,1.04,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Maine,23,11.04,9.56,1.49,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Maryland,24,6.44,5.21,1.23,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Massachusetts,25,4.04,3.09,0.95,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Michigan,26,11.13,9.06,2.07,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2017,Minnesota,27,7.14,5.71,1.43,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Mississippi,28,3.29,2.8,0.49,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Missouri,29,8.32,7.06,1.26,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Montana,30,8.54,7.34,1.2,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Nebraska,31,4.06,3.54,0.52,payment_error_rate_sheet,,,,,,,,12,0,raised,25000,bbce_limits_by_state_month
+2017,Nevada,32,5.76,4.77,0.99,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,New Hampshire,33,4.64,3.63,1.01,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,New Jersey,34,5.41,4.44,0.97,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,New Mexico,35,6.9,5.81,1.09,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,New York,36,5.53,4.65,0.88,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,North Carolina,37,5.25,3.78,1.47,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,North Dakota,38,4.93,3.68,1.26,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Ohio,39,5.51,4.47,1.04,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Oklahoma,40,5.53,4.5,1.03,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Oregon,41,6.15,5.69,0.47,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Pennsylvania,42,5.08,4.64,0.44,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Rhode Island,44,11.24,10.07,1.17,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,South Carolina,45,4.21,3.05,1.16,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,South Dakota,46,1.21,0.85,0.36,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Tennessee,47,4.48,3.96,0.52,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Texas,48,4.13,2.81,1.32,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2017,Utah,49,5.59,4.51,1.08,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Vermont,50,7.68,6.51,1.17,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Virgin Islands,78,3.34,2.87,0.47,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2017,Virginia,51,9.7,7.95,1.75,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2017,Washington,53,5.42,4.52,0.9,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,West Virginia,54,9.58,8.15,1.43,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Wisconsin,55,7.17,6.26,0.92,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2017,Wyoming,56,3.35,2.52,0.83,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Alabama,1,4.59,3.93,0.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Alaska,2,6.37,4.66,1.71,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Arizona,4,5.99,4.95,1.04,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Arkansas,5,5.6,4.77,0.83,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,California,6,7.25,5.96,1.3,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Colorado,8,5.43,4.04,1.39,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Connecticut,9,8.77,6.72,2.05,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Delaware,10,13.24,11.95,1.29,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,District of Columbia,11,16.33,13.69,2.65,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Florida,12,4.39,3.9,0.49,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Georgia,13,9.11,7.39,1.72,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Guam,66,9.09,6.82,2.28,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2018,Hawaii,15,4.48,3.67,0.81,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Idaho,16,2.13,1.83,0.3,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2018,Illinois,17,9.61,7.89,1.72,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Indiana,18,7.18,6.24,0.94,payment_error_rate_sheet,,,,,,,,9,0,mixed,5000,bbce_limits_by_state_month
+2018,Iowa,19,10.02,8.91,1.11,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Kansas,20,5.86,4.83,1.03,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Kentucky,21,7.17,6.42,0.76,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Louisiana,22,2.7,2.17,0.53,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Maine,23,12.3,9.84,2.46,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Maryland,24,7.32,6.22,1.1,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Massachusetts,25,4.46,3.2,1.26,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Michigan,26,11.53,8.91,2.62,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2018,Minnesota,27,9.13,6.76,2.36,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Mississippi,28,2.92,2.43,0.49,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Missouri,29,9.07,7.75,1.32,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Montana,30,9.68,7.97,1.7,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Nebraska,31,4.79,4.05,0.74,payment_error_rate_sheet,,,,,,,,12,0,raised,25000,bbce_limits_by_state_month
+2018,Nevada,32,5.88,5.22,0.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,New Hampshire,33,5.61,4.44,1.18,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,New Jersey,34,6.16,4.23,1.93,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,New Mexico,35,8.72,6.86,1.87,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,New York,36,7.72,6.8,0.92,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,North Carolina,37,4.97,3.74,1.23,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,North Dakota,38,4.52,3.33,1.18,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Ohio,39,7.46,6.03,1.43,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Oklahoma,40,6.98,5.86,1.12,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Oregon,41,8.86,8.15,0.71,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Pennsylvania,42,6.51,5.26,1.24,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Rhode Island,44,13.81,12.31,1.5,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,South Carolina,45,5.27,4.7,0.57,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,South Dakota,46,1.04,0.9,0.13,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Tennessee,47,4.19,3.58,0.61,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Texas,48,4.84,3.37,1.48,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2018,Utah,49,5.97,5.21,0.76,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Vermont,50,3.56,3.35,0.21,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Virgin Islands,78,6.87,5.85,1.02,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2018,Virginia,51,9.62,7.89,1.73,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2018,Washington,53,6.59,5.86,0.73,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,West Virginia,54,6.75,5.6,1.15,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Wisconsin,55,7.94,6.65,1.28,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2018,Wyoming,56,4.21,3.15,1.06,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2019,Alabama,1,7.29,6.87,0.42,payment_error_rate_sheet,2.5,0,0,undetermined,0.182,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Alaska,2,11.19,9.07,2.12,payment_error_rate_sheet,13.58,0,0,undetermined,1.52,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Arizona,4,5.24,4.41,0.84,payment_error_rate_sheet,3.56,0,0,undetermined,0.187,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Arkansas,5,5.91,5.48,0.43,payment_error_rate_sheet,11.23,0,0,undetermined,0.664,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,California,6,7.31,6.42,0.89,payment_error_rate_sheet,1.84,0,13.25,undetermined,0.135,0,0.118,12,12,none,,bbce_limits_by_state_month
+2019,Colorado,8,8.67,6.91,1.76,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Connecticut,9,10.5,9.08,1.42,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Delaware,10,13.16,11.04,2.12,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,District of Columbia,11,15.74,13.3,2.44,payment_error_rate_sheet,0.17,0.21,0,undetermined,0.027,0.028,0,12,12,none,,bbce_limits_by_state_month
+2019,Florida,12,5.33,4.56,0.77,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Georgia,13,9.3,7.45,1.85,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Guam,66,11.89,9.74,2.15,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_asset_csv
+2019,Hawaii,15,6.21,4.45,1.76,payment_error_rate_sheet,0.36,0.69,0,undetermined,0.022,0.031,0,12,12,none,,bbce_limits_by_state_month
+2019,Idaho,16,1.25,1.02,0.23,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2019,Illinois,17,8.84,7.42,1.41,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Indiana,18,9.2,7.69,1.51,payment_error_rate_sheet,7.52,0,0,undetermined,0.692,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2019,Iowa,19,12.47,10.78,1.68,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Kansas,20,7.1,6.59,0.51,payment_error_rate_sheet,6.89,0,0,undetermined,0.489,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Kentucky,21,7.11,5.91,1.2,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Louisiana,22,3.79,3.26,0.53,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Maine,23,19.12,15.66,3.46,payment_error_rate_sheet,2.2,0,0,undetermined,0.421,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Maryland,24,8.43,6.82,1.61,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Massachusetts,25,4.89,3.96,0.93,payment_error_rate_sheet,1.88,2.38,0,undetermined,0.092,0.094,0,12,12,none,,bbce_limits_by_state_month
+2019,Michigan,26,12.44,9.71,2.73,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2019,Minnesota,27,9.78,7.83,1.94,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Mississippi,28,6.57,5.3,1.27,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,9,9,mixed,,bbce_limits_by_state_month
+2019,Missouri,29,5.92,5.05,0.87,payment_error_rate_sheet,4.72,0.65,0,undetermined,0.279,0.033,0,0,0,federal,,bbce_limits_by_state_month
+2019,Montana,30,7.29,5.32,1.96,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Nebraska,31,5.55,4.77,0.78,payment_error_rate_sheet,3.98,0,0,undetermined,0.221,0,0,12,0,raised,25000,bbce_limits_by_state_month
+2019,Nevada,32,6.69,6.1,0.59,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,New Hampshire,33,8.53,6.7,1.83,payment_error_rate_sheet,3.75,0,0,undetermined,0.32,0,0,12,12,none,,bbce_limits_by_state_month
+2019,New Jersey,34,8.47,5.21,3.26,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,New Mexico,35,9.34,7.32,2.02,payment_error_rate_sheet,0.34,0.58,0,undetermined,0.032,0.042,0,12,12,none,,bbce_limits_by_state_month
+2019,New York,36,6.3,5.94,0.37,payment_error_rate_sheet,0.72,0,12.45,undetermined,0.045,0,0.046,12,12,none,,bbce_limits_by_state_month
+2019,North Carolina,37,5.78,4.2,1.59,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,North Dakota,38,4.92,3.95,0.96,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Ohio,39,8.04,6.56,1.48,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Oklahoma,40,8.09,7.03,1.06,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Oregon,41,9.74,8.93,0.81,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Pennsylvania,42,7.01,5.83,1.17,payment_error_rate_sheet,0.35,0.47,0,undetermined,0.025,0.027,0,12,12,none,,bbce_limits_by_state_month
+2019,Rhode Island,44,22.66,21.57,1.09,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,South Carolina,45,5.09,4.11,0.98,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,South Dakota,46,2.41,1.91,0.5,payment_error_rate_sheet,18.65,0,0,undetermined,0.449,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Tennessee,47,6.72,5.88,0.84,payment_error_rate_sheet,9.05,0,0,undetermined,0.608,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Texas,48,6.6,5.18,1.43,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2019,Utah,49,4.33,3.62,0.71,payment_error_rate_sheet,12.95,0,0,undetermined,0.561,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Vermont,50,3.01,2.56,0.45,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Virgin Islands,78,6.76,5.28,1.49,payment_error_rate_sheet,9.64,0,0,undetermined,0.652,0,0,12,12,none,,bbce_asset_csv
+2019,Virginia,51,10.52,9.65,0.87,payment_error_rate_sheet,2.98,0,0,undetermined,0.313,0,0,0,0,federal,,bbce_limits_by_state_month
+2019,Washington,53,4.88,4.1,0.78,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,West Virginia,54,7.44,5.66,1.78,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Wisconsin,55,5.4,4.64,0.76,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,12,12,none,,bbce_limits_by_state_month
+2019,Wyoming,56,2.42,2.25,0.17,payment_error_rate_sheet,0,0,0,undetermined,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2022,Alabama,1,4.68,3.96,0.72,payment_error_rate_sheet,2.41,2.85,0,error_dollars,0.113,0.113,0,12,12,none,,bbce_limits_by_state_month
+2022,Alaska,2,56.97,56.69,0.29,payment_error_rate_sheet,6.96,6.99,0,error_dollars,3.965,3.963,0,0,0,federal,,bbce_limits_by_state_month
+2022,Arizona,4,11.39,9.62,1.77,payment_error_rate_sheet,2.07,2.42,0,error_dollars,0.236,0.233,0,12,12,none,,bbce_limits_by_state_month
+2022,Arkansas,5,11.31,10.21,1.1,payment_error_rate_sheet,22.32,24.72,0,error_dollars,2.524,2.524,0,0,0,federal,,bbce_limits_by_state_month
+2022,California,6,11.1,9.59,1.51,payment_error_rate_sheet,1.99,2.3,0,error_dollars,0.221,0.221,0,12,12,none,,bbce_limits_by_state_month
+2022,Colorado,8,7.31,5.29,2.02,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Connecticut,9,8.93,7.21,1.73,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Delaware,10,22.43,18.61,3.83,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,District of Columbia,11,18.95,14.55,4.4,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Florida,12,8.59,7.45,1.15,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Georgia,13,14.98,11.75,3.23,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Guam,66,16.31,12.68,3.63,payment_error_rate_sheet,6.89,9.13,0,error_dollars,1.124,1.158,0,12,12,none,,bbce_asset_csv
+2022,Hawaii,15,21.78,19.65,2.13,payment_error_rate_sheet,0.44,0.48,0,error_dollars,0.096,0.094,0,12,12,none,,bbce_limits_by_state_month
+2022,Idaho,16,3.44,3.26,0.18,payment_error_rate_sheet,4.93,5.37,0,error_dollars,0.17,0.175,0,12,0,raised,5000,bbce_limits_by_state_month
+2022,Illinois,17,10.91,9.67,1.24,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Indiana,18,8.69,6.59,2.1,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2022,Iowa,19,8.6,6.78,1.82,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Kansas,20,9.07,8.74,0.33,payment_error_rate_sheet,21.53,22.32,0,error_dollars,1.953,1.951,0,0,0,federal,,bbce_limits_by_state_month
+2022,Kentucky,21,5.83,5.05,0.78,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Louisiana,22,7.19,6,1.2,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Maine,23,14.86,13.59,1.27,payment_error_rate_sheet,1.94,2.08,0,error_dollars,0.288,0.283,0,12,12,none,,bbce_limits_by_state_month
+2022,Maryland,24,35.56,32.65,2.91,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Massachusetts,25,11.77,10.77,1,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Michigan,26,13,10.22,2.78,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,0,raised,15000,bbce_limits_by_state_month
+2022,Minnesota,27,8.24,5.49,2.75,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Mississippi,28,7.79,6.63,1.16,payment_error_rate_sheet,13.66,17.32,0,error_dollars,1.064,1.148,0,0,0,federal,,bbce_limits_by_state_month
+2022,Missouri,29,13.03,12.02,1.01,payment_error_rate_sheet,1.87,2.02,0,error_dollars,0.244,0.243,0,0,0,federal,,bbce_limits_by_state_month
+2022,Montana,30,9.97,7.71,2.26,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Nebraska,31,7.34,6.39,0.95,payment_error_rate_sheet,5.14,5.93,0,error_dollars,0.377,0.379,0,12,0,raised,25000,bbce_limits_by_state_month
+2022,Nevada,32,7.22,6.1,1.12,payment_error_rate_sheet,0.59,0.69,0,error_dollars,0.043,0.042,0,12,12,none,,bbce_limits_by_state_month
+2022,New Hampshire,33,12.34,7.71,4.63,payment_error_rate_sheet,2.14,3.28,0,error_dollars,0.264,0.253,0,12,12,none,,bbce_limits_by_state_month
+2022,New Jersey,34,6.24,4.92,1.32,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,New Mexico,35,12.43,11.39,1.04,payment_error_rate_sheet,1.43,0.57,10.94,error_dollars,0.178,0.065,0.114,12,12,none,,bbce_limits_by_state_month
+2022,New York,36,12.89,10.35,2.54,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,North Carolina,37,19.07,17.44,1.63,payment_error_rate_sheet,0.66,0.76,0,error_dollars,0.126,0.133,0,12,12,none,,bbce_limits_by_state_month
+2022,North Dakota,38,9.51,8.06,1.45,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Ohio,39,7.1,6.14,0.96,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Oklahoma,40,8.89,7.67,1.22,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Oregon,41,22.99,21.76,1.23,payment_error_rate_sheet,0.5,0.53,0,error_dollars,0.115,0.115,0,12,12,none,,bbce_limits_by_state_month
+2022,Pennsylvania,42,14.44,12.54,1.91,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Rhode Island,44,14.59,12.18,2.41,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,South Carolina,45,9.19,7.49,1.7,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,South Dakota,46,3.07,2.68,0.39,payment_error_rate_sheet,7.28,8.33,0,error_dollars,0.223,0.223,0,0,0,federal,,bbce_limits_by_state_month
+2022,Tennessee,47,19.79,19.04,0.75,payment_error_rate_sheet,6.79,7.26,0,error_dollars,1.344,1.382,0,0,0,federal,,bbce_limits_by_state_month
+2022,Texas,48,7.86,5.26,2.6,payment_error_rate_sheet,2.54,3.79,0,error_dollars,0.2,0.199,0,12,0,raised,5000,bbce_limits_by_state_month
+2022,Utah,49,6.61,5.58,1.03,payment_error_rate_sheet,5.07,6.01,0,error_dollars,0.335,0.335,0,0,0,federal,,bbce_limits_by_state_month
+2022,Vermont,50,4.57,4.1,0.47,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Virgin Islands,78,7.22,5.95,1.28,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_asset_csv
+2022,Virginia,51,9.34,7.66,1.68,payment_error_rate_sheet,4.79,5.8,0,error_dollars,0.447,0.444,0,12,12,none,,bbce_limits_by_state_month
+2022,Washington,53,9.33,8.65,0.68,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,West Virginia,54,9.35,7.56,1.79,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Wisconsin,55,4.39,3.81,0.58,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2022,Wyoming,56,4.3,3.44,0.86,payment_error_rate_sheet,4.26,5.33,0,error_dollars,0.183,0.183,0,0,0,federal,,bbce_limits_by_state_month
+2023,Alabama,1,7.07,5.44,1.64,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Alaska,2,60.37,59.59,0.78,payment_error_rate_sheet,0.24,0.24,0,error_dollars,0.145,0.143,0,0,0,federal,,bbce_limits_by_state_month
+2023,Arizona,4,11.39,9.72,1.67,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Arkansas,5,9.57,8.76,0.81,payment_error_rate_sheet,18,19.57,0,error_dollars,1.723,1.714,0,0,0,federal,,bbce_limits_by_state_month
+2023,California,6,13.4,11.61,1.78,payment_error_rate_sheet,0.8,0.94,0,error_dollars,0.107,0.109,0,12,12,none,,bbce_limits_by_state_month
+2023,Colorado,8,8.61,6.45,2.16,payment_error_rate_sheet,1.07,0,4.14,error_dollars,0.092,0,0.089,12,12,none,,bbce_limits_by_state_month
+2023,Connecticut,9,8.91,7.33,1.58,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Delaware,10,22.8,19.23,3.57,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,District of Columbia,11,20.26,15.68,4.58,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Florida,12,12.6,11.25,1.35,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Georgia,13,12.07,9.12,2.95,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Guam,66,18.01,15.22,2.79,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_asset_csv
+2023,Hawaii,15,20.94,19.97,0.97,payment_error_rate_sheet,1.32,1.37,0,error_dollars,0.276,0.274,0,12,12,none,,bbce_limits_by_state_month
+2023,Idaho,16,3.42,2.96,0.46,payment_error_rate_sheet,7.72,8.62,0,error_dollars,0.264,0.255,0,12,0,raised,5000,bbce_limits_by_state_month
+2023,Illinois,17,9.91,8,1.91,payment_error_rate_sheet,1.2,0.83,2.89,error_dollars,0.119,0.066,0.055,12,12,none,,bbce_limits_by_state_month
+2023,Indiana,18,10.46,8.96,1.5,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2023,Iowa,19,5.19,4.43,0.76,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Kansas,20,12.07,11.33,0.74,payment_error_rate_sheet,18.59,19.82,0,error_dollars,2.244,2.246,0,0,0,federal,,bbce_limits_by_state_month
+2023,Kentucky,21,7.27,6.32,0.95,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Louisiana,22,6.65,5.2,1.44,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Maine,23,13.48,10.08,3.41,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Maryland,24,18.98,15.07,3.91,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Massachusetts,25,9.86,8.97,0.89,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Michigan,26,10.72,8.69,2.03,payment_error_rate_sheet,0.18,0.22,0,error_dollars,0.019,0.019,0,12,3,mixed,15000,bbce_limits_by_state_month
+2023,Minnesota,27,6.4,4.95,1.46,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Mississippi,28,10.15,8.63,1.53,payment_error_rate_sheet,18.19,22.2,0,error_dollars,1.846,1.916,0,0,0,federal,,bbce_limits_by_state_month
+2023,Missouri,29,10.54,10.02,0.52,payment_error_rate_sheet,7.8,8.17,0,error_dollars,0.822,0.819,0,0,0,federal,,bbce_limits_by_state_month
+2023,Montana,30,6.04,5.25,0.79,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Nebraska,31,7.06,5.95,1.11,payment_error_rate_sheet,6.98,8.12,0,error_dollars,0.493,0.483,0,12,0,raised,25000,bbce_limits_by_state_month
+2023,Nevada,32,6.71,5.6,1.11,payment_error_rate_sheet,5.48,6.95,0,error_dollars,0.368,0.389,0,12,12,none,,bbce_limits_by_state_month
+2023,New Hampshire,33,12.53,9.82,2.71,payment_error_rate_sheet,1.05,1.27,0,error_dollars,0.132,0.125,0,12,12,none,,bbce_limits_by_state_month
+2023,New Jersey,34,35.7,33.48,2.22,payment_error_rate_sheet,1.01,1.08,0,error_dollars,0.361,0.362,0,12,12,none,,bbce_limits_by_state_month
+2023,New Mexico,35,14.4,13.45,0.95,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,New York,36,12.68,11.22,1.46,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,North Carolina,37,9.72,8.16,1.56,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,North Dakota,38,9.51,7.83,1.68,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Ohio,39,7.01,5.42,1.6,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Oklahoma,40,10.64,9.61,1.03,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Oregon,41,16.76,15.27,1.49,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Pennsylvania,42,16.61,15.03,1.58,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Rhode Island,44,12.4,9.75,2.65,payment_error_rate_sheet,0.68,0.85,0,error_dollars,0.084,0.083,0,12,12,none,,bbce_limits_by_state_month
+2023,South Carolina,45,22.57,20.94,1.63,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,South Dakota,46,3.27,2.87,0.4,payment_error_rate_sheet,10.63,12.14,0,error_dollars,0.348,0.348,0,0,0,federal,,bbce_limits_by_state_month
+2023,Tennessee,47,12.56,11.54,1.02,payment_error_rate_sheet,3.62,3.63,3.5,error_dollars,0.455,0.419,0.036,0,0,federal,,bbce_limits_by_state_month
+2023,Texas,48,6.7,4.54,2.15,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,0,raised,5000,bbce_limits_by_state_month
+2023,Utah,49,5.09,4.32,0.77,payment_error_rate_sheet,5.17,6.09,0,error_dollars,0.263,0.263,0,0,0,federal,,bbce_limits_by_state_month
+2023,Vermont,50,3.45,2.82,0.64,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Virgin Islands,78,10.29,8.54,1.75,payment_error_rate_sheet,2.56,2.98,0,error_dollars,0.263,0.254,0,12,12,none,,bbce_asset_csv
+2023,Virginia,51,9.86,8.15,1.71,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Washington,53,6.74,5.67,1.07,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,West Virginia,54,10.98,9.83,1.15,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Wisconsin,55,5.15,4.74,0.41,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,12,12,none,,bbce_limits_by_state_month
+2023,Wyoming,56,5.19,4.33,0.86,payment_error_rate_sheet,0,0,0,error_dollars,0,0,0,0,0,federal,,bbce_limits_by_state_month
+2024,Alabama,1,8.32,7.32,0.99,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Alaska,2,24.66,22.5,2.16,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Arizona,4,8.84,7.56,1.28,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Arkansas,5,9.56,7.97,1.59,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,California,6,10.98,9.01,1.98,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Colorado,8,9.97,7.91,2.06,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Connecticut,9,10.25,8.61,1.65,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Delaware,10,12.37,10.49,1.88,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,District of Columbia,11,17.38,13.62,3.76,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Florida,12,15.13,13.05,2.08,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Georgia,13,15.65,13.59,2.06,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Guam,66,9.72,7.88,1.84,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2024,Hawaii,15,6.68,5.87,0.8,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Idaho,16,3.59,3.02,0.57,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2024,Illinois,17,11.56,10.64,0.93,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Indiana,18,9.52,7.42,2.1,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2024,Iowa,19,6.14,5.3,0.84,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Kansas,20,9.98,9.43,0.55,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Kentucky,21,9.11,8.23,0.88,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Louisiana,22,6.62,5.14,1.48,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Maine,23,10.26,8.57,1.68,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Maryland,24,13.64,8.85,4.79,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Massachusetts,25,14.1,13.03,1.07,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Michigan,26,9.53,8.03,1.5,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Minnesota,27,8.98,6.32,2.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Mississippi,28,10.69,8.93,1.76,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Missouri,29,9.42,8.16,1.26,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Montana,30,8.89,6.47,2.41,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Nebraska,31,5.5,4.64,0.86,payment_error_rate_sheet,,,,,,,,12,0,raised,25000,bbce_limits_by_state_month
+2024,Nevada,32,5.94,5.63,0.32,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,New Hampshire,33,7.57,4.52,3.05,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,New Jersey,34,14.33,12.11,2.22,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,New Mexico,35,14.61,13.07,1.54,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,New York,36,14.09,12.65,1.44,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,North Carolina,37,10.21,8.11,2.1,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,North Dakota,38,7.91,5.72,2.19,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Ohio,39,9.01,7.67,1.34,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Oklahoma,40,10.87,9.63,1.25,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Oregon,41,14.06,12.66,1.4,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Pennsylvania,42,10.76,9.49,1.27,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Rhode Island,44,12.29,10.61,1.68,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,South Carolina,45,9.25,7.89,1.36,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,South Dakota,46,3.28,2.43,0.85,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Tennessee,47,9.47,8.43,1.04,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Texas,48,8.32,5.77,2.55,payment_error_rate_sheet,,,,,,,,12,0,raised,5000,bbce_limits_by_state_month
+2024,Utah,49,5.74,5.09,0.65,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2024,Vermont,50,5.13,4.74,0.39,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Virgin Islands,78,3.54,3,0.54,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2024,Virginia,51,11.5,9.54,1.96,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Washington,53,6.06,5.79,0.26,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,West Virginia,54,9.43,8.57,0.86,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Wisconsin,55,4.47,3.81,0.66,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_limits_by_state_month
+2024,Wyoming,56,5.12,3.27,1.85,payment_error_rate_sheet,,,,,,,,0,0,federal,,bbce_limits_by_state_month
+2025,Alabama,1,9.52,8.82,0.7,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Alaska,2,23.15,20.58,2.57,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Arizona,4,10.8,8.63,2.16,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Arkansas,5,8.81,7.97,0.84,payment_error_rate_sheet,,,,,,,,,,,,
+2025,California,6,10.93,10.06,0.87,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Colorado,8,10.09,8.52,1.57,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Connecticut,9,9.08,7.43,1.65,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Delaware,10,16,14.55,1.45,payment_error_rate_sheet,,,,,,,,,,,,
+2025,District of Columbia,11,18.66,15.33,3.33,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Florida,12,12.97,11.54,1.43,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Georgia,13,15.21,13.62,1.59,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Guam,66,11.7,9.52,2.18,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2025,Hawaii,15,10.92,9.94,0.98,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Idaho,16,3.85,3.45,0.4,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Illinois,17,14.67,13.33,1.33,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Indiana,18,9.77,7.73,2.04,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Iowa,19,5.34,4.63,0.71,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Kansas,20,9.44,8.46,0.98,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Kentucky,21,4.7,4.02,0.67,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Louisiana,22,8.14,6.84,1.3,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Maine,23,10.81,9.33,1.48,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Maryland,24,13.08,10.89,2.19,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Massachusetts,25,12.49,11.83,0.66,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Michigan,26,9.89,8.66,1.23,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Minnesota,27,12.58,9.86,2.72,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Mississippi,28,9.51,7.57,1.94,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Missouri,29,8.67,8.24,0.43,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Montana,30,8.86,7.51,1.35,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Nebraska,31,5.9,4.82,1.08,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Nevada,32,6.22,5.69,0.53,payment_error_rate_sheet,,,,,,,,,,,,
+2025,New Hampshire,33,8.85,6.15,2.7,payment_error_rate_sheet,,,,,,,,,,,,
+2025,New Jersey,34,6.86,4.81,2.05,payment_error_rate_sheet,,,,,,,,,,,,
+2025,New Mexico,35,16.81,15.76,1.06,payment_error_rate_sheet,,,,,,,,,,,,
+2025,New York,36,13.18,12.06,1.12,payment_error_rate_sheet,,,,,,,,,,,,
+2025,North Carolina,37,7.36,5.76,1.6,payment_error_rate_sheet,,,,,,,,,,,,
+2025,North Dakota,38,9.89,7.48,2.4,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Ohio,39,6.76,5.1,1.66,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Oklahoma,40,11.04,9.63,1.41,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Oregon,41,14.14,13.88,0.26,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Pennsylvania,42,9.21,8.03,1.18,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Rhode Island,44,12.42,11.63,0.79,payment_error_rate_sheet,,,,,,,,,,,,
+2025,South Carolina,45,8.8,7.83,0.97,payment_error_rate_sheet,,,,,,,,,,,,
+2025,South Dakota,46,2.47,2.05,0.42,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Tennessee,47,9.44,7.84,1.6,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Texas,48,9.34,6.99,2.35,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Utah,49,5.54,4.64,0.89,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Vermont,50,5.38,5.06,0.32,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Virgin Islands,78,5.36,4.17,1.19,payment_error_rate_sheet,,,,,,,,12,12,none,,bbce_asset_csv
+2025,Virginia,51,12.32,10.3,2.02,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Washington,53,6.98,6.15,0.83,payment_error_rate_sheet,,,,,,,,,,,,
+2025,West Virginia,54,6.69,6.22,0.46,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Wisconsin,55,5.72,5.32,0.4,payment_error_rate_sheet,,,,,,,,,,,,
+2025,Wyoming,56,3.96,3.55,0.41,payment_error_rate_sheet,,,,,,,,,,,,

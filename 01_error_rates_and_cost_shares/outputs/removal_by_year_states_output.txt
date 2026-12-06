@@ -1,0 +1,513 @@
+BBCE removal analysis, 2026-12-01 09:39 
+
+== PART A. SIPP ==
+  SIPP 2023 (December 2022, FY2023 limits $2,750 / $4,250): 2,348 SNAP households
+  SIPP 2024 (December 2023, FY2024 limits $2,750 / $4,250): 1,964 SNAP households
+  SIPP 2025 (December 2024, FY2025 limits $3,000 / $4,500): 1,880 SNAP households
+Over the asset limit: 9.6% of exposed SNAP households in BBCE states, 1.3% in non-BBCE states (test already applies; effective n 149)
+Survey-error factor 0.86 (range 0.67-1.00)
+
+Improved asset model: 3913 SIPP households, 14.7% over the limit. Odds ratios:
+               term odds_ratio       p
+             <char>      <num>   <num>
+ 1:     (Intercept)       0.05 7.3e-12
+ 2:         size_b2       1.97 5.7e-06
+ 3:         size_b3       2.11 3.3e-03
+ 4:        size_b4+       5.15 5.3e-12
+ 5:        kidsTRUE       0.34 5.3e-08
+ 6:         eodTRUE       0.66 3.9e-02
+ 7:        earnTRUE       0.85 3.2e-01
+ 8:          ssTRUE       0.74 1.5e-01
+ 9:         ssiTRUE       0.48 6.4e-03
+10:        tanfTRUE       0.51 2.3e-01
+11:       inc_b1-50       3.41 6.3e-08
+12:     inc_b51-100       2.71 5.8e-05
+13:    inc_b101-130       4.16 4.4e-08
+14:    inc_b131-165       4.64 5.9e-09
+15:    inc_b166-200       5.42 4.5e-09
+16:       inc_b200+      14.75 1.6e-24
+17:     shel_b1-500       0.87 7.1e-01
+18:  shel_b501-1000       0.62 2.2e-01
+19: shel_b1001-1500       0.59 1.7e-01
+20:     shel_b1500+       1.04 9.1e-01
+21:   gl_grp131-199       1.32 2.1e-01
+22:       gl_grp200       1.45 3.6e-02
+23:          yr2024       0.86 2.1e-01
+24:          yr2025       1.11 3.8e-01
+               term odds_ratio       p
+Observed vs predicted by tenth of predicted risk (%):
+Key: <dec>
+      dec     n observed predicted
+    <int> <int>    <num>     <num>
+ 1:     1   392      1.9       3.1
+ 2:     2   392      5.3       5.1
+ 3:     3   399      6.1       6.5
+ 4:     4   382      6.8       7.9
+ 5:     5   393     13.5       9.2
+ 6:     6   390     10.6      10.9
+ 7:     7   391     12.4      13.2
+ 8:     8   393     15.5      17.2
+ 9:     9   389     26.6      25.5
+10:    10   392     44.3      44.2
+USDA-style model: 3017 SIPP households (all BBCE states, SIPP income-eligible), 9.5% over the limit
+
+State adjustment (largest samples):
+             state     n ratio weight   adj
+            <char> <int> <num>  <num> <num>
+ 1:     California   600  1.29   0.91  1.26
+ 2:       New York   388  1.05   0.86  1.04
+ 3:        Florida   297  0.52   0.84  0.60
+ 4:       Illinois   187  0.88   0.76  0.91
+ 5:   Pennsylvania   172  0.85   0.77  0.88
+ 6: North Carolina   164  0.85   0.77  0.89
+ 7:        Georgia   153  1.29   0.58  1.17
+ 8:  Massachusetts   131  1.03   0.65  1.02
+ 9:       Michigan   128  0.78   0.68  0.85
+10:           Ohio   121  0.98   0.64  0.99
+11:      Louisiana   118  0.64   0.57  0.79
+12:     Washington   108  1.71   0.60  1.43
+13:       Virginia   107  0.51   0.70  0.66
+14:         Oregon   103  2.16   0.67  1.78
+15:        Alabama   101  0.78   0.43  0.90
+
+States with their own asset test: 1.8% between the federal and state limit (n = 358)
+Over-the-limit households with resources under $5,000 (spend-down scenario): 15% (USDA: 25%)
+
+States with their own asset limit: the removal script's single rate is 1.82% (358 survey households in those states)
+Rates measured on the no-asset-test states, by the state's limit and elderly or disabled member:
+   elderly_disabled_i state_limit households n_band over_federal
+               <lgcl>       <num>      <int>  <int>        <num>
+1:              FALSE        5000       1206     54   0.11355366
+2:               TRUE        5000       1453      9   0.07720021
+3:              FALSE       15000       1206    102   0.11355366
+4:               TRUE       15000       1453     61   0.07720021
+5:              FALSE       25000       1206    122   0.11355366
+6:               TRUE       25000       1453     75   0.07720021
+   over_state_limit   band_rate band_share
+              <num>       <num>      <num>
+1:       0.07227870 0.044490696 0.39180327
+2:       0.07187448 0.005738149 0.07432815
+3:       0.03917603 0.077410259 0.68170641
+4:       0.03754599 0.041201152 0.53369225
+5:       0.02517702 0.090659173 0.79838177
+6:       0.02590405 0.052660271 0.68212604
+   state_limit households n_band over_federal over_state_limit  band_rate
+         <num>      <int>  <int>        <num>            <num>      <num>
+1:        5000       2659     63   0.09640126       0.07208798 0.02620214
+2:       15000       2659    163   0.09640126       0.03840694 0.06031067
+3:       25000       2659    197   0.09640126       0.02552005 0.07273747
+   band_share
+        <num>
+1:  0.2718029
+2:  0.6256212
+3:  0.7545283
+FY2019: 39,239 cases; 130 percent limit equals the file's gross screen in 100.00% of cases, the net limit in 100.00%
+net-only households: share elderly or disabled, and share of one or two people
+    grp   n eld_dis_pct size_1_2_pct
+1 cliff  99        95.9         98.4
+2 leave 706        99.5         99.7
+FY2022: 37,680 cases; 130 percent limit equals the file's gross screen in 99.81% of cases, the net limit in 99.81%
+net-only households: share elderly or disabled, and share of one or two people
+    grp    n eld_dis_pct size_1_2_pct
+1 cliff  217        97.3         85.1
+2 leave 1169        98.9         93.2
+FY2023: 40,070 cases; 130 percent limit equals the file's gross screen in 99.77% of cases, the net limit in 99.91%
+net-only households: share elderly or disabled, and share of one or two people
+    grp    n eld_dis_pct size_1_2_pct
+1 cliff  280        96.1         82.8
+2 leave 1350        99.3         91.4
+FY2024: 40,497 cases; 130 percent limit equals the file's gross screen in 99.91% of cases, the net limit in 99.76%
+net-only households: share elderly or disabled, and share of one or two people
+    grp    n eld_dis_pct size_1_2_pct
+1 cliff  337        97.6         86.4
+2 leave 1223        98.6         91.8
+
+Current policy, pooled, all states:
+ income_leavers_households_pct asset_leavers_households_pct leave_on_income
+                       7.48659                     5.170631       -0.270496
+    cliff leave_on_assets
+ 0.649121       -0.342522
+
+Louisiana, pooled, by income test (its net income test, if it now applies one, would remove the net-only rows):
+               test effect cases households_pct benefits_pct mean_benefit
+      gross and net  leave    16          0.907        0.055       23.000
+         gross only  leave    30          1.656        1.068      243.696
+           net only  leave    37          2.214        0.206       35.180
+      gross and net  cliff    13          0.773        0.656      326.787
+         gross only  cliff    14          0.847        0.967      439.753
+           net only  cliff     5          0.250        0.197      304.744
+             assets  leave    NA          5.293        6.992      499.101
+ all households now         1727        100.000      100.000      377.857
+ error_rate_of_group points
+               0.000  0.003
+               9.129 -0.045
+              30.621 -0.054
+              87.818  0.080
+              57.003  0.416
+              89.461  0.021
+               6.606 -0.132
+               4.976     NA
+
+Pooled breakout, all states:
+                                          1
+cases                          80567.000000
+households_millions               19.833367
+now                                6.896205
+leave_on_income                   -0.270800
+leave_on_assets                   -0.342376
+cliff                              0.654669
+eligible_after                     4.568611
+income_leavers_households_pct      7.492527
+income_leavers_benefits_pct        2.420459
+asset_leavers_households_pct       5.315003
+asset_leavers_benefits_pct         6.689707
+cliff_cases                     1770.000000
+cliff_households_pct               2.404323
+cliff_with_error_now_pct          84.445978
+cliff_whole_allotment              2.369087
+cliff_error_now                    1.714418
+cliff_mean_allotment             356.833335
+cliff_mean_error_now             258.226619
+income_leavers_cases            5495.000000
+income_leavers_error_share_pct     6.252208
+income_leavers_error_rate         17.813356
+asset_leavers_error_share_pct     10.939431
+asset_leavers_error_rate          11.277109
+cliff_no_error_cases             283.000000
+cliff_new_errors                   0.146229
+cliff_larger_errors                0.508440
+rate_after                         6.937698
+
+Pooled, all states, by test:
+               test effect cases households_pct benefits_pct mean_benefit
+      gross and net  leave  1164       1.558259     0.435579     97.11086
+         gross only  leave  1758       2.419364     1.589858    228.29594
+           net only  leave  2573       3.514904     0.395022     39.04353
+      gross and net  cliff   713       0.867460     0.970612    405.20349
+         gross only  cliff   440       0.623675     0.785837    456.30118
+           net only  cliff   617       0.913188     0.612638    242.95225
+             assets  leave    NA       5.315003     6.689707    437.26485
+ all households now        80567     100.000000   100.000000    347.40890
+ error_rate_of_group    points
+           31.608864 -0.110313
+           12.919317 -0.098134
+           22.298675 -0.062352
+           85.908080  0.136778
+           50.672731  0.387632
+           78.737925  0.130259
+           11.277109 -0.342376
+            6.896205        NA
+
+FY2023 and FY2024 pooled, all states:
+ cases households_millions      now leave_on_income    cliff leave_on_assets
+ 80567            19.83337 6.896205         -0.2708 0.654669       -0.342376
+ cliff_cases income_leavers_households_pct asset_leavers_households_pct
+        1770                      7.492527                     5.315003
+
+survey factor 0.86
+ fiscal_year                             group cases states benefits_billions
+        2019                       BBCE states 32254     40          44.05265
+        2019 BBCE states, 130-164% gross limit 10910     12          11.54109
+        2019 BBCE states, 165-200% gross limit 21344     28          32.51156
+        2019                        All states 39239     49          49.32996
+        2022                       BBCE states 31704     41          64.42443
+        2022 BBCE states, 130-164% gross limit  7996      9          14.22151
+        2022 BBCE states, 165-200% gross limit 23708     32          50.20293
+        2022                        All states 37680     49          68.94650
+        2023                       BBCE states 33874     41          75.94814
+        2023 BBCE states, 130-164% gross limit  7543      8          12.26121
+        2023 BBCE states, 165-200% gross limit 26331     33          63.68693
+        2023                        All states 40070     49          81.05406
+        2024                       BBCE states 34099     41          79.17481
+        2024 BBCE states, 130-164% gross limit  7476      8          12.48192
+        2024 BBCE states, 165-200% gross limit 26623     33          66.69289
+        2024                        All states 40497     49          84.31286
+      now leave_on_income leave_on_assets    cliff    change
+ 5.333038       -0.107503       -0.077312 0.194947  0.010132
+ 5.118247       -0.066991       -0.059774 0.130607  0.003842
+ 5.409285       -0.121317       -0.083139 0.218184  0.013728
+ 5.166831       -0.097463       -0.078365 0.172556 -0.003272
+ 6.619065       -0.341171       -0.293041 0.432151 -0.202061
+ 6.154381       -0.162053       -0.271626 0.363447 -0.070232
+ 6.750700       -0.390554       -0.298270 0.452185 -0.236639
+ 6.464099       -0.321693       -0.281864 0.401072 -0.202485
+ 6.792454       -0.276079       -0.313461 0.752840  0.163300
+ 7.066874       -0.096672       -0.185813 0.542062  0.259577
+ 6.739622       -0.313190       -0.340565 0.795268  0.141513
+ 6.589793       -0.263960       -0.306368 0.700280  0.129952
+ 7.392806       -0.293322       -0.391526 0.655059 -0.029789
+ 6.770497       -0.073027       -0.187796 0.588903  0.328080
+ 7.509274       -0.332910       -0.430060 0.667852 -0.095118
+ 7.190773       -0.279373       -0.378583 0.611443 -0.046513
+ fiscal_year                             group cliff_cases cliff_households_pct
+        2019                       BBCE states         308             0.958883
+        2019 BBCE states, 130-164% gross limit          48             0.541664
+        2019 BBCE states, 165-200% gross limit         260             1.108349
+        2019                        All states         308             0.851270
+        2022                       BBCE states         642             2.069901
+        2022 BBCE states, 130-164% gross limit         140             1.790476
+        2022 BBCE states, 165-200% gross limit         502             2.148096
+        2022                        All states         642             1.926012
+        2023                       BBCE states         837             2.332150
+        2023 BBCE states, 130-164% gross limit         124             1.817630
+        2023 BBCE states, 165-200% gross limit         713             2.431560
+        2023                        All states         837             2.175847
+        2024                       BBCE states         933             2.804458
+        2024 BBCE states, 130-164% gross limit         166             2.440169
+        2024 BBCE states, 165-200% gross limit         767             2.870174
+        2024                        All states         933             2.625980
+ cliff_whole_allotment cliff_error_now cliff_gross_only cliff_gross_and_net
+              0.762495        0.567547         0.149316            0.018377
+              0.405409        0.274802         0.107796            0.004482
+              0.891457        0.673273         0.164311            0.023395
+              0.674916        0.502360         0.132166            0.016266
+              1.908892        1.476740         0.236506            0.101862
+              1.763428        1.399982         0.159533            0.145579
+              1.951307        1.499123         0.258951            0.089115
+              1.771607        1.370536         0.219497            0.094536
+              2.406383        1.653543         0.466193            0.151332
+              2.060432        1.518370         0.305666            0.149711
+              2.476021        1.680752         0.498506            0.151659
+              2.238380        1.538100         0.433645            0.140767
+              2.670793        2.015734         0.368564            0.142484
+              2.261485        1.672582         0.334639            0.173028
+              2.749947        2.082095         0.375125            0.136577
+              2.492963        1.881520         0.344024            0.132997
+ cliff_net_only cliff_with_error_now_pct cliff_mean_allotment
+       0.027254                 81.22577             195.1036
+       0.018328                 85.29821             184.7310
+       0.030477                 80.51277             196.9196
+       0.024124                 81.22577             195.1036
+       0.093783                 85.72549             290.7492
+       0.058335                 88.26071             320.6020
+       0.104119                 85.13414             283.7859
+       0.087038                 85.72549             290.7492
+       0.135315                 84.33447             368.1289
+       0.086685                 88.24819             418.5204
+       0.145104                 83.76923             360.8510
+       0.125868                 84.33447             368.1289
+       0.144010                 84.53561             347.7534
+       0.081236                 82.28087             358.8372
+       0.156150                 84.88142             346.0535
+       0.134422                 84.53561             347.7534
+ cliff_mean_error_now
+             145.2214
+             125.2180
+             148.7236
+             145.2214
+             224.9269
+             254.5252
+             218.0230
+             224.9269
+             252.9593
+             308.4153
+             244.9500
+             252.9593
+             262.4608
+             265.3940
+             262.0109
+             262.4608
+
+by test, FY2024
+ fiscal_year               test effect cases households_pct benefits_pct
+        2024      gross and net  leave   526       1.494722     0.345127
+        2024         gross only  leave   814       2.349600     1.493641
+        2024           net only  leave  1223       3.403155     0.384273
+        2024      gross and net  cliff   374       1.020547     1.139192
+        2024         gross only  cliff   222       0.675495     0.813113
+        2024           net only  cliff   337       1.108416     0.718488
+        2024             assets  leave    NA       5.386660     6.801894
+        2024 all households now        34099     100.000000   100.000000
+ mean_benefit error_rate_of_group    points
+     80.96894           35.275845 -0.098420
+    222.92139           14.791349 -0.113020
+     39.59661           28.227315 -0.081882
+    407.60935           87.492523  0.142484
+    439.55037           54.672487  0.368564
+    236.69916           79.956449  0.144010
+    442.80222           12.336132 -0.391526
+    350.67070            7.392806        NA
+
+cliff by nature, FY2024
+ fiscal_year           table                 side
+        2024 cliff by nature               agency
+        2024 cliff by nature               client
+        2024 cliff by nature               client
+        2024 cliff by nature         leans agency
+        2024 cliff by nature                 none
+        2024 cliff by nature                other
+        2024    no error now                 <NA>
+        2024    no error now                 <NA>
+        2024    no error now                 <NA>
+        2024            when all other households
+        2024            when all other households
+        2024            when all other households
+        2024            when all other households
+        2024            when                cliff
+        2024            when                cliff
+        2024            when                cliff
+        2024            when                cliff
+        2024            when      leave on income
+        2024            when      leave on income
+        2024            when      leave on income
+        2024            when      leave on income
+        2024           about all other households
+        2024           about all other households
+        2024           about all other households
+        2024           about all other households
+        2024           about all other households
+        2024           about                cliff
+        2024           about                cliff
+        2024           about                cliff
+        2024           about                cliff
+        2024           about      leave on income
+        2024           about      leave on income
+        2024           about      leave on income
+        2024           about      leave on income
+        2024           about      leave on income
+                                                     kind cases
+        all income from the source known but not included    60
+                              unreported source of income   312
+                         went from unemployed to employed    62
+            more income from a known source than budgeted   169
+                                     no error counted now   158
+                                            other natures   172
+                      median recorded difference, dollars    NA
+                     largest recorded difference, dollars    NA
+         median verified gross income, percent of poverty    NA
+                                                 after it   828
+ before the month of the most recent certification action   312
+                                             date unknown     7
+                                            in that month  1030
+                                                 after it   420
+ before the month of the most recent certification action    69
+                                             date unknown     3
+                                            in that month   283
+                                                 after it    73
+ before the month of the most recent certification action    20
+                                             date unknown     1
+                                            in that month    78
+                                               deductions   916
+                                            earned income   611
+                                      non-financial rules   165
+                                                    other    11
+                                          unearned income   474
+                                               deductions    41
+                                            earned income   561
+                                      non-financial rules    44
+                                          unearned income   129
+                                               deductions    43
+                                            earned income    82
+                                      non-financial rules    23
+                                                    other     1
+                                          unearned income    23
+ benefits_pct_of_all share_of_group_benefits already_error_pct     points
+            0.252441                9.451906          78.43425   0.054441
+            0.916604               34.319560          85.87425   0.129477
+            0.232078                8.689497          91.95540   0.018670
+            0.556970               20.854117          73.30216   0.148699
+            0.160081                5.993753           0.00000   0.160081
+            0.552618               20.691168          73.99813   0.143691
+                  NA                      NA                NA  34.000000
+                  NA                      NA                NA  56.000000
+                  NA                      NA                NA 135.478508
+                  NA                      NA                NA  37.302952
+                  NA                      NA                NA  14.543660
+                  NA                      NA                NA   0.476855
+                  NA                      NA                NA  47.676533
+                  NA                      NA                NA  51.322456
+                  NA                      NA                NA  10.147717
+                  NA                      NA                NA   0.290380
+                  NA                      NA                NA  38.239447
+                  NA                      NA                NA  52.690860
+                  NA                      NA                NA   9.943578
+                  NA                      NA                NA   1.155465
+                  NA                      NA                NA  36.210096
+                  NA                      NA                NA  31.686695
+                  NA                      NA                NA  35.216354
+                  NA                      NA                NA   9.383054
+                  NA                      NA                NA   0.358331
+                  NA                      NA                NA  23.355566
+                  NA                      NA                NA   4.278519
+                  NA                      NA                NA  73.860461
+                  NA                      NA                NA   5.117847
+                  NA                      NA                NA  16.743174
+                  NA                      NA                NA  19.381847
+                  NA                      NA                NA  43.482666
+                  NA                      NA                NA  23.952639
+                  NA                      NA                NA   0.179795
+                  NA                      NA                NA  13.003053
+
+states whose BBCE status in the QC file differs from the state table
+[1] fiscal_year state       asset_rule  bbce_gross  bbce_by_qc  benefits   
+<0 rows> (or 0-length row.names)
+
+== people ==
+ fiscal_year households_millions people_millions benefits_billions
+        2019            17.11833        34.30900          49.32996
+        2022            18.98555        36.05526          68.94650
+        2023            19.73442        37.28394          81.05406
+        2024            19.93231        37.20867          84.31286
+ income_leavers_households_pct asset_leavers_households_pct
+                      4.228205                     4.880258
+                      7.433221                     5.252950
+                      8.150335                     5.547582
+                      6.841250                     5.084732
+ income_leavers_people_pct asset_leavers_people_pct income_leavers_benefits_pct
+                  3.807467                 6.012519                    0.935591
+                  7.948636                 6.387266                    2.139174
+                  9.392889                 6.755946                    2.766734
+                  7.522185                 6.240455                    2.087569
+ asset_leavers_benefits_pct benefits_no_longer_issued_pct
+                   5.923913                      6.859504
+                   6.662822                      8.801996
+                   7.004185                      9.770919
+                   6.387385                      8.474953
+
+== current policy ==
+       state cases      now leave_on_income leave_on_assets    cliff
+  All states 80567 6.896205       -0.270496       -0.342522 0.649121
+ BBCE states 64274 7.131243       -0.288586       -0.358953 0.712359
+       Idaho  1859 1.961396        0.000000        0.000000 0.000000
+     Indiana  1840 6.146628        0.000000        0.000000 0.000000
+   Louisiana  1727 4.975679       -0.095745        0.000000 0.547706
+ income_leavers_households_pct asset_leavers_households_pct
+                      7.486590                     5.170631
+                      8.081861                     5.581755
+                      0.000000                     0.000000
+                      0.000000                     0.000000
+                      4.776902                     0.000000
+       group               test effect cases households_pct benefits_pct
+  All states      gross and net  leave  1163       1.558053     0.435565
+  All states         gross only  leave  1756       2.418370     1.589368
+  All states           net only  leave  2558       3.510167     0.394543
+  All states      gross and net  cliff   695       0.857757     0.961436
+  All states         gross only  cliff   430       0.618452     0.779270
+  All states           net only  cliff   600       0.903663     0.607131
+  All states             assets  leave    NA       5.170631     6.480986
+  All states all households now        80567     100.000000   100.000000
+ BBCE states      gross and net  leave  1163       1.681936     0.473890
+ BBCE states         gross only  leave  1756       2.610659     1.729213
+ BBCE states           net only  leave  2558       3.789265     0.429258
+ BBCE states      gross and net  cliff   695       0.936752     1.055101
+ BBCE states         gross only  cliff   430       0.675408     0.855188
+ BBCE states           net only  cliff   600       0.986885     0.666279
+ BBCE states             assets  leave    NA       5.581755     7.051236
+ BBCE states all households now        64274     100.000000   100.000000
+ mean_benefit error_rate_of_group    points
+     97.12066           31.609854 -0.110313
+    228.31926           12.910940 -0.097967
+     39.04881           22.283931 -0.062217
+    406.15005           85.900629  0.135556
+    456.57494           50.656525  0.384519
+    243.44797           78.745034  0.129045
+    435.45026           11.440339 -0.342522
+    347.40890            6.896205        NA
+     97.12066           31.609854 -0.119138
+    228.31926           12.910940 -0.102645
+     39.04881           22.283931 -0.066803
+    406.15005           85.900629  0.148763
+    456.57494           50.656525  0.421979
+    243.44797           78.745034  0.141617
+    435.45026           11.440339 -0.358953
+    344.70221            7.131243        NA

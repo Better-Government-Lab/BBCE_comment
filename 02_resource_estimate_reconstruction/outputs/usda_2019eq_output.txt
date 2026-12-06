@@ -1,0 +1,119 @@
+q16: households 21.483M; in BBCE states 88.4%; pure PA 21.4%; fail federal income tests (BBCE states, not pure PA) 4.30%; in the equation's universe 64.9%
+   income failures by group: children 4.1; elderly 5.5; disabled 3.1; earnings 8.6; nochild 4.5 
+q23: households 21.353M; in BBCE states 94.3%; pure PA 21.8%; fail federal income tests (BBCE states, not pure PA) 9.71%; in the equation's universe 64.0%
+   income failures by group: children 12.5; elderly 9.2; disabled 6.9; earnings 22.7; nochild 8.3 
+2019 analysis, income: all 4.9; children 4.1; elderly 7.4; disabled 3.1; earnings 8.6; no children 5.5
+
+FY2016 fit for every reading of the undefined terms (2019 analysis: households 4.1, people 3.8, benefits 3.9, children 3.4, elderly 5.8, disabled 1.3, earnings 3.9, no children 4.6; Wisconsin 5.3)
+vgdef: which BBCE states are 'very generous' (gross limit >= 185, = 200, >= 160, > 130, or no asset limit). vehdef: which vehicle rules count as excluding 'most' vehicles.
+ast: other unearned income stands in for asset income. pct: logs of percent of poverty instead of the ratio. err16: mean absolute error on the figures not used to set parameters.
+
+     vgdef vehdef    ast    pct             cal const    age2    hh  pers   ben children elderly disabled earnings nochild  wi16 err16 hh_23 pers_23 ben_23 children_23 elderly_23 disabled_23 earnings_23 nochild_23 avg_ben_23
+    <char> <char> <lgcl> <lgcl>          <char> <num>   <num> <num> <num> <num>    <num>   <num>    <num>    <num>   <num> <num> <num> <num>   <num>  <num>       <num>      <num>       <num>       <num>      <num>      <num>
+ 1:   g160 narrow   TRUE  FALSE constant + age2 -7.04 0.00051   4.1   3.8   4.0      3.2     5.8      1.4      4.0     4.8   4.8  0.11   4.4     4.1    4.6         3.2        5.6         1.4         3.8        5.0      342.0
+ 2:   g160   wide   TRUE  FALSE constant + age2 -7.07 0.00051   4.1   3.8   4.0      3.2     5.8      1.4      4.0     4.8   4.7  0.11   4.4     4.1    4.5         3.2        5.6         1.4         3.8        5.0      341.9
+ 3:   g131 narrow   TRUE  FALSE constant + age2 -7.06 0.00050   4.1   3.8   4.1      3.3     5.8      1.4      4.0     4.7   4.6  0.11   4.4     4.1    4.6         3.3        5.6         1.4         3.9        5.0      345.2
+ 4:   g131   wide   TRUE  FALSE constant + age2 -7.08 0.00050   4.1   3.8   4.0      3.3     5.8      1.4      4.0     4.7   4.5  0.12   4.4     4.1    4.6         3.3        5.6         1.4         3.9        5.0      345.0
+ 5:   g200 narrow   TRUE  FALSE constant + age2 -6.76 0.00052   4.1   3.8   4.0      3.1     5.8      1.4      3.9     4.8   6.2  0.14   5.0     4.5    5.0         3.5        6.3         1.6         4.2        5.8      337.5
+ 6:   g200   wide   TRUE  FALSE constant + age2 -6.78 0.00052   4.1   3.8   4.0      3.1     5.8      1.4      3.9     4.8   6.1  0.14   5.0     4.5    5.1         3.5        6.3         1.6         4.2        5.8      337.4
+ 7:   g160 narrow  FALSE  FALSE constant + age2 -7.05 0.00056   4.1   3.8   4.0      3.1     5.8      1.5      4.0     4.8   4.5  0.16   4.4     4.0    4.5         3.1        5.7         1.5         3.7        5.1      338.6
+ 8:   g160   wide  FALSE  FALSE constant + age2 -7.07 0.00056   4.1   3.8   4.0      3.1     5.8      1.5      4.0     4.8   4.4  0.16   4.4     4.0    4.5         3.1        5.7         1.5         3.7        5.1      338.3
+ 9:   g131 narrow  FALSE  FALSE constant + age2 -7.06 0.00055   4.1   3.8   4.0      3.2     5.8      1.5      4.1     4.8   4.3  0.16   4.4     4.0    4.5         3.1        5.7         1.5         3.8        5.1      342.1
+10:   g131   wide  FALSE  FALSE constant + age2 -7.09 0.00055   4.1   3.8   4.0      3.1     5.8      1.5      4.1     4.8   4.2  0.16   4.4     4.0    4.5         3.1        5.7         1.5         3.8        5.1      341.7
+11:   noal narrow   TRUE  FALSE constant + age2 -6.95 0.00051   4.1   3.7   4.0      3.1     5.8      1.5      3.9     4.9   5.1  0.16   4.5     4.0    4.6         3.1        5.7         1.4         3.8        5.2      339.4
+12:   g185 narrow   TRUE  FALSE constant + age2 -6.87 0.00052   4.1   3.7   4.0      3.0     5.8      1.5      3.9     4.9   5.7  0.17   4.7     4.2    4.7         3.2        6.0         1.5         3.9        5.4      335.9
+13:   g185   wide   TRUE  FALSE constant + age2 -6.88 0.00052   4.1   3.7   4.0      3.0     5.8      1.5      3.9     4.9   5.6  0.17   4.7     4.2    4.7         3.2        6.0         1.5         4.0        5.5      335.8
+14:   noal   wide   TRUE  FALSE constant + age2 -6.98 0.00051   4.1   3.7   4.0      3.1     5.8      1.5      3.9     4.9   5.0  0.17   4.5     4.0    4.6         3.1        5.7         1.5         3.8        5.2      339.3
+15:   g200 narrow  FALSE  FALSE constant + age2 -6.78 0.00057   4.1   3.7   4.0      3.0     5.8      1.5      3.9     4.9   5.9  0.19   4.9     4.4    5.0         3.3        6.4         1.7         4.2        5.8      334.4
+16:   g200   wide  FALSE  FALSE constant + age2 -6.80 0.00057   4.1   3.7   4.0      3.0     5.8      1.5      3.9     4.9   5.8  0.20   4.9     4.4    5.0         3.3        6.4         1.7         4.2        5.8      334.1
+17:   g185 narrow  FALSE  FALSE constant + age2 -6.88 0.00057   4.1   3.7   4.0      2.9     5.8      1.5      3.9     5.0   5.4  0.22   4.6     4.1    4.6         3.0        6.1         1.6         3.9        5.5      333.2
+18:   g185   wide  FALSE  FALSE constant + age2 -6.90 0.00057   4.1   3.7   4.0      2.9     5.8      1.5      3.9     5.0   5.3  0.22   4.7     4.1    4.7         3.0        6.1         1.6         3.9        5.5      332.9
+19:   noal narrow  FALSE  FALSE constant + age2 -6.96 0.00056   4.1   3.7   4.0      3.0     5.8      1.6      4.0     5.0   4.9  0.22   4.4     4.0    4.5         2.9        5.8         1.5         3.8        5.2      336.8
+20:   noal   wide  FALSE  FALSE constant + age2 -6.99 0.00056   4.1   3.7   4.0      2.9     5.8      1.6      4.0     5.0   4.8  0.23   4.4     3.9    4.5         2.9        5.8         1.5         3.8        5.2      336.5
+21:   g131 narrow   TRUE   TRUE constant + age2 -6.91 0.00071   4.1   3.4   4.0      2.5     5.8      0.4      1.6     5.3   4.3  0.90   4.6     3.8    4.8         2.8        5.5         0.5         1.5        5.5      349.5
+22:   g131   wide   TRUE   TRUE constant + age2 -6.94 0.00071   4.1   3.4   4.0      2.4     5.8      0.5      1.6     5.3   4.2  0.90   4.6     3.8    4.8         2.7        5.4         0.5         1.5        5.5      349.1
+23:   g160 narrow   TRUE   TRUE constant + age2 -6.90 0.00072   4.1   3.3   4.0      2.4     5.8      0.4      1.6     5.4   4.4  0.91   4.6     3.8    4.8         2.7        5.4         0.5         1.5        5.5      346.9
+24:   g160   wide   TRUE   TRUE constant + age2 -6.93 0.00072   4.1   3.3   4.0      2.4     5.8      0.4      1.6     5.4   4.3  0.91   4.5     3.8    4.7         2.7        5.4         0.5         1.5        5.5      346.5
+25:   g131 narrow  FALSE   TRUE constant + age2 -6.91 0.00074   4.1   3.3   4.0      2.4     5.8      0.5      1.6     5.4   4.1  0.93   4.5     3.8    4.8         2.6        5.5         0.5         1.5        5.5      348.3
+26:   g131   wide  FALSE   TRUE constant + age2 -6.93 0.00074   4.1   3.3   4.0      2.3     5.8      0.5      1.6     5.4   4.0  0.93   4.5     3.7    4.7         2.6        5.5         0.5         1.5        5.5      347.7
+27:   g160 narrow  FALSE   TRUE constant + age2 -6.90 0.00075   4.1   3.3   4.0      2.3     5.8      0.5      1.6     5.4   4.2  0.94   4.5     3.7    4.7         2.6        5.5         0.5         1.5        5.5      345.5
+28:   g160   wide  FALSE   TRUE constant + age2 -6.92 0.00075   4.1   3.3   4.0      2.3     5.8      0.5      1.6     5.4   4.2  0.94   4.5     3.7    4.7         2.6        5.5         0.5         1.5        5.5      345.0
+29:   g200 narrow   TRUE   TRUE constant + age2 -6.67 0.00075   4.1   3.3   4.0      2.3     5.8      0.5      1.5     5.4   5.6  0.96   5.0     4.1    5.2         2.9        6.0         0.6         1.7        6.2      342.6
+30:   g200   wide   TRUE   TRUE constant + age2 -6.69 0.00075   4.1   3.3   4.0      2.3     5.8      0.5      1.5     5.4   5.5  0.96   5.1     4.1    5.2         2.9        6.1         0.6         1.7        6.2      342.3
+31:   noal narrow   TRUE   TRUE constant + age2 -6.86 0.00074   4.1   3.3   4.0      2.3     5.8      0.5      1.5     5.5   4.8  0.96   4.6     3.8    4.8         2.6        5.6         0.5         1.5        5.7      343.4
+32:   noal   wide   TRUE   TRUE constant + age2 -6.89 0.00074   4.1   3.3   4.0      2.3     5.8      0.5      1.5     5.5   4.7  0.96   4.6     3.8    4.8         2.6        5.6         0.5         1.5        5.7      343.0
+33:   g185 narrow   TRUE   TRUE constant + age2 -6.78 0.00075   4.1   3.3   3.9      2.2     5.8      0.5      1.5     5.5   5.2  0.98   4.8     3.9    4.9         2.6        5.8         0.5         1.6        5.9      340.7
+34:   g185   wide   TRUE   TRUE constant + age2 -6.79 0.00075   4.1   3.3   3.9      2.2     5.8      0.5      1.5     5.5   5.2  0.98   4.8     3.9    4.9         2.6        5.8         0.5         1.6        5.9      340.4
+35:   g200 narrow  FALSE   TRUE constant + age2 -6.67 0.00078   4.1   3.3   4.0      2.2     5.8      0.5      1.5     5.5   5.4  0.98   5.0     4.1    5.1         2.7        6.1         0.6         1.7        6.2      341.6
+36:   g200   wide  FALSE   TRUE constant + age2 -6.69 0.00078   4.1   3.3   4.0      2.2     5.8      0.5      1.5     5.5   5.3  0.99   5.0     4.1    5.2         2.7        6.1         0.6         1.7        6.2      341.2
+37:   noal narrow  FALSE   TRUE constant + age2 -6.86 0.00077   4.1   3.2   3.9      2.2     5.8      0.5      1.6     5.5   4.6  0.99   4.6     3.7    4.7         2.5        5.6         0.5         1.5        5.7      342.5
+38:   noal   wide  FALSE   TRUE constant + age2 -6.89 0.00078   4.1   3.2   3.9      2.2     5.8      0.5      1.6     5.5   4.5  0.99   4.6     3.7    4.7         2.5        5.6         0.5         1.5        5.7      342.1
+39:   g185 narrow  FALSE   TRUE constant + age2 -6.78 0.00078   4.1   3.2   3.9      2.1     5.8      0.5      1.5     5.6   5.0  1.01   4.8     3.8    4.9         2.5        5.8         0.5         1.5        5.9      339.9
+40:   g185   wide  FALSE   TRUE constant + age2 -6.80 0.00078   4.1   3.2   3.9      2.1     5.8      0.5      1.5     5.6   5.0  1.01   4.8     3.8    4.9         2.5        5.9         0.5         1.5        5.9      339.5
+41:   g185 narrow  FALSE   TRUE   constant only -7.41 0.00100   4.1   3.0   3.5      1.5     8.1      0.5      1.2     6.0   5.0  1.49   5.0     3.8    4.6         1.8        8.2         0.5         1.3        6.7      302.9
+42:   g185   wide  FALSE   TRUE   constant only -7.43 0.00100   4.1   3.0   3.5      1.5     8.1      0.5      1.2     6.0   5.0  1.49   5.0     3.8    4.6         1.9        8.2         0.5         1.3        6.7      302.7
+43:   g200 narrow  FALSE   TRUE   constant only -7.33 0.00100   4.1   3.0   3.5      1.6     8.2      0.5      1.2     6.0   5.4  1.49   5.3     4.0    4.8         2.0        8.6         0.6         1.4        7.0      303.6
+44:   g200   wide  FALSE   TRUE   constant only -7.34 0.00100   4.1   3.0   3.5      1.6     8.2      0.5      1.2     6.0   5.3  1.49   5.3     4.0    4.8         2.0        8.6         0.6         1.4        7.0      303.4
+45:   g160 narrow  FALSE   TRUE   constant only -7.61 0.00100   4.1   3.0   3.5      1.6     8.4      0.4      1.2     6.0   4.3  1.50   4.9     3.7    4.4         1.8        8.1         0.5         1.2        6.4      302.6
+46:   g160   wide  FALSE   TRUE   constant only -7.63 0.00100   4.1   3.0   3.5      1.6     8.4      0.4      1.2     6.0   4.2  1.50   4.8     3.6    4.4         1.8        8.1         0.5         1.2        6.4      302.3
+47:   noal narrow  FALSE   TRUE   constant only -7.53 0.00100   4.1   3.0   3.5      1.5     8.3      0.5      1.2     6.0   4.6  1.50   4.9     3.6    4.4         1.8        8.1         0.5         1.2        6.5      303.3
+48:   noal   wide  FALSE   TRUE   constant only -7.55 0.00100   4.1   3.0   3.5      1.5     8.3      0.5      1.2     6.0   4.5  1.50   4.9     3.6    4.4         1.8        8.0         0.5         1.3        6.5      303.1
+49:   g131 narrow  FALSE   TRUE   constant only -7.65 0.00100   4.1   3.0   3.5      1.6     8.5      0.4      1.2     6.0   4.2  1.52   4.9     3.7    4.5         1.8        8.2         0.5         1.2        6.5      303.4
+50:   g131   wide  FALSE   TRUE   constant only -7.67 0.00100   4.1   3.0   3.5      1.6     8.5      0.4      1.2     6.0   4.1  1.52   4.9     3.7    4.4         1.8        8.2         0.5         1.2        6.5      303.1
+51:   g185 narrow   TRUE   TRUE   constant only -7.51 0.00100   4.1   3.0   3.4      1.5     8.5      0.4      1.2     6.0   5.2  1.55   5.1     3.8    4.6         1.8        8.5         0.5         1.3        6.8      298.5
+52:   g185   wide   TRUE   TRUE   constant only -7.52 0.00100   4.1   3.0   3.4      1.5     8.5      0.4      1.2     6.0   5.2  1.56   5.1     3.8    4.6         1.9        8.5         0.5         1.3        6.8      298.3
+53:   g200 narrow   TRUE   TRUE   constant only -7.42 0.00100   4.1   3.0   3.4      1.6     8.6      0.4      1.1     6.0   5.6  1.56   5.3     4.0    4.8         2.0        8.9         0.5         1.4        7.1      299.3
+54:   g200   wide   TRUE   TRUE   constant only -7.44 0.00100   4.1   3.0   3.4      1.5     8.6      0.4      1.2     6.0   5.5  1.56   5.3     4.0    4.8         2.0        8.9         0.5         1.4        7.1      299.2
+55:   g160 narrow   TRUE   TRUE   constant only -7.70 0.00100   4.1   3.0   3.4      1.6     8.7      0.4      1.2     6.0   4.5  1.57   4.9     3.7    4.4         1.8        8.3         0.5         1.2        6.5      298.5
+56:   g160   wide   TRUE   TRUE   constant only -7.73 0.00100   4.1   3.0   3.4      1.6     8.7      0.4      1.2     6.0   4.4  1.57   4.9     3.7    4.4         1.8        8.3         0.5         1.2        6.5      298.3
+57:   noal narrow   TRUE   TRUE   constant only -7.62 0.00100   4.1   3.0   3.4      1.5     8.6      0.4      1.2     6.0   4.8  1.57   4.9     3.7    4.4         1.8        8.4         0.5         1.2        6.6      298.8
+58:   noal   wide   TRUE   TRUE   constant only -7.65 0.00100   4.1   3.0   3.4      1.5     8.6      0.4      1.2     6.0   4.7  1.57   4.9     3.7    4.4         1.8        8.3         0.5         1.2        6.5      298.6
+59:   g131 narrow   TRUE   TRUE   constant only -7.75 0.00100   4.1   3.0   3.4      1.6     8.8      0.4      1.2     6.0   4.4  1.59   4.9     3.7    4.4         1.8        8.5         0.5         1.2        6.5      299.3
+60:   g131   wide   TRUE   TRUE   constant only -7.77 0.00100   4.1   3.0   3.4      1.6     8.8      0.4      1.2     6.0   4.3  1.59   4.9     3.7    4.4         1.8        8.4         0.5         1.2        6.5      299.0
+61:   g185 narrow  FALSE  FALSE   constant only -8.25 0.00100   4.1   3.0   3.0      1.4    11.2      1.2      2.3     6.1   5.4  1.78   5.4     4.0    4.2         1.5       11.8         1.3         2.6        7.5      254.6
+62:   g185   wide  FALSE  FALSE   constant only -8.27 0.00100   4.1   3.0   3.0      1.4    11.2      1.2      2.3     6.2   5.3  1.78   5.5     4.0    4.2         1.5       11.8         1.3         2.6        7.5      254.5
+63:   g160 narrow  FALSE  FALSE   constant only -8.45 0.00100   4.1   3.0   3.0      1.4    11.4      1.2      2.3     6.1   4.6  1.78   5.2     3.9    4.0         1.5       11.4         1.2         2.5        7.2      254.1
+64:   g160   wide  FALSE  FALSE   constant only -8.47 0.00100   4.1   3.0   3.0      1.4    11.4      1.2      2.3     6.1   4.5  1.78   5.2     3.9    4.0         1.5       11.4         1.2         2.5        7.2      254.0
+65:   g200 narrow  FALSE  FALSE   constant only -8.16 0.00100   4.1   3.0   3.0      1.4    11.3      1.2      2.3     6.1   5.7  1.79   5.7     4.2    4.4         1.6       12.3         1.4         2.8        7.9      256.0
+66:   g200   wide  FALSE  FALSE   constant only -8.18 0.00100   4.1   3.0   3.0      1.4    11.3      1.2      2.3     6.1   5.6  1.79   5.7     4.2    4.4         1.6       12.3         1.4         2.8        7.9      255.9
+67:   noal   wide  FALSE  FALSE   constant only -8.41 0.00100   4.1   3.0   3.0      1.3    11.4      1.2      2.3     6.2   4.7  1.80   5.2     3.9    4.0         1.4       11.5         1.2         2.5        7.2      255.0
+68:   g131 narrow  FALSE  FALSE   constant only -8.50 0.00100   4.1   3.0   3.0      1.4    11.5      1.2      2.3     6.1   4.4  1.81   5.2     3.9    4.0         1.5       11.5         1.2         2.5        7.2      255.6
+69:   g131   wide  FALSE  FALSE   constant only -8.53 0.00100   4.1   3.0   3.0      1.4    11.5      1.2      2.3     6.1   4.3  1.81   5.2     3.9    4.0         1.5       11.5         1.2         2.5        7.2      255.4
+70:   noal narrow  FALSE  FALSE   constant only -8.38 0.00100   4.1   3.0   3.0      1.3    11.4      1.2      2.3     6.2   4.8  1.81   5.2     3.9    4.0         1.4       11.5         1.2         2.5        7.2      255.1
+71:   g185 narrow   TRUE  FALSE   constant only -8.38 0.00100   4.1   3.0   2.9      1.3    11.6      1.1      2.2     6.2   5.6  1.89   5.5     4.1    4.2         1.5       12.1         1.2         2.5        7.6      250.7
+72:   g185   wide   TRUE  FALSE   constant only -8.40 0.00100   4.1   3.0   2.9      1.3    11.6      1.1      2.2     6.2   5.5  1.89   5.5     4.1    4.2         1.5       12.1         1.2         2.5        7.6      250.6
+73:   g160 narrow   TRUE  FALSE   constant only -8.58 0.00100   4.1   3.0   2.9      1.4    11.8      1.1      2.2     6.1   4.8  1.90   5.3     3.9    4.0         1.5       11.7         1.1         2.4        7.2      250.3
+74:   g160   wide   TRUE  FALSE   constant only -8.61 0.00100   4.1   3.0   2.9      1.4    11.8      1.1      2.2     6.1   4.8  1.90   5.3     3.9    4.0         1.5       11.6         1.1         2.4        7.2      250.1
+75:   g200 narrow   TRUE  FALSE   constant only -8.29 0.00100   4.1   3.0   2.9      1.3    11.8      1.1      2.1     6.2   5.9  1.91   5.8     4.2    4.4         1.6       12.6         1.3         2.7        7.9      252.2
+76:   g200   wide   TRUE  FALSE   constant only -8.31 0.00100   4.1   3.0   2.9      1.3    11.8      1.1      2.1     6.2   5.8  1.91   5.8     4.3    4.4         1.6       12.6         1.3         2.7        7.9      252.2
+77:   noal narrow   TRUE  FALSE   constant only -8.51 0.00100   4.1   3.0   2.9      1.3    11.8      1.1      2.2     6.2   5.1  1.92   5.3     3.9    4.0         1.4       11.8         1.1         2.4        7.3      251.0
+78:   noal   wide   TRUE  FALSE   constant only -8.54 0.00100   4.1   3.0   2.9      1.3    11.8      1.1      2.2     6.2   5.0  1.92   5.3     3.9    4.0         1.4       11.7         1.2         2.4        7.3      250.9
+79:   g131 narrow   TRUE  FALSE   constant only -8.63 0.00100   4.1   3.0   2.9      1.4    11.9      1.1      2.1     6.1   4.7  1.93   5.3     3.9    4.0         1.5       11.8         1.1         2.4        7.3      251.6
+80:   g131   wide   TRUE  FALSE   constant only -8.66 0.00100   4.1   3.0   2.9      1.4    11.9      1.1      2.2     6.1   4.6  1.93   5.3     3.9    4.0         1.5       11.8         1.1         2.4        7.3      251.5
+     vgdef vehdef    ast    pct             cal const    age2    hh  pers   ben children elderly disabled earnings nochild  wi16 err16 hh_23 pers_23 ben_23 children_23 elderly_23 disabled_23 earnings_23 nochild_23 avg_ben_23
+    <char> <char> <lgcl> <lgcl>          <char> <num>   <num> <num> <num> <num>    <num>   <num>    <num>    <num>   <num> <num> <num> <num>   <num>  <num>       <num>      <num>       <num>       <num>      <num>      <num>
+
+FY2023 households over the limit under the 2019 equation: all readings, range 4.4 to 5.8 ; median 4.9 
+  ten best-fitting readings on FY2016: range 4.4 to 5 
+
+Best-fitting reading: very generous = g160, most vehicles = narrow, asset income stand-in = TRUE, percent logs = FALSE, constant + age2; constant -7.04, age squared 0.00051
+                        hh pers  ben children elderly disabled earnings nochild avg_ben
+FY2016, 2019 analysis  4.1  3.8  3.9      3.4     5.8      1.3      3.9     4.6      NA
+FY2016, this script    4.1  3.8  4.0      3.2     5.8      1.4      4.0     4.7   244.6
+FY2023, 2019 equation  4.4  4.1  4.5      3.2     5.6      1.4      3.8     5.0   342.6
+FY2023, 2026 analysis 11.5 12.9 14.3     13.3    10.7      3.7     14.0    10.6   411.0
+
+Other constants, best-fitting reading. Each row sets the constant so FY2016 households come out at the stated figure, then applies it to FY2023:
+  FY2016 households 3.0% (constant -7.39): FY2023 households 3.2%, people 3.0%, elderly 4.2%, children 2.4%
+  FY2016 households 3.5% (constant -7.22): FY2023 households 3.8%, people 3.5%, elderly 4.8%, children 2.8%
+  FY2016 households 4.1% (constant -7.04): FY2023 households 4.4%, people 4.1%, elderly 5.6%, children 3.3%
+  FY2016 households 4.7% (constant -6.88): FY2023 households 5.1%, people 4.7%, elderly 6.4%, children 3.8%
+  FY2016 households 5.5% (constant -6.69): FY2023 households 5.9%, people 5.5%, elderly 7.4%, children 4.4%
+  FY2016 households 7.0% (constant -6.40): FY2023 households 7.5%, people 6.9%, elderly 9.2%, children 5.7%
+  FY2016 households 11.5% (constant -5.74): FY2023 households 12.2%, people 11.4%, elderly 14.4%, children 9.6%
+
+Constant needed for FY2023 households to reach 11.5%: -5.83 (against -7.04). With it: people 10.7, benefits 12.1, children 9.0, elderly 13.6, disabled 4.0, earnings 10.2, no children 12.8
+
+Why FY2023 differs from FY2016 under the same equation (shares of households):
+  q16: in the equation's universe 64.9%; elderly 21.8%; with earnings 31.9%; with SSI 21.3%; with children 42.9%; mean age of head 43.6; in 200% states 35.9%
+  q23: in the equation's universe 64.0%; elderly 33.0%; with earnings 27.6%; with SSI 22.8%; with children 34.3%; mean age of head 48.0; in 200% states 56.3%

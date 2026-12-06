@@ -1,0 +1,71 @@
+== FY2023 QC, all households, by asset rule
+                                              grp cases  hh_m any_asset_pct
+                                           <char> <int> <num>         <num>
+1:                1 federal asset test (9 states)  6775  1.21          23.4
+2: 2 BBCE with state asset limit (ID, IN, NE, TX)  3758  1.93           2.6
+3:                          3 BBCE, no asset test 32804 18.21           0.0
+   over_fed_limit_pct over_5000_pct mean_asset_if_any p90_if_any
+                <num>         <num>             <num>      <num>
+1:               0.00             0               535       1596
+2:               0.18             0               739       1723
+3:               0.00             0               929       2034
+
+== same, households that pass the federal income tests and are not pure PA
+                                              grp cases  hh_m any_asset_pct
+                                           <char> <int> <num>         <num>
+1:                1 federal asset test (9 states)  5232  0.95          29.9
+2: 2 BBCE with state asset limit (ID, IN, NE, TX)  2859  1.51           2.9
+3:                          3 BBCE, no asset test 22206 12.16           0.0
+   over_fed_limit_pct over_5000_pct mean_asset_if_any p90_if_any
+                <num>         <num>             <num>      <num>
+1:               0.00             0               535       1596
+2:               0.13             0               680       1463
+3:               0.00             0               929       2034
+
+== by state, asset-limit BBCE states and the nine federal-test states (income-eligible, not pure PA)
+                                               grp    STATENAME cases  hh_m
+                                            <char>       <char> <int> <num>
+ 1:                1 federal asset test (9 states)       Alaska   131  0.01
+ 2:                1 federal asset test (9 states)     Arkansas   564  0.09
+ 3:                1 federal asset test (9 states)       Kansas   678  0.06
+ 4:                1 federal asset test (9 states)  Mississippi   924  0.15
+ 5:                1 federal asset test (9 states)     Missouri   597  0.25
+ 6:                1 federal asset test (9 states) South Dakota   480  0.03
+ 7:                1 federal asset test (9 states)    Tennessee   754  0.29
+ 8:                1 federal asset test (9 states)         Utah   863  0.06
+ 9:                1 federal asset test (9 states)      Wyoming   241  0.01
+10: 2 BBCE with state asset limit (ID, IN, NE, TX)        Idaho   781  0.05
+11: 2 BBCE with state asset limit (ID, IN, NE, TX)      Indiana   734  0.22
+12: 2 BBCE with state asset limit (ID, IN, NE, TX)     Nebraska   695  0.06
+13: 2 BBCE with state asset limit (ID, IN, NE, TX)        Texas   649  1.19
+    any_asset_pct over_fed_limit_pct over_5000_pct mean_asset_if_any p90_if_any
+            <num>              <num>         <num>             <num>      <num>
+ 1:          66.4               0.00          0.00               498       1946
+ 2:          16.2               0.00          0.00               409       1386
+ 3:          46.8               0.00          0.00               596       1654
+ 4:          26.2               0.00          0.00               354       1021
+ 5:          14.6               0.00          0.00               573       1682
+ 6:          55.0               0.00          0.00               763       2168
+ 7:          34.6               0.00          0.00               561       1483
+ 8:          58.0               0.00          0.00               547       1623
+ 9:          58.0               0.00          0.00               467       1346
+10:          13.7               0.55          0.12               616       1443
+11:           1.1               0.00          0.00               197        345
+12:           0.0               0.00          0.00               NaN         NA
+13:           3.0               0.14          0.00               725       1993
+
+== USDA household totals, our FY2019 income failures, and the implied resource share
+Key: <STATENAME>
+      STATENAME usda_hh income19 implied_assets
+         <char>   <num>    <num>          <num>
+ 1:      Alaska     0.0      0.0            0.0
+ 2:    Arkansas     0.0      0.0            0.0
+ 3:       Idaho    19.2      0.7           18.5
+ 4:     Indiana    12.4      0.0           12.4
+ 5:   Louisiana     8.7      0.0            8.7
+ 6:    Michigan    15.6      7.2            8.4
+ 7: Mississippi     1.1      0.0            1.1
+ 8:    Missouri     1.0      0.0            1.0
+ 9:    Nebraska    16.0      0.6           15.4
+10:       Texas    22.7      4.0           18.7
+11:    Virginia    11.3      0.0           11.3

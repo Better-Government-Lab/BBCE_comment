@@ -1,0 +1,10 @@
+"group","state_limit","households","n_band","over_federal","over_state_limit","band_rate","band_share"
+"all households",5000,2659,63,0.096401,0.072088,0.026202,0.271803
+"all households",15000,2659,163,0.096401,0.038407,0.060311,0.625621
+"all households",25000,2659,197,0.096401,0.02552,0.072737,0.754528
+"no elderly or disabled member",5000,1206,54,0.113554,0.072279,0.044491,0.391803
+"elderly or disabled member",5000,1453,9,0.0772,0.071874,0.005738,0.074328
+"no elderly or disabled member",15000,1206,102,0.113554,0.039176,0.07741,0.681706
+"elderly or disabled member",15000,1453,61,0.0772,0.037546,0.041201,0.533692
+"no elderly or disabled member",25000,1206,122,0.113554,0.025177,0.090659,0.798382
+"elderly or disabled member",25000,1453,75,0.0772,0.025904,0.05266,0.682126

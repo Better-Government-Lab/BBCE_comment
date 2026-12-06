@@ -1,0 +1,90 @@
+SNAP units formed: 144.4M (households 130.8M). Units with a member reporting SNAP: 15.1M; of those simulated eligible: 11.6M (77%).
+Simulated eligible units: 38.8M, people 65.7M. Reporting 11.6M, not reporting 27.2M.
+
+Selected participants: 18.2M units (QC 18.6M), 35.4M people. Did not report SNAP: 59% of selected units. Mean probability: reporters 0.64, non-reporters 0.40.
+Selected against QC, percent difference (the model's own national figures in the working paper are in brackets where given):
+   size 1 -0%; size 2 -5%; size 3 -18% [-21]; size 4 -4% [-12]; size 5 +11%; size 6 +17% 
+   ne 0 -5%; ne 1 +2%; ne 2 +6% 
+   k04 0 +1%; k04 1 -15% [-18]; k04 2 -28% [-30]; k04 3 +3% 
+   k517 0 +1%; k517 1 -4%; k517 2 -18% [-17] 
+   dis FALSE -3%; dis TRUE +0% 
+   nc FALSE -3%; nc TRUE +5% [+14] 
+   br 1-20 +26%; br 21-40 -2%; br 41-60 -7%; br 61-80 -21% [-13]; br 81-99 -21% [-28]; br max -1% 
+   gp 0-50 -3%; gp 101-130 +4% [-3]; gp 131+ +15%; gp 51-100 -6% 
+   ep 0 -3%; ep 1-50 -6%; ep 101+ +3%; ep 51-100 -2% 
+   ssi FALSE -1%; ssi TRUE -6% [-5] 
+   tanf FALSE -1%; tanf TRUE -31% 
+   sh FALSE -9%; sh TRUE +0% 
+
+Equation sample (BBCE states, passes federal income tests, not pure PA): eligible 24.4M (reporting 6.6M), selected 12.0M, 66% of selected did not report SNAP.
+Over the federal limit: reporting units 6.6%, non-reporting eligible units 30.1%, selected sample 21.0%.
+Scenario B check: of selected over-limit units, 25% hold under $5,000 (USDA: 25%). Reporters only: 35%.
+
+Equation sample: eligible reporters 6.57M; eligible non-reporters 17.80M; selected reporters 4.03M (61% of eligible reporters); selected non-reporters 7.93M; selected total 11.96M.
+QC, pre-pandemic FY2020: 18.63M units; in the equation's universe (BBCE state, not pure PA, passes federal income tests) 11.78M. FY2023: 13.67M of 21.38M.
+All units with a member reporting SNAP: 15.06M. In BBCE states, not pure PA, passing federal income tests, eligible or not: 6.63M.
+
+== Over the federal limit, equation sample, by weighting
+  reporters, survey weight                             all 6.6%  elderly 6.5%  non-elderly 6.7%  (elderly share of units 34%)
+  reporters, weight x selection probability            all 6.1%  elderly 7.1%  non-elderly 5.8%  (elderly share of units 25%)
+  non-reporters, survey weight                         all 30.1%  elderly 35.6%  non-elderly 26.6%  (elderly share of units 39%)
+  non-reporters, weight x selection probability        all 28.5%  elderly 31.9%  non-elderly 27.2%  (elderly share of units 29%)
+  mean selection probability, reporters: over the limit 0.56, under 0.62; elderly 0.45, non-elderly 0.69; elderly over 0.49, elderly under 0.45
+  mean selection probability, non-reporters: over the limit 0.42, under 0.46; elderly 0.33, non-elderly 0.52
+
+== Curve: households over the limit by non-reporter share
+    share kept_hh kept_eld kept_err selw_hh selw_eld selw_err flat_hh flat_eld flat_err
+    <num>   <num>    <num>    <num>   <num>    <num>    <num>   <num>    <num>    <num>
+ 1:    10    5.47     4.76     5.98    5.86     6.31     5.67    5.49     5.39     6.01
+ 2:    19    6.67     5.87     4.84    7.21     7.79     4.46    6.67     6.91     4.95
+ 3:    23    7.19     6.36     4.34    7.77     8.39     3.95    7.18     7.54     4.49
+ 4:    30    8.09     7.21     3.49    8.69     9.38     3.10    8.03     8.59     3.71
+ 5:    40    9.34     8.45     2.28    9.93    10.68     1.94    9.21    10.01     2.61
+ 6:    45    9.95     9.07     1.68   10.52    11.29     1.62    9.79    10.70     2.06
+ 7:    50   10.57     9.71     1.09   11.10    11.87     1.34   10.37    11.36     1.67
+ 8:    55   11.17    10.35     0.50   11.67    12.42     1.09   10.94    12.02     1.40
+ 9:    58   11.54    10.74     0.20   12.00    12.75     0.99   11.29    12.40     1.23
+10:    60   11.78    11.00     0.26   12.22    12.96     0.92   11.52    12.66     1.12
+11:    66   12.51    11.79     0.88   12.89    13.58     1.14   12.23    13.42     0.97
+12:    70   13.00    12.33     1.31   13.33    13.98     1.42   12.71    13.92     1.08
+
+Share that gives 11.5% of households (reporters kept): 57.7%. Share that minimizes mean absolute error over the eight figures: 58.4% (error 0.18).
+At that share the sample holds 6.57M reporters and 8.96M non-reporters. With a 11.96M total, reporters would be 5.06M (77% of eligible reporters).
+
+== Applied to FY2023 QC. USDA: hh 11.5, pers 12.9, ben 14.3, children 13.3, elderly 10.7, disabled 3.7, earnings 14.0, nochild 10.6, avg_ben 411
+                                   model    hh  pers   ben children elderly disabled earnings nochild avg_ben abs_err
+                                  <char> <num> <num> <num>    <num>   <num>    <num>    <num>   <num>   <num>   <num>
+1:                        reporters only   4.1   4.7   5.3      4.4     3.5      1.6      5.1     3.8     431    7.30
+2:                   23%, reporters kept   7.2   8.1   9.0      7.9     6.4      2.1      8.7     6.8     417    4.34
+3: rebuilt selection as documented (66%)  12.9  13.6  15.0     12.8    13.6      3.5     14.5    13.0     385    1.16
+4:                 57.7%, reporters kept  11.5  12.8  14.2     13.0    10.7      3.1     13.5    10.7     410    0.21
+5:  57.7%, both by selection probability  12.0  12.4  13.7     11.5    12.7      3.2     13.5    12.2     381    1.00
+6:                      57.7%, all equal  11.3  11.9  12.9     11.1    12.4      2.9     12.1    11.4     382    1.25
+
+Scenario B check at 57.7%: of over-limit units, 25% hold under $5,000 (USDA: 25%). Raw over-limit share in the sample 19.3%.
+
+== States
+  rebuilt selection as documented          Louisiana 15.5 (USDA 8.7); Virginia 14.1 (USDA 11.3); 42 BBCE states: correlation of implied resource share 0.27; mean USDA minus ours -0.7
+  57.7%, reporters kept                    Louisiana 14.3 (USDA 8.7); Virginia 12.8 (USDA 11.3); 42 BBCE states: correlation of implied resource share 0.26; mean USDA minus ours 0.7
+
+== Where units fall, percent
+QC, pre-pandemic FY2020 (18.63M):
+            1 state without BBCE         2 pure public assistance 3 over the federal income limits             4 asset-tested group 
+                             8.9                             22.9                              5.0                             63.2 
+SIPP units with a member reporting SNAP (15.06M):
+            1 state without BBCE         2 pure public assistance 3 over the federal income limits             4 asset-tested group 
+                            12.6                             18.1                             25.3                             44.0 
+SIPP reporting units, simulated eligible only (11.60M):
+            1 state without BBCE         2 pure public assistance 3 over the federal income limits             4 asset-tested group 
+                            11.9                             23.3                              8.1                             56.7 
+Selected by the rebuilt model (18.15M):
+            1 state without BBCE         2 pure public assistance 3 over the federal income limits             4 asset-tested group 
+                            12.1                             17.2                              4.9                             65.9 
+Reporting units: all 15.06M; simulated eligible 11.60M; SSI or TANF reported by every member (pure PA) 3.15M; QC pure PA 4.63M
+People in reporting units 33.67M; people reporting SNAP 27.53M
+
+== Bootstrap (200 draws of eligible units): share needed for 11.5%, and results at a fixed 58%; households at 23% and for reporters only; 95% range
+      share_for_11.5   hh pers  ben children elderly disabled earnings nochild avg_ben abs_err fn23 reporters_only
+2.5%            49.5 10.5 11.6 12.7     11.2     9.4      1.9     11.8     9.7   388.0     0.2  6.4            3.1
+50%             57.9 11.5 12.9 14.3     13.2    10.8      3.2     13.5    10.7   411.9     0.6  7.2            4.0
+97.5%           66.7 12.6 14.6 16.1     15.6    12.0      4.6     15.7    11.8   432.2     1.3  8.2            5.0

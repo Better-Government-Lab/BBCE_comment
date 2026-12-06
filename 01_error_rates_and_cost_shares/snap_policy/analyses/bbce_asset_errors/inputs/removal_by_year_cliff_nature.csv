@@ -1,0 +1,139 @@
+"fiscal_year","table","side","kind","cases","benefits_pct_of_all","share_of_group_benefits","already_error_pct","points"
+2019,"cliff by nature","agency","all income from the source known but not included",13,0.052431,6.86477,78.109509,0.011477
+2019,"cliff by nature","client","unreported source of income",83,0.222576,29.141917,78.844966,0.047086
+2019,"cliff by nature","client","went from unemployed to employed",25,0.057317,7.504531,87.455765,0.00719
+2019,"cliff by nature","leans agency","more income from a known source than budgeted",76,0.26504,34.70165,74.402115,0.067845
+2019,"cliff by nature","none","no error counted now",51,0.031941,4.182087,0,0.031941
+2019,"cliff by nature","other","other natures",60,0.134461,17.605045,78.075672,0.02948
+2019,"no error now",,"median recorded difference, dollars",,,,,20
+2019,"no error now",,"largest recorded difference, dollars",,,,,37
+2019,"no error now",,"median verified gross income, percent of poverty",,,,,144.664032
+2019,"when","all other households","after it",817,,,,32.02979
+2019,"when","all other households","before the month of the most recent certification action",257,,,,12.9411
+2019,"when","all other households","date unknown",12,,,,0.633829
+2019,"when","all other households","in that month",1172,,,,54.395281
+2019,"when","cliff","after it",133,,,,53.30728
+2019,"when","cliff","before the month of the most recent certification action",25,,,,14.733077
+2019,"when","cliff","date unknown",3,,,,0.420546
+2019,"when","cliff","in that month",95,,,,31.539097
+2019,"when","leave on income","after it",21,,,,44.153506
+2019,"when","leave on income","before the month of the most recent certification action",11,,,,28.892153
+2019,"when","leave on income","in that month",33,,,,26.954341
+2019,"about","all other households","deductions",1022,,,,32.723106
+2019,"about","all other households","earned income",634,,,,38.647205
+2019,"about","all other households","non-financial rules",125,,,,6.534238
+2019,"about","all other households","other",7,,,,0.221962
+2019,"about","all other households","unearned income",470,,,,21.873489
+2019,"about","cliff","deductions",9,,,,4.194662
+2019,"about","cliff","earned income",172,,,,68.697943
+2019,"about","cliff","non-financial rules",18,,,,3.5707
+2019,"about","cliff","unearned income",57,,,,23.536694
+2019,"about","leave on income","deductions",25,,,,29.530593
+2019,"about","leave on income","earned income",24,,,,28.914768
+2019,"about","leave on income","non-financial rules",11,,,,18.487026
+2019,"about","leave on income","other",2,,,,4.038746
+2019,"about","leave on income","unearned income",3,,,,19.028868
+2022,"cliff by nature","agency","all income from the source known but not included",21,0.058402,3.035847,88.760623,0.006564
+2022,"cliff by nature","client","unreported source of income",180,0.620462,32.252617,83.9101,0.099832
+2022,"cliff by nature","client","went from unemployed to employed",96,0.305473,15.878988,86.951811,0.039859
+2022,"cliff by nature","leans agency","more income from a known source than budgeted",153,0.568236,29.537784,75.350923,0.140065
+2022,"cliff by nature","none","no error counted now",88,0.077502,4.028669,0,0.077502
+2022,"cliff by nature","other","other natures",104,0.293683,15.266095,76.126652,0.070112
+2022,"no error now",,"median recorded difference, dollars",,,,,30
+2022,"no error now",,"largest recorded difference, dollars",,,,,47
+2022,"no error now",,"median verified gross income, percent of poverty",,,,,135.150499
+2022,"when","all other households","after it",624,,,,35.180464
+2022,"when","all other households","before the month of the most recent certification action",237,,,,12.684572
+2022,"when","all other households","date unknown",4,,,,0.326593
+2022,"when","all other households","in that month",992,,,,51.808371
+2022,"when","cliff","after it",322,,,,52.922684
+2022,"when","cliff","before the month of the most recent certification action",42,,,,8.883327
+2022,"when","cliff","date unknown",1,,,,0.308182
+2022,"when","cliff","in that month",185,,,,37.885806
+2022,"when","leave on income","after it",45,,,,41.839429
+2022,"when","leave on income","before the month of the most recent certification action",7,,,,6.217399
+2022,"when","leave on income","date unknown",2,,,,1.086115
+2022,"when","leave on income","in that month",74,,,,50.857057
+2022,"about","all other households","deductions",852,,,,35.185908
+2022,"about","all other households","earned income",518,,,,34.131684
+2022,"about","all other households","non-financial rules",111,,,,8.063739
+2022,"about","all other households","other",4,,,,0.12277
+2022,"about","all other households","unearned income",372,,,,22.4959
+2022,"about","cliff","deductions",31,,,,3.713404
+2022,"about","cliff","earned income",404,,,,74.530742
+2022,"about","cliff","non-financial rules",27,,,,3.44532
+2022,"about","cliff","unearned income",88,,,,18.310534
+2022,"about","leave on income","deductions",39,,,,21.140711
+2022,"about","leave on income","earned income",54,,,,35.145378
+2022,"about","leave on income","non-financial rules",19,,,,17.036956
+2022,"about","leave on income","other",2,,,,2.565792
+2022,"about","leave on income","unearned income",14,,,,24.111164
+2023,"cliff by nature","agency","all income from the source known but not included",41,0.128086,5.322847,73.000308,0.034583
+2023,"cliff by nature","client","unreported source of income",240,0.615168,25.564393,76.222993,0.146269
+2023,"cliff by nature","client","went from unemployed to employed",109,0.367009,15.251725,80.129081,0.072928
+2023,"cliff by nature","leans agency","more income from a known source than budgeted",166,0.719902,29.916825,69.257336,0.221317
+2023,"cliff by nature","none","no error counted now",125,0.153685,6.38665,0,0.153685
+2023,"cliff by nature","other","other natures",156,0.422496,17.557561,70.424637,0.124955
+2023,"no error now",,"median recorded difference, dollars",,,,,36
+2023,"no error now",,"largest recorded difference, dollars",,,,,54
+2023,"no error now",,"median verified gross income, percent of poverty",,,,,135.834069
+2023,"when","all other households","after it",752,,,,38.045382
+2023,"when","all other households","before the month of the most recent certification action",250,,,,12.633823
+2023,"when","all other households","date unknown",5,,,,0.200544
+2023,"when","all other households","in that month",947,,,,49.120251
+2023,"when","cliff","after it",393,,,,51.155351
+2023,"when","cliff","before the month of the most recent certification action",71,,,,9.120673
+2023,"when","cliff","date unknown",1,,,,0.670718
+2023,"when","cliff","in that month",245,,,,39.053258
+2023,"when","leave on income","after it",62,,,,31.14212
+2023,"when","leave on income","before the month of the most recent certification action",18,,,,16.903807
+2023,"when","leave on income","in that month",92,,,,51.954072
+2023,"about","all other households","deductions",792,,,,33.189874
+2023,"about","all other households","earned income",572,,,,36.805421
+2023,"about","all other households","non-financial rules",122,,,,7.235346
+2023,"about","all other households","other",5,,,,0.093268
+2023,"about","all other households","unearned income",463,,,,22.67609
+2023,"about","cliff","deductions",47,,,,5.640298
+2023,"about","cliff","earned income",522,,,,76.180421
+2023,"about","cliff","non-financial rules",31,,,,1.705775
+2023,"about","cliff","unearned income",110,,,,16.473506
+2023,"about","leave on income","deductions",37,,,,18.689231
+2023,"about","leave on income","earned income",82,,,,44.416252
+2023,"about","leave on income","non-financial rules",23,,,,21.299518
+2023,"about","leave on income","other",4,,,,2.113944
+2023,"about","leave on income","unearned income",26,,,,13.481056
+2024,"cliff by nature","agency","all income from the source known but not included",60,0.252015,9.4428,78.430963,0.054357
+2024,"cliff by nature","client","unreported source of income",312,0.915609,34.307177,85.876137,0.129319
+2024,"cliff by nature","client","went from unemployed to employed",62,0.23183,8.686498,91.949429,0.018664
+2024,"cliff by nature","leans agency","more income from a known source than budgeted",169,0.55708,20.87334,73.257508,0.148977
+2024,"cliff by nature","none","no error counted now",158,0.160079,5.998022,0,0.160079
+2024,"cliff by nature","other","other natures",172,0.552244,20.692163,73.999104,0.143588
+2024,"no error now",,"median recorded difference, dollars",,,,,34
+2024,"no error now",,"largest recorded difference, dollars",,,,,56
+2024,"no error now",,"median verified gross income, percent of poverty",,,,,135.478508
+2024,"when","all other households","after it",828,,,,37.28518
+2024,"when","all other households","before the month of the most recent certification action",312,,,,14.531611
+2024,"when","all other households","date unknown",7,,,,0.476527
+2024,"when","all other households","in that month",1030,,,,47.706683
+2024,"when","cliff","after it",420,,,,51.309275
+2024,"when","cliff","before the month of the most recent certification action",69,,,,10.140845
+2024,"when","cliff","date unknown",3,,,,0.290121
+2024,"when","cliff","in that month",283,,,,38.259759
+2024,"when","leave on income","after it",73,,,,52.69086
+2024,"when","leave on income","before the month of the most recent certification action",20,,,,9.943578
+2024,"when","leave on income","date unknown",1,,,,1.155465
+2024,"when","leave on income","in that month",78,,,,36.210096
+2024,"about","all other households","deductions",916,,,,31.656363
+2024,"about","all other households","earned income",611,,,,35.243001
+2024,"about","all other households","non-financial rules",165,,,,9.381681
+2024,"about","all other households","other",11,,,,0.358014
+2024,"about","all other households","unearned income",474,,,,23.36094
+2024,"about","cliff","deductions",41,,,,4.274702
+2024,"about","cliff","earned income",561,,,,73.876099
+2024,"about","cliff","non-financial rules",44,,,,5.124628
+2024,"about","cliff","unearned income",129,,,,16.724572
+2024,"about","leave on income","deductions",43,,,,19.381847
+2024,"about","leave on income","earned income",82,,,,43.482666
+2024,"about","leave on income","non-financial rules",23,,,,23.952639
+2024,"about","leave on income","other",1,,,,0.179795
+2024,"about","leave on income","unearned income",23,,,,13.003053

@@ -1,0 +1,50 @@
+"state","asset_rule","error_rate_fy2025","with_estimate","state_share_now","state_share_estimate","benefits_millions","added_cost_millions"
+"Alabama","BBCE, no asset test",9.52,10.84,10,15,1719,86
+"Arizona","BBCE, no asset test",10.8,11.25,15,15,1955,0
+"Arkansas","No BBCE",8.81,8.81,10,10,486,0
+"California","BBCE, no asset test",10.93,11.29,15,15,11963,0
+"Colorado","BBCE, no asset test",10.09,10.41,15,15,1268,0
+"Connecticut","BBCE, no asset test",9.08,9.47,10,10,898,0
+"Delaware","BBCE, no asset test",16,16.81,15,15,246,0
+"District of Columbia","BBCE, no asset test",18.66,19.44,15,15,305,0
+"Florida","BBCE, no asset test",12.97,14,15,15,6494,0
+"Georgia","BBCE, no asset test",15.21,17.13,15,15,3092,0
+"Idaho","BBCE, state asset test",3.85,4.33,0,0,282,0
+"Illinois","BBCE, no asset test",14.67,15.53,15,15,4434,0
+"Indiana","BBCE, state asset test",9.77,10.97,10,15,1401,70
+"Iowa","BBCE, no asset test",5.34,6.24,0,5,519,26
+"Kansas","No BBCE",9.44,9.44,10,10,380,0
+"Kentucky","BBCE, no asset test",4.7,5.6,0,0,1183,0
+"Louisiana","BBCE, no asset test",8.14,9.3,10,10,1856,0
+"Maine","BBCE, no asset test",10.81,11.93,15,15,351,0
+"Maryland","BBCE, no asset test",13.08,13.75,15,15,1470,0
+"Massachusetts","BBCE, no asset test",12.49,13.67,15,15,2579,0
+"Michigan","BBCE, no asset test",9.89,11.69,10,15,3009,150
+"Minnesota","BBCE, no asset test",12.58,13.51,15,15,863,0
+"Mississippi","No BBCE",9.51,9.51,10,10,795,0
+"Missouri","No BBCE",8.67,8.67,10,10,1473,0
+"Montana","BBCE, no asset test",8.86,9.55,10,10,162,0
+"Nebraska","BBCE, state asset test",5.9,7.18,0,5,330,16
+"Nevada","BBCE, no asset test",6.22,7.09,5,5,1016,0
+"New Hampshire","BBCE, no asset test",8.85,9.09,10,10,153,0
+"New Jersey","BBCE, no asset test",6.86,8.17,5,10,1931,97
+"New Mexico","BBCE, no asset test",16.81,18.24,15,15,971,0
+"New York","BBCE, no asset test",13.18,14.21,15,15,7206,0
+"North Carolina","BBCE, no asset test",7.36,8.15,5,10,2815,141
+"North Dakota","BBCE, no asset test",9.89,10.54,10,15,109,5
+"Ohio","BBCE, no asset test",6.76,7.73,5,5,3048,0
+"Oklahoma","BBCE, no asset test",11.04,12.43,15,15,1504,0
+"Oregon","BBCE, no asset test",14.14,14.1,15,15,1578,0
+"Pennsylvania","BBCE, no asset test",9.21,10.1,10,15,4181,209
+"Rhode Island","BBCE, no asset test",12.42,14.21,15,15,339,0
+"South Carolina","BBCE, no asset test",8.8,9.71,10,10,1257,0
+"South Dakota","No BBCE",2.47,2.47,0,0,176,0
+"Tennessee","No BBCE",9.44,9.44,10,10,1537,0
+"Texas","BBCE, state asset test",9.34,10.15,10,15,6852,343
+"Utah","No BBCE",5.54,5.54,0,0,373,0
+"Vermont","BBCE, no asset test",5.38,6.29,0,5,151,8
+"Virginia","BBCE, no asset test",12.32,13.17,15,15,1728,0
+"Washington","BBCE, no asset test",6.98,7.57,5,5,1902,0
+"West Virginia","BBCE, no asset test",6.69,7.84,5,5,519,0
+"Wisconsin","BBCE, no asset test",5.72,6.57,0,5,1324,66
+"Wyoming","No BBCE",3.96,3.96,0,0,60,0

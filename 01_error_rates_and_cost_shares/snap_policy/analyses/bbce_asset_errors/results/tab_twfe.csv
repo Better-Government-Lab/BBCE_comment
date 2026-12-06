@@ -1,0 +1,11 @@
+"outcome","outcome_label","term","estimate","se","t","n","states"
+"resource_share_all","resource share of variances (percent)","BBCE, no asset test",-2.694,0.542,-4.97,663,51
+"resource_share_all","resource share of variances (percent)","BBCE, raised asset limit",-2.533,0.626,-4.05,663,51
+"resource_pp_all","resource contribution to the payment error rate (points)","BBCE, no asset test",-0.117,0.028,-4.18,663,51
+"resource_pp_all","resource contribution to the payment error rate (points)","BBCE, raised asset limit",-0.099,0.03,-3.3,663,51
+"resource_pp_over","resource contribution to the overpayment rate (points)","BBCE, no asset test",-0.128,0.029,-4.41,663,51
+"resource_pp_over","resource contribution to the overpayment rate (points)","BBCE, raised asset limit",-0.105,0.033,-3.18,663,51
+"other_pp","payment error rate less the resource contribution (points)","BBCE, no asset test",0.672,0.464,1.45,663,51
+"other_pp","payment error rate less the resource contribution (points)","BBCE, raised asset limit",-0.304,0.658,-0.46,663,51
+"payment_error_rate","payment error rate (percent)","BBCE, no asset test",0.555,0.473,1.17,663,51
+"payment_error_rate","payment error rate (percent)","BBCE, raised asset limit",-0.402,0.671,-0.6,663,51

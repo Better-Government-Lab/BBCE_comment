@@ -1,0 +1,9 @@
+"outcome","outcome_label","term","estimate","se","n","states"
+"ineligible_share","households found ineligible, percent of overpayment dollars","BBCE, no asset test, income limit 130 percent",-9.16,1.94,818,50
+"ineligible_share","households found ineligible, percent of overpayment dollars","BBCE, no asset test, income limit 160 to 200 percent",-18.11,2.13,818,50
+"ineligible_over","benefits issued to households found ineligible (points)","BBCE, no asset test, income limit 130 percent",-0.41,0.29,818,50
+"ineligible_over","benefits issued to households found ineligible (points)","BBCE, no asset test, income limit 160 to 200 percent",-0.51,0.27,818,50
+"eligible_over","overpayments to eligible households (points)","BBCE, no asset test, income limit 130 percent",0.73,0.29,818,50
+"eligible_over","overpayments to eligible households (points)","BBCE, no asset test, income limit 160 to 200 percent",1.42,0.26,818,50
+"overpayment_rate","official overpayment rate (percent)","BBCE, no asset test, income limit 130 percent",0.31,0.48,818,50
+"overpayment_rate","official overpayment rate (percent)","BBCE, no asset test, income limit 160 to 200 percent",0.88,0.44,818,50

@@ -1,0 +1,7 @@
+rule,income,snap_units,units_in_base,over_limit,pct_of_base_units,se,pct_of_base_benefits,pct_of_all_snap_units,pct_of_all_snap_benefits,states,units_lo,units_hi,all_benefits_lo,all_benefits_hi
+"BBCE, no asset test",all incomes,5092,3913,581,14.68,0.69,16.09,11.44,13.19,,,,,
+"BBCE, state asset test",all incomes,650,507,54,14.81,1.94,17.29,12.08,14.86,,,,,
+No BBCE,all incomes,450,343,27,7.94,1.9,8.42,6.22,7.31,,,,,
+"BBCE, no asset test",pass the federal income tests,5092,2659,269,9.64,0.7,10.66,5.02,6.13,39,7.1,12.21,4.5,7.89
+"BBCE, state asset test",pass the federal income tests,650,358,24,8.21,1.71,11.59,4.52,6.55,4,5.69,12.17,1.43,8.03
+No BBCE,pass the federal income tests,450,262,5,1.35,0.95,1.36,0.78,0.84,9,0.28,2.39,0.26,2.13

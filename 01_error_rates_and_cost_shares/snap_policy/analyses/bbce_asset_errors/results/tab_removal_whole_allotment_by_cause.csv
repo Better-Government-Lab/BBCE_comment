@@ -1,0 +1,11 @@
+"bbce_asset_test","cause","state_years","whole","part","whole_share"
+"federal","nonfinancial",16,0.36,0.25,4
+"federal","resources",16,1.04,0,13
+"federal","income",16,3.36,1.85,41
+"federal","deductions",16,0.23,0.55,3
+"federal","other",16,3.12,0.04,38
+"none","nonfinancial",74,0.95,0.35,18
+"none","resources",74,0.05,0,1
+"none","income",74,2.16,3.48,42
+"none","deductions",74,0.27,1.16,5
+"none","other",74,1.74,0.01,34

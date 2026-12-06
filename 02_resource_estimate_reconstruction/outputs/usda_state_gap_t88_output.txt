@@ -1,0 +1,168 @@
+SNAP units formed: 144.4M (households 130.8M). Units with a member reporting SNAP: 15.1M; of those simulated eligible: 11.6M (77%).
+Simulated eligible units: 38.7M, people 65.5M. Reporting 11.6M, not reporting 27.1M.
+
+Selected participants: 18.1M units (QC 18.6M), 35.4M people. Did not report SNAP: 59% of selected units. Mean probability: reporters 0.64, non-reporters 0.40.
+Selected against QC, percent difference (the model's own national figures in the working paper are in brackets where given):
+   size 1 -0%; size 2 -5%; size 3 -18% [-21]; size 4 -5% [-12]; size 5 +11%; size 6 +17% 
+   ne 0 -5%; ne 1 +2%; ne 2 +6% 
+   k04 0 +1%; k04 1 -16% [-18]; k04 2 -28% [-30]; k04 3 +3% 
+   k517 0 +1%; k517 1 -4%; k517 2 -18% [-17] 
+   dis FALSE -3%; dis TRUE +0% 
+   nc FALSE -3%; nc TRUE +5% [+14] 
+   br 1-20 +27%; br 21-40 -2%; br 41-60 -7%; br 61-80 -21% [-13]; br 81-99 -22% [-28]; br max -1% 
+   gp 0-50 -4%; gp 101-130 +4% [-3]; gp 131+ +15%; gp 51-100 -6% 
+   ep 0 -3%; ep 1-50 -6%; ep 101+ +3%; ep 51-100 -2% 
+   ssi FALSE -1%; ssi TRUE -6% [-5] 
+   tanf FALSE -1%; tanf TRUE -31% 
+   sh FALSE -9%; sh TRUE -0% 
+
+Equation sample (BBCE states, passes federal income tests, not pure PA): eligible 24.3M (reporting 6.6M), selected 11.9M, 66% of selected did not report SNAP.
+Over the federal limit: reporting units 6.9%, non-reporting eligible units 30.2%, selected sample 21.1%.
+Scenario B check: of selected over-limit units, 25% hold under $5,000 (USDA: 25%). Reporters only: 34%.
+
+
+================ STATES ================
+Non-reporter share 56.1%. National, our equation: hh 11.5; pers 12.9; ben 14.2; children 13.1; elderly 10.7; disabled 3.4; earnings 13.6; nochild 10.7
+
+== A. Does Appendix C add up to the national figures? Weighted by FY2023 QC totals (FY2019 in brackets); territories left out
+  households 16.9 [16.6] (RIA 16.9); participants 17.7 [17.4] (17.6); benefits 15.5 [15.3] (15.5)
+  our FY2019 income failures, national: households 4.7 (RIA 5.4); participants 4.4 (4.7); benefits 1.0 (1.2)
+  implied resources (Appendix C less our income), FY2023 weights: households 12.1 (RIA 11.5); participants 13.2 (12.9); benefits 14.5 (14.3)
+
+== B. Spread across the 42 states with BBCE in FY2023 (standard deviation, points of households)
+  USDA total 4.8; our FY2019 income failures 3.1; USDA total less income (implied resources) 3.9; our predicted resources 1.5
+  range of implied resources 8.3 to 25.2; range of ours 8.9 to 15.4
+  correlation: USDA total with income 0.58; USDA total with income + our resources 0.63; implied resources with ours 0.27; implied resources with income -0.08
+
+== C. What USDA's implied resource share varies with (42 states; share of variance explained by each state attribute alone, then together)
+  vehicle rule (none / some / all counted) 0.45; region 0.28; gross limit FY2023 160%+ 0.01; December 2019 160%+ 0.01; own asset limit 0.01; our prediction 0.07; elderly, children, earnings shares 0.10
+  vehicle rule + region 0.70; + gross limit (December 2019) 0.71; + our prediction 0.80
+  mean implied resource share by vehicle rule, USDA and ours:
+      veh states usda_implied  ours usda_total income19
+   <fctr>  <int>        <num> <num>      <num>    <num>
+1:   none     24         11.6  12.4       16.0      4.5
+2:   some     15         13.4  12.1       18.6      5.2
+3:    all      3         21.7  11.6       28.3      6.6
+  by region:
+   region states usda_implied  ours
+   <fctr>  <int>        <num> <num>
+1:     NE      9         11.0  11.2
+2:     MW      9         12.6  12.3
+3:      S     14         11.9  12.7
+4:      W     10         16.5  12.5
+  by December 2019 gross limit:
+     g19 states usda_implied  ours income19
+   <num>  <int>        <num> <num>    <num>
+1:     0      2         10.0  13.5      0.0
+2:   130      9         12.7  13.7      1.1
+3:   150      1         12.2  12.0      5.6
+4:   160      2         13.1  12.0      6.5
+5:   165      4         13.4  12.4      4.3
+6:   185      8         11.9  11.6      6.3
+7:   200     16         13.9  11.6      6.8
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept)   10.079      1.228    8.21 1.14e-09
+vehsome        2.434      0.819    2.97 5.33e-03
+vehall         9.868      1.434    6.88 5.47e-08
+regionMW       0.895      1.119    0.80 4.29e-01
+regionS        1.128      1.126    1.00 3.23e-01
+regionW        5.373      1.090    4.93 1.99e-05
+vg19TRUE      -0.760      0.864   -0.88 3.85e-01
+
+== D. The survey sample itself, by vehicle rule of the state (the sample above; percent over the federal limit)
+      veh units weight_share over_limit over_on_financial_assets_alone
+   <fctr> <int>        <num>      <num>                          <num>
+1:   none  2653         63.3       19.2                           19.2
+2:   some  1367         34.3       17.3                           16.1
+3:    all   134          2.5       40.7                           24.7
+   region units over_limit financial_alone
+   <fctr> <int>      <num>           <num>
+1:     NE   661       19.1            19.1
+2:     MW   762       16.9            15.4
+3:      S  1584       15.4            15.2
+4:      W  1147       27.0            25.1
+  survey units per state in the equation sample: median 75, smallest 4. Correlation of the raw survey share by state with USDA's implied share 0.37 (weighted by units 0.14)
+
+== E. Equations with state-level terms, same sample, applied to FY2023 QC
+                                                                                equation    hh abs_err cor_implied cor_40 cor_wtd cor_total rmse_total mae_total sd_ours    LA    VA
+                                                                                  <char> <num>   <num>       <num>  <num>   <num>     <num>      <num>     <num>   <num> <num> <num>
+ 1:                                                ours (household characteristics only)  11.5    0.14        0.27   0.33    0.10      0.63        3.8       2.7     1.5  14.2  12.8
+ 2:                                                                       + vehicle rule  11.5    0.16        0.69   0.71    0.43      0.80        2.9       2.3     3.5  14.1  12.7
+ 3:                                                                             + region  11.5    0.25        0.51   0.51    0.49      0.69        3.5       2.3     2.9  11.3  10.2
+ 4:                                                              + vehicle rule + region  11.5    0.24        0.81   0.81    0.60      0.88        2.3       1.8     3.3  11.4  10.3
+ 5:                                              + vehicle rule in four classes + region  11.5    0.23        0.79   0.79    0.55      0.87        2.4       1.8     3.3  11.6  10.5
+ 6:                                                   + gross limit 160%+, FY2023 status  11.5    0.15        0.32   0.39    0.18      0.64        3.7       2.7     1.4  14.4  13.0
+ 7:                                            + gross limit 160%+, December 2019 status  11.5    0.17        0.34   0.38    0.20      0.65        3.7       2.7     1.3  13.6  12.2
+ 8:                                + vehicle rule + region + gross limit (FY2023 status)  11.5    0.24        0.79   0.79    0.56      0.87        2.4       1.8     3.4  11.0   9.9
+ 9:                         + vehicle rule + region + gross limit (December 2019 status)  11.6    0.22        0.80   0.81    0.56      0.87        2.3       1.8     3.4  12.2  10.9
+10:              + vehicle rule + region x gross limit (2019 form; December 2019 status)  11.6    0.20        0.53   0.54    0.39      0.70        4.0       2.5     4.2  12.5  11.2
+11: + vehicle rule + region x gross limit + vehicle x gross limit (December 2019 status)  11.6    0.21        0.55   0.55    0.39      0.70        3.9       2.4     4.2  12.1  10.9
+  cor_implied: 42 states, USDA total less our FY2019 income failures against our resources. cor_40: the 40 with BBCE in both years. cor_wtd: weighted by households. cor_total, rmse_total, mae_total: USDA total against income + resources.
+
+Coefficients on the state terms, equation '+ vehicle rule + region' (log odds):
+         Estimate Std. Error
+vehsome     -0.04       0.10
+vehall       0.77       0.22
+regionMW    -0.18       0.14
+regionS     -0.38       0.12
+regionW      0.21       0.13
+National figures with that equation: hh 11.5 (USDA 11.5); pers 12.7 (USDA 12.9); ben 14.1 (USDA 14.3); children 12.8 (USDA 13.3); elderly 10.9 (USDA 10.7); disabled 3.5 (USDA 3.7); earnings 13.5 (USDA 14.0); nochild 10.8 (USDA 10.6) ; average benefit $406 ($411)
+
+== F. State table: USDA total, our FY2019 income failures, implied resources, ours (household characteristics only), ours with state terms
+                    name    veh region   g19   g23   n23 usda_total income19 income23 implied  ours ours_state_terms
+                  <char> <fctr> <fctr> <num> <num> <int>      <num>    <num>    <num>   <num> <num>            <num>
+ 1:         North Dakota    all     MW   200   200   404       29.2      4.0      5.6    25.2  13.7             22.8
+ 2:           Washington    all      W   200   200   817       27.7      6.8     13.3    20.9  10.0             21.4
+ 3:             Delaware    all      S   200   200   382       27.9      9.1     14.5    18.8  11.2             16.2
+ 4:                Texas   some      S   165   165   842       22.7      4.0      8.0    18.7  13.8             10.6
+ 5:                Idaho   some      W   130   130  1039       19.2      0.7      2.0    18.5  13.5             16.7
+ 6:             Colorado   none      W   200   200   874       20.8      2.9     10.1    17.9  13.2             16.8
+ 7:               Nevada   some      W   200   200  1047       26.6      9.4     17.5    17.2  12.7             15.6
+ 8:               Oregon   some      W   185   200   769       22.9      6.1     17.2    16.8  12.0             14.8
+ 9:              Arizona   none      W   185   185   903       21.4      5.8     12.8    15.6  13.9             17.5
+10:             Nebraska   some     MW   130   165   924       16.0      0.6      4.0    15.4  13.7             12.5
+11:             Kentucky   none      S   130   200  1063       15.6      0.6      7.5    15.0  13.2             10.6
+12:              Montana   none      W   200   200   600       21.6      6.9     10.5    14.7  11.7             14.9
+13:           California   none      W   200   200   867       20.4      5.9      9.5    14.5  11.2             14.2
+14:               Hawaii   none      W   200   200   470       15.6      1.1      3.0    14.5  13.2             16.7
+15:           New Mexico   none      W   165   200   991       17.1      2.7      8.2    14.4  13.8             17.5
+16:                 Iowa   some     MW   160   160  1016       22.0      7.7     10.7    14.3  12.4             11.2
+17:       South Carolina   some      S   130   130   805       14.9      1.1      3.6    13.8  13.8             10.7
+18:              Indiana   none     MW   130   130   953       12.4      0.0      1.3    12.4  14.0             13.2
+19:              Vermont   some     NE   185   185   694       18.5      6.1      9.4    12.4  12.4             13.0
+20:        Massachusetts   none     NE   200   200   950       20.3      7.9     12.6    12.4  10.4             11.2
+21:             New York   some     NE   150   150   856       17.8      5.6      5.0    12.2  12.0             12.6
+22:         Pennsylvania   some     NE   160   200   817       17.2      5.3     14.3    11.9  11.6             12.1
+23:             Illinois   some     MW   165   165   866       15.2      3.7     12.1    11.5  12.8             11.6
+24:              Georgia   none      S   130   130  1038       14.1      2.7      9.8    11.4  13.6             10.9
+25:             Virginia   none      S     0   200   789       11.3      0.0     12.3    11.3  12.8             10.3
+26:              Florida   none      S   200   200   956       18.3      7.0     10.5    11.3  11.7              9.4
+27:           New Jersey   none     NE   185   185   615       15.6      4.4      8.9    11.2  11.9             13.0
+28:         Rhode Island   some     NE   185   185   984       17.7      6.7     10.2    11.0  10.7             11.2
+29:             Oklahoma   none      S   130   130  1093       10.5      0.1      2.0    10.4  15.4             12.3
+30:       North Carolina   none      S   200   200  1126       18.2      7.8     18.2    10.4  12.5             10.0
+31:                Maine   some     NE   185   185   953       18.6      8.7     13.9     9.9  10.3             10.8
+32:        West Virginia   none      S   200   200   816       17.8      8.0     12.6     9.8  12.0              9.5
+33:             Maryland   none      S   200   200   707       18.3      8.7     15.8     9.6  10.5              8.4
+34:          Connecticut   none     NE   185   200   954       16.5      7.1     12.1     9.4  11.2             12.1
+35:            Wisconsin   none     MW   200   200  1128       19.7     10.7     18.2     9.0  11.7             11.0
+36:        New Hampshire   some     NE   185   200   635       14.3      5.4      9.7     8.9  10.5             11.1
+37:            Minnesota   some     MW   165   200  1056       15.6      6.7     14.8     8.9   9.1              8.3
+38:                 Ohio   none     MW   130   130   915       12.4      3.6      6.1     8.8  11.8             11.1
+39:              Alabama   none      S   130   130  1079        9.7      0.9      2.7     8.8  14.1             11.3
+40:            Louisiana   none      S     0   200   887        8.7      0.0      5.1     8.7  14.2             11.4
+41:             Michigan   none     MW   200   200   934       15.6      7.2     15.7     8.4  11.7             11.0
+42: District of Columbia   none      S   200   200   948       13.1      4.8     11.6     8.3   8.9              7.0
+                    name    veh region   g19   g23   n23 usda_total income19 income23 implied  ours ours_state_terms
+                  <char> <fctr> <fctr> <num> <num> <int>      <num>    <num>    <num>   <num> <num>            <num>
+
+== G. Same checks on participants and benefits (42 states): correlation of implied resources with ours
+  ours (household characteristics only)                                       households 0.27; participants 0.32; benefits 0.26
+  + vehicle rule + region                                                     households 0.81; participants 0.86; benefits 0.87
+
+== H. Sampling error: 200 resamples of the survey units in the equation sample, weights fixed
+      cor_base cor_state_terms    hh veh_all  west    ND    WA    DE  n_all
+2.5%      0.22            0.55 10.47    0.27 -0.16 15.11 15.75 10.71 117.00
+50%       0.27            0.76 11.52    0.83  0.21 23.05 21.60 16.56 136.00
+97.5%     0.32            0.86 12.34    1.29  0.56 32.75 27.40 23.32 157.02
+  USDA implied: North Dakota 25.2, Washington 20.9, Delaware 18.8

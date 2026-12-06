@@ -1,0 +1,11 @@
+"measure","label","difference","se","low","high"
+"whole_resources","Whole allotment, resources",0.99,0.24,0.63,1.6
+"whole_income","Whole allotment, income",1.2,0.61,-0.02,2.27
+"part_income","Part of the allotment, income",-1.63,0.36,-2.41,-1
+"part_deductions","Part of the allotment, deductions",-0.61,0.17,-0.93,-0.28
+"whole_deductions","Check: whole allotment, deductions",-0.04,0.06,-0.15,0.06
+"whole_nonfinancial","Whole allotment, non-financial rules",-0.59,0.23,-1.12,-0.25
+"whole_other","Whole allotment, procedure and other",1.38,1.3,-1.63,3.35
+"rule_income_resources","Resources and income together",0.56,0.69,-0.93,1.75
+"rule_all_financial","Resources, income and deductions together",-0.05,0.67,-1.52,1.11
+"overpayment_rate","Official overpayment rate",0.61,1.66,-3.13,3.16

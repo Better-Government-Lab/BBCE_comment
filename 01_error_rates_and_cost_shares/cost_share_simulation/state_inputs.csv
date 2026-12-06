@@ -1,0 +1,50 @@
+state,bbce,own_limit,res_share,q_c2,policy
+Alabama,TRUE,0,1.21,0.74722746769142,"BBCE, no asset limit"
+Arizona,TRUE,0,1.03,0.8348285381434254,"BBCE, no asset limit"
+Arkansas,FALSE,,,0,No BBCE
+California,TRUE,0,1.4,0.8510337433379075,"BBCE, no asset limit"
+Colorado,TRUE,0,0.54,0.8587469651052043,"BBCE, no asset limit"
+Connecticut,TRUE,0,0,0.9225955467720026,"BBCE, no asset limit"
+Delaware,TRUE,0,0,1.244716397310393,"BBCE, no asset limit"
+District of Columbia,TRUE,0,0,1.305064747722125,"BBCE, no asset limit"
+Florida,TRUE,0,0,1.100639271681259,"BBCE, no asset limit"
+Georgia,TRUE,0,0,1.0975222468567214,"BBCE, no asset limit"
+Idaho,TRUE,5000,6.32,0.06,"BBCE, state asset limit $5,000"
+Illinois,TRUE,0,0.6,0.9031315581103642,"BBCE, no asset limit"
+Indiana,TRUE,5000,0,0.06,"BBCE, state asset limit $5,000"
+Iowa,TRUE,0,0,0.7600518242642609,"BBCE, no asset limit"
+Kansas,FALSE,,,0,No BBCE
+Kentucky,TRUE,0,0,0.8653827020184698,"BBCE, no asset limit"
+Louisiana,TRUE,0,0,0.8002146717277938,"BBCE, no asset limit"
+Maine,TRUE,0,0.97,0.8955413916339092,"BBCE, no asset limit"
+Maryland,TRUE,0,0,1.1905105999302936,"BBCE, no asset limit"
+Massachusetts,TRUE,0,0,1.0227401629617716,"BBCE, no asset limit"
+Michigan,TRUE,0,0.09,0.93502730159046,"BBCE, no asset limit"
+Minnesota,TRUE,0,0,0.8437728789054164,"BBCE, no asset limit"
+Mississippi,FALSE,,,0,No BBCE
+Missouri,FALSE,,,0,No BBCE
+Montana,TRUE,0,0,0.8340771039778924,"BBCE, no asset limit"
+Nebraska,TRUE,25000,6.06,0.3893293466514724,"BBCE, state asset limit $25,000"
+Nevada,TRUE,0,3.04,0.5869983050030116,"BBCE, no asset limit"
+New Hampshire,TRUE,0,1.6,0.7720320129576106,"BBCE, no asset limit"
+New Jersey,TRUE,0,0.5,1.3728288156511885,"BBCE, no asset limit"
+New Mexico,TRUE,0,0.72,1.0176781486605166,"BBCE, no asset limit"
+New York,TRUE,0,0,1.0809772141912461,"BBCE, no asset limit"
+North Carolina,TRUE,0,0.33,0.9037210594236934,"BBCE, no asset limit"
+North Dakota,TRUE,0,0,0.884317811419621,"BBCE, no asset limit"
+Ohio,TRUE,0,0,0.8578175014502325,"BBCE, no asset limit"
+Oklahoma,TRUE,0,0,0.9712452532545742,"BBCE, no asset limit"
+Oregon,TRUE,0,0.25,1.12145109275932,"BBCE, no asset limit"
+Pennsylvania,TRUE,0,0,1.083573258251154,"BBCE, no asset limit"
+Rhode Island,TRUE,0,0.34,0.9932677660294766,"BBCE, no asset limit"
+South Carolina,TRUE,0,0,1.1698024326948329,"BBCE, no asset limit"
+South Dakota,FALSE,,,0,No BBCE
+Tennessee,FALSE,,,0,No BBCE
+Texas,TRUE,5000,1.27,0.06,"BBCE, state asset limit $5,000"
+Utah,FALSE,,,0,No BBCE
+Vermont,TRUE,0,0,0.7020246587818866,"BBCE, no asset limit"
+Virginia,TRUE,0,2.4,0.7009072611176186,"BBCE, no asset limit"
+Washington,TRUE,0,0,0.7901698949892662,"BBCE, no asset limit"
+West Virginia,TRUE,0,0,0.9491530879196847,"BBCE, no asset limit"
+Wisconsin,TRUE,0,0,0.7242272626958125,"BBCE, no asset limit"
+Wyoming,FALSE,,,0,No BBCE

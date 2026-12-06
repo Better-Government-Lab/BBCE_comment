@@ -1,0 +1,33 @@
+USDA: hh 11.5, pers 12.9, ben 14.3, children 13.3, elderly 10.7, disabled 3.7, earnings 14.0, nochild 10.6, avg_ben 411; under $5,000 among over-limit households 25%.
+gap8 = mean absolute gap from the eight figures (points); maxgap = largest; under5k = % of over-limit units in the sample holding under $5,000.
+Equation sample: eligible reporters 6.57M (survey weight); non-reporters 17.80M (survey weight), 7.93M selected by the rebuilt model; reporters selected 4.03M. Unweighted: 1127 reporters, 3043 non-reporters.
+
+================ December 2019 limits ($2,250/$3,500) ================
+                                                                                                        sample nonrep    hh  pers   ben children elderly disabled earnings nochild avg_ben  gap8 maxgap under5k
+                                                                                                        <char>  <num> <num> <num> <num>    <num>   <num>    <num>    <num>   <num>   <num> <num>  <num>   <num>
+ 1:                                                                          A1 reporters only, survey weights    0.0   4.1   4.7   5.3      4.4     3.5      1.6      5.1     3.8     431  7.30    9.0      35
+ 2:                                                                              A2 reporters only, unweighted    0.0   4.2   4.7   5.3      4.4     3.4      1.8      4.7     4.2     414  7.28    9.3      32
+ 3:                                                                      B1 all eligible units, survey weights   73.0  13.1  14.0  15.2     13.5    14.3      3.4     14.0    12.9     387  1.24    3.6      22
+ 4:                                                                          B2 all eligible units, unweighted   73.0  13.3  13.9  15.2     13.6    14.4      3.4     14.1    13.1     381  1.31    3.7      20
+ 5:                                              C1 model as documented: survey weight x selection probability   66.3  12.9  13.6  15.0     12.8    13.6      3.5     14.5    13.0     385  1.16    2.9      25
+ 6:                                           C2 model as documented, no survey weights: selection probability   66.5  13.0  13.6  15.1     13.2    13.5      3.4     14.4    13.0     384  1.12    2.8      22
+ 7: D1 every eligible reporter (survey weight) + non-reporters the model selects (survey weight x probability)   54.7  11.1  12.4  13.8     12.6    10.3      3.0     13.1    10.4     411  0.53    0.9      25
+ 8:                                                                                 D2 same, no survey weights   54.3  11.3  12.4  13.8     12.8    10.2      3.0     13.0    10.5     407  0.48    1.0      22
+ 9:                          E1 every eligible reporter + non-reporters scaled so the sample equals QC's count   44.2   9.9  11.0  12.2     11.0     9.0      2.7     11.7     9.2     412  1.78    2.3      26
+10:                                                                tuned: 57.7% non-reporters (reporters kept)   57.7  11.5  12.8  14.2     13.0    10.7      3.1     13.5    10.7     410  0.21    0.6      25
+11:                                                                tuned: 65.2% non-reporters (reporters kept)   65.2  12.4  13.8  15.3     14.1    11.7      3.4     14.5    11.5     409  0.79    1.0      25
+
+================ FY2023 limits ($2,750/$4,250) ================
+                                                                                                        sample nonrep    hh  pers   ben children elderly disabled earnings nochild avg_ben  gap8 maxgap under5k
+                                                                                                        <char>  <num> <num> <num> <num>    <num>   <num>    <num>    <num>   <num>   <num> <num>  <num>   <num>
+ 1:                                                                          A1 reporters only, survey weights    0.0   3.3   3.8   4.2      3.1     3.0      1.6      3.6     3.3     432  8.13   10.4      21
+ 2:                                                                              A2 reporters only, unweighted    0.0   3.5   3.9   4.4      3.2     3.0      1.7      3.5     3.7     411  8.02   10.5      21
+ 3:                                                                      B1 all eligible units, survey weights   73.0  12.0  12.8  14.0     12.4    13.1      3.2     12.7    11.8     387  0.91    2.4      15
+ 4:                                                                          B2 all eligible units, unweighted   73.0  12.2  12.9  14.1     12.7    13.2      3.0     12.9    12.0     383  0.91    2.5      13
+ 5:                                              C1 model as documented: survey weight x selection probability   66.3  12.0  12.4  13.9     11.8    12.4      3.2     13.3    12.0     385  0.89    1.7      19
+ 6:                                           C2 model as documented, no survey weights: selection probability   66.5  12.1  12.6  14.0     12.4    12.3      3.0     13.3    12.0     385  0.80    1.6      16
+ 7: D1 every eligible reporter (survey weight) + non-reporters the model selects (survey weight x probability)   54.7  10.3  11.3  12.7     11.5     9.4      2.8     11.9     9.6     410  1.45    2.1      19
+ 8:                                                                                 D2 same, no survey weights   54.3  10.5  11.4  12.8     11.9     9.4      2.7     11.9     9.7     408  1.34    2.1      16
+ 9:                          E1 every eligible reporter + non-reporters scaled so the sample equals QC's count   44.2   9.0   9.9  11.1      9.9     8.1      2.5     10.4     8.5     412  2.68    3.6      19
+10:                                                                tuned: 57.7% non-reporters (reporters kept)   57.7  10.6  11.7  13.1     11.9     9.7      2.9     12.3     9.9     410  1.10    1.7      19
+11:                                                                tuned: 65.2% non-reporters (reporters kept)   65.2  11.5  12.7  14.2     13.0    10.7      3.2     13.3    10.7     409  0.25    0.7      19

@@ -1,0 +1,9 @@
+test,effect,households_pct,benefits_pct,mean_benefit,error_rate_of_group,points
+gross and net,leave,1.482,0.449,105.835,42.8,-0.163
+gross only,leave,2.354,1.557,231.046,15.31,-0.126
+net only,leave,3.254,0.455,48.843,32.735,-0.118
+gross and net,cliff,0.934,1.052,407.801,87.488,0.132
+gross only,cliff,0.619,0.751,439.501,54.639,0.341
+net only,cliff,1.013,0.662,236.687,79.962,0.133
+assets,leave,5.174,6.548,442.024,12.151,-0.371
+all households now,"",100,100,349.284,7.408,

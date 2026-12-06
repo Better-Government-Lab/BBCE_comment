@@ -1,0 +1,8 @@
+                                    in_sample fy2023_hh
+2009 reporters + 2009 non-reporters       9.7       5.8
+2009 reporters + 2019 non-reporters      16.6      10.5
+2019 reporters + 2009 non-reporters      11.1       6.2
+2019 reporters + 2019 non-reporters      18.0      10.8
+
+Newer-survey step at 52% non-reporters: +5.0 points. Non-reporters' change alone: +4.7 (with 2009 reporters) or +4.6 (with 2019 reporters); reporters' change alone: +0.4 (with 2009 non-reporters) or +0.3 (with 2019 non-reporters).
+Averaging the two orders: non-reporters +4.7, reporters +0.3.

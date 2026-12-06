@@ -1,0 +1,8 @@
+Q_SMALL (Texas): 0.056 points
+
+ fiscal_year       group approach_A approach_B midpoint
+       <num>      <char>      <num>      <num>    <num>
+        2023 BBCE states       0.84       0.88     0.86
+        2023  All states       0.77       0.81     0.79
+        2024 BBCE states       0.80       0.90     0.85
+        2024  All states       0.74       0.83     0.78

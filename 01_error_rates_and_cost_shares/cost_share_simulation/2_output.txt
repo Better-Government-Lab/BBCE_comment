@@ -1,0 +1,136 @@
+Table C2 check: states up 10 (10 in the draft); cost $ 830 million (830 in the draft)
+Alabama, Iowa, Michigan, Nebraska, New Jersey, North Carolina, North Dakota, Pennsylvania, Vermont, Wisconsin 
+On FY2024 official rates: up 11  cost $ 521 million: Colorado, Kentucky, Michigan, Minnesota, Nebraska, Nevada, New Hampshire, North Dakota, South Carolina, Vermont, West Virginia 
+Table C2 effect, benefit-weighted over the 40 states: 0.945 
+
+Caseload effect (Steps 1-3): mean of states 0.054  SD across states 0.363  median sampling SE 0.227 
+  part of the differences between states that is real: SD 0.28  reliability 0.63  shared uncertainty SD 0.077  by year: 2019 0 2022 -0.1 2023 0.08 2024 0.03 
+  national, all states: 95% range -0.105 0.234  survey factor 0.66 0.87 0.99 
+
+                                                           version   mean median    p5    p1   p95   min   ge1   ge2   ge3   ge4   ge5  down up_minus_down_ge3
+                                                            <char>  <num>  <num> <num> <num> <num> <num> <num> <num> <num> <num> <num> <num>             <num>
+ 1:                 Main: FY2022-25, proportional, separate donors  8.805      9     4     2    14     0 1.000 0.998 0.990 0.969 0.926 0.087             0.985
+ 2:                         Asset-test errors shared by all states  9.011      9     4     3    15     0 0.999 0.997 0.990 0.973 0.936 0.005             0.990
+ 3:                                            Additive deviations  7.957      8     4     2    13     0 1.000 0.995 0.982 0.952 0.891 0.074             0.976
+ 4:                          Including state-years over 20 percent  8.137      8     3     2    13     0 0.999 0.996 0.982 0.949 0.895 0.079             0.977
+ 5:                                        FY2017-19 and FY2022-25 10.231     10     5     3    17     0 1.000 0.999 0.994 0.981 0.957 0.129             0.991
+ 6:                                       Centered on FY2025 rates  8.546      8     4     2    14     0 1.000 0.997 0.987 0.963 0.919 0.090             0.982
+ 7:       Each state's rate resampled from its own FY2022-25 rates  9.240      9     4     3    15     0 1.000 0.999 0.993 0.976 0.940 0.050             0.991
+ 8:                               Whole years resampled, FY2022-25  9.157      9     5     3    14     0 1.000 0.999 0.996 0.984 0.957 0.051             0.994
+ 9:                              FY2025 rates fixed, effect varies  9.658      9     5     4    15     1 1.000 1.000 0.999 0.995 0.981 0.129             0.998
+10:                              FY2024 rates fixed, effect varies  8.916      9     4     3    14     1 1.000 0.999 0.995 0.980 0.949 0.061             0.993
+11:                                       All rates 2 points lower  9.440      9     4     3    15     0 1.000 0.999 0.992 0.975 0.941 0.112             0.986
+12:                                       All rates 4 points lower  8.110      8     4     2    14     0 1.000 0.995 0.982 0.951 0.888 0.115             0.975
+13:                                      All rates 2 points higher  5.836      6     2     1    10     0 0.998 0.982 0.933 0.845 0.706 0.049             0.924
+14:                  Asset-test errors: without Wyoming and Kansas  8.235      8     4     2    14     0 1.000 0.996 0.982 0.953 0.899 0.089             0.976
+15:                              Asset-test errors: without Alaska  8.986      9     4     3    14     0 1.000 0.998 0.990 0.969 0.930 0.076             0.987
+16:                                                  Method A only  6.924      7     2     1    12     0 0.997 0.985 0.950 0.888 0.791 0.124             0.936
+17:                                                  Method B only 10.206     10     5     4    16     0 1.000 0.999 0.997 0.990 0.974 0.076             0.995
+18:                                       Asset-test errors halved  5.305      5     2     1    10     0 0.991 0.953 0.877 0.757 0.601 0.165             0.849
+19:                                           No asset-test errors  1.724      1     0     0     4     0 0.776 0.494 0.260 0.121 0.049 0.707             0.204
+20: Current policy (Idaho out; Louisiana keeps federal asset test)  8.499      8     4     2    14     0 1.000 0.997 0.986 0.963 0.913 0.088             0.982
+                                                           version   mean median    p5    p1   p95   min   ge1   ge2   ge3   ge4   ge5  down up_minus_down_ge3
+                                                           version effect   eff5 eff95 cost_gross  gross5  gross95 cost_net_of_down     net5    net95 cost_smaller_benefits max_state n_states_ever10
+                                                            <char>  <num>  <num> <num>      <num>   <num>    <num>            <num>    <num>    <num>                 <num>     <num>           <num>
+ 1:                 Main: FY2022-25, proportional, separate donors  0.932  0.506 1.456    763.037 248.468 1466.875          754.473  229.261 1464.821               688.706     0.507              29
+ 2:                         Asset-test errors shared by all states  0.930  0.590 1.362    789.018 256.424 1530.769          787.808  253.610 1530.769               711.657     0.503              29
+ 3:                                            Additive deviations  0.929  0.505 1.450    644.594 199.527 1283.733          636.608  179.706 1279.539               582.190     0.444              24
+ 4:                          Including state-years over 20 percent  0.946  0.511 1.486    728.461 208.783 1448.829          719.146  187.306 1448.250               657.196     0.455              30
+ 5:                                        FY2017-19 and FY2022-25  0.874  0.463 1.376   1127.414 361.491 2164.091         1113.152  337.115 2154.106              1014.104     0.409              37
+ 6:                                       Centered on FY2025 rates  0.939  0.502 1.473    770.367 244.580 1501.773          758.084  213.980 1500.337               691.302     0.483              28
+ 7:       Each state's rate resampled from its own FY2022-25 rates  0.948  0.519 1.475    733.471 252.953 1311.471          730.199  246.029 1311.216               661.922     0.806              26
+ 8:                               Whole years resampled, FY2022-25  0.948  0.511 1.474    725.417 282.114 1233.941          721.875  270.371 1233.536               654.766     0.802              26
+ 9:                              FY2025 rates fixed, effect varies  0.926  0.503 1.447    716.233 334.714 1164.876          707.468  324.547 1160.939               639.952     0.955              19
+10:                              FY2024 rates fixed, effect varies  0.945  0.517 1.475    504.782 203.459  836.402          499.970  187.271  835.853               452.196     0.921              17
+11:                                       All rates 2 points lower  0.865  0.469 1.344   1052.211 327.358 1970.259         1039.549  296.032 1967.517               947.357     0.432              34
+12:                                       All rates 4 points lower  0.799  0.430 1.236   1048.097 300.281 1993.269         1033.988  269.387 1990.355               940.196     0.416              27
+13:                                      All rates 2 points higher  0.999  0.542 1.566    430.122 111.446  906.399          426.504  103.445  904.803               389.161     0.512              18
+14:                  Asset-test errors: without Wyoming and Kansas  0.861  0.453 1.368    721.632 223.900 1428.331          712.821  200.373 1425.867               651.428     0.476              29
+15:                              Asset-test errors: without Alaska  0.976  0.524 1.552    780.052 253.236 1502.243          772.293  240.703 1499.677               703.898     0.513              29
+16:                                                  Method A only  0.877  0.424 1.450    621.461 149.897 1296.631          609.888  118.738 1291.765               561.580     0.413              26
+17:                                                  Method B only  0.987  0.551 1.503    892.043 335.054 1637.799          884.413  317.364 1637.764               804.627     0.576              29
+18:                                       Asset-test errors halved  0.504  0.234 0.805    484.010  85.879 1106.988          468.640   48.077 1100.955               438.071     0.326              23
+19:                                           No asset-test errors  0.076 -0.108 0.258    181.349   0.000  603.590          116.527 -229.595  576.902               166.149     0.159               4
+20: Current policy (Idaho out; Louisiana keeps federal asset test)  0.916  0.496 1.434    733.829 225.757 1426.875          725.257  208.002 1426.188               662.199     0.486              29
+                                                           version effect   eff5 eff95 cost_gross  gross5  gross95 cost_net_of_down     net5    net95 cost_smaller_benefits max_state n_states_ever10
+
+Main version, number of states moving up (percent of replays):
+
+   0    1    2    3    4    5    6    7    8    9   10   11   12   13   14   15   16   17   18   19   21   23 
+ 0.0  0.2  0.8  2.0  4.3  7.1  9.3 11.3 13.1 12.6 11.3  9.0  6.7  4.8  3.4  1.8  1.3  0.6  0.2  0.1  0.0  0.0 
+                   state rate_fy2025 mean_2022_25 prob_up prob_down mean_effect
+                  <char>       <num>        <num>   <num>     <num>       <num>
+ 1:            Louisiana        8.14         7.12   0.507     0.000        1.08
+ 2:              Alabama        9.52         7.15   0.486     0.000        1.02
+ 3:              Montana        8.86         8.30   0.429     0.001        0.99
+ 4:           Washington        6.98         7.18   0.426     0.001        0.88
+ 5:            Minnesota       12.58         8.79   0.408     0.001        1.14
+ 6:        West Virginia        6.69         8.97   0.405     0.000        1.11
+ 7:             Kentucky        4.70         6.53   0.398     0.000        0.86
+ 8:                 Iowa        5.34         6.19   0.391     0.002        0.79
+ 9:            Wisconsin        5.72         4.90   0.387     0.000        1.04
+10:                 Ohio        6.76         7.42   0.387     0.001        0.85
+11:           New Jersey        6.86         8.50   0.369     0.002        0.89
+12:         North Dakota        9.89         9.17   0.341     0.001        0.96
+13:             Nebraska        5.90         6.40   0.322     0.002        0.67
+14:               Nevada        6.22         6.50   0.315     0.008        0.67
+15:       South Carolina        8.80         9.08   0.314     0.002        0.89
+16:          Connecticut        9.08         9.28   0.279     0.006        0.80
+17:             Oklahoma       11.04        10.32   0.267     0.000        1.21
+18:             Colorado       10.09         8.92   0.260     0.013        0.67
+19:              Vermont        5.38         4.57   0.248     0.000        0.88
+20:        New Hampshire        8.85        10.09   0.200     0.007        0.74
+21:             Michigan        9.89        10.71   0.191     0.001        1.11
+22:       North Carolina        7.36        10.86   0.172     0.001        1.07
+23:             Virginia       12.32        10.69   0.150     0.003        0.76
+24:              Arizona       10.80        10.55   0.146     0.016        0.66
+25:                Texas        9.34         8.00   0.142     0.003        0.28
+26:             Illinois       14.67        11.64   0.140     0.000        1.02
+27:           California       10.93        11.56   0.114     0.002        0.81
+28:        Massachusetts       12.49        11.96   0.105     0.002        1.00
+29:              Florida       12.97        12.07   0.103     0.000        1.15
+30:                Maine       10.81        12.21   0.083     0.001        1.07
+31:         Pennsylvania        9.21        12.42   0.062     0.002        0.98
+32:              Georgia       15.21        14.40   0.054     0.000        1.69
+33:           New Mexico       16.81        14.48   0.046     0.000        1.30
+34:         Rhode Island       12.42        12.89   0.045     0.000        1.23
+35:             New York       13.18        13.20   0.033     0.000        1.11
+36:             Delaware       16.00        14.07   0.031     0.000        1.06
+37:             Maryland       13.08        15.02   0.029     0.000        1.27
+38:               Oregon       14.14        14.94   0.015     0.007        0.65
+39:                Idaho        3.85         3.57   0.001     0.000        0.16
+40: District of Columbia       18.66        18.32   0.000     0.001        0.83
+                   state rate_fy2025 mean_2022_25 prob_up prob_down mean_effect
+cost over $100 million (gross): 0.9936 
+
+Own-rate resampling, asset-test errors halved: mean 5.3246 p5 2 ge1 0.9944 ge2 0.9651 ge3 0.8882 ge5 0.608 
+own-rate resampling: states never in position to move (prob under 1 percent): 11  10 percent or more: 26  highest:
+           state prob_up
+          <char>   <num>
+1:  North Dakota  0.8056
+2:      Nebraska  0.5391
+3:      Kentucky  0.5254
+4:     Wisconsin  0.4829
+5:       Montana  0.4483
+6:       Alabama  0.4391
+7:      Michigan  0.4351
+8: West Virginia  0.4334
+
+Own-rate resampling, checks:
+                      version   mean median    p5   p95   ge1   ge2   ge3   ge5 effect cost_gross  gross5  gross95 cost_smaller_benefits
+                       <char>  <num>  <num> <num> <num> <num> <num> <num> <num>  <num>      <num>   <num>    <num>                 <num>
+1:                        own  9.240      9     4    15 1.000 0.999 0.993 0.940  0.948    733.471 252.953 1311.471               661.922
+2:              separate/half  5.325      5     2     9 0.994 0.965 0.888 0.608  0.512    445.420  76.266  921.991               402.377
+3:   shared asset-test errors  9.386      9     4    16 1.000 0.998 0.991 0.933  0.946    728.077 241.497 1329.072               656.229
+4:            Approach A only  7.260      7     3    13 0.999 0.990 0.961 0.819  0.900    600.955 159.476 1151.461               542.777
+5:            Approach B only 10.693     11     6    16 1.000 1.000 0.998 0.980  0.996    856.212 345.800 1443.333               772.428
+6:       rates 2 points lower  8.754      8     4    14 0.999 0.997 0.986 0.908  0.881    955.933 294.695 1843.968               861.308
+7:      rates 2 points higher  4.887      5     2     9 0.992 0.954 0.872 0.541  1.015    338.108  58.260  756.607               307.211
+8: without Wyoming and Kansas  8.527      8     4    14 1.000 0.997 0.987 0.911  0.876    683.914 212.487 1261.139               617.320
+9:             current policy  8.909      9     4    14 1.000 0.999 0.991 0.931  0.932    703.016 237.510 1266.300               634.283
+
+Leave-one-year-out check (Table C2 effect):
+  2022 actual 11  predicted 5th, 50th, 95th: 6 9 13 
+  2023 actual 8  predicted 5th, 50th, 95th: 5 9 14 
+  2024 actual 11  predicted 5th, 50th, 95th: 6 10 14 
+  2025 actual 10  predicted 5th, 50th, 95th: 6 9 14 

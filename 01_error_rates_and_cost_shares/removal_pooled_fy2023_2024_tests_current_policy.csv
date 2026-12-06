@@ -1,0 +1,17 @@
+"group","test","effect","cases","households_pct","benefits_pct","mean_benefit","error_rate_of_group","points"
+"All states","gross and net","leave",1163,1.558053,0.435565,97.120659,31.609854,-0.110313
+"All states","gross only","leave",1756,2.41837,1.589368,228.31926,12.91094,-0.097967
+"All states","net only","leave",2558,3.510167,0.394543,39.04881,22.283931,-0.062217
+"All states","gross and net","cliff",695,0.857757,0.961436,406.150046,85.900629,0.135556
+"All states","gross only","cliff",430,0.618452,0.77927,456.57494,50.656525,0.384519
+"All states","net only","cliff",600,0.903663,0.607131,243.447969,78.745034,0.129045
+"All states","assets","leave",,5.170631,6.480986,435.450255,11.440339,-0.342522
+"All states","all households now","",80567,100,100,347.408902,6.896205,
+"BBCE states","gross and net","leave",1163,1.681936,0.47389,97.120659,31.609854,-0.119138
+"BBCE states","gross only","leave",1756,2.610659,1.729213,228.31926,12.91094,-0.102645
+"BBCE states","net only","leave",2558,3.789265,0.429258,39.04881,22.283931,-0.066803
+"BBCE states","gross and net","cliff",695,0.936752,1.055101,406.150046,85.900629,0.148763
+"BBCE states","gross only","cliff",430,0.675408,0.855188,456.57494,50.656525,0.421979
+"BBCE states","net only","cliff",600,0.986885,0.666279,243.447969,78.745034,0.141617
+"BBCE states","assets","leave",,5.581755,7.051236,435.450255,11.440339,-0.358953
+"BBCE states","all households now","",64274,100,100,344.702214,7.131243,

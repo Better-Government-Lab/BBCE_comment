@@ -1,0 +1,6 @@
+"set","state_years","states","mean_pp","median_pp","weighted_pp","mean_share","median_share","pooled_share","weighted_error_rate","weighted_pp_low","weighted_pp_high","pooled_share_low","pooled_share_high"
+"FY2022-2023",18,9,1.09,0.64,1.05,9.55,7.12,7.66,13.77,0.72,1.62,5.05,13.68
+"FY2022-2023 without Alaska",16,8,0.97,0.64,1.01,10.3,7.54,8.66,11.64,0.66,1.56,5.56,17.54
+"FY2022",9,9,1.31,1.06,1.16,9.97,6.96,7.79,14.87,0.59,1.91,4.58,14.58
+"FY2023",9,9,0.87,0.46,0.95,9.14,7.8,7.52,12.66,0.53,1.52,3.33,15.01
+"FY2019 (weighting undetermined)",10,10,0.49,0.47,0.37,8,7.97,5.59,6.59,0.19,0.62,3.29,9.49

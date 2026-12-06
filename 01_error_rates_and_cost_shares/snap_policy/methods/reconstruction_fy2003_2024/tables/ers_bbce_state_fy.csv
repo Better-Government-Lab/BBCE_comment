@@ -1,0 +1,1225 @@
+state_name,fiscal_year,bbce_months
+Alabama,1997,0
+Alabama,1998,0
+Alabama,1999,0
+Alabama,2000,0
+Alabama,2001,0
+Alabama,2002,0
+Alabama,2003,0
+Alabama,2004,0
+Alabama,2005,0
+Alabama,2006,0
+Alabama,2007,0
+Alabama,2008,0
+Alabama,2009,0
+Alabama,2010,8
+Alabama,2011,12
+Alabama,2012,12
+Alabama,2013,12
+Alabama,2014,12
+Alabama,2015,12
+Alabama,2016,12
+Alabama,2017,12
+Alabama,2018,12
+Alabama,2019,12
+Alabama,2020,12
+Alaska,1997,0
+Alaska,1998,0
+Alaska,1999,0
+Alaska,2000,0
+Alaska,2001,0
+Alaska,2002,0
+Alaska,2003,0
+Alaska,2004,0
+Alaska,2005,0
+Alaska,2006,0
+Alaska,2007,0
+Alaska,2008,0
+Alaska,2009,0
+Alaska,2010,0
+Alaska,2011,0
+Alaska,2012,0
+Alaska,2013,0
+Alaska,2014,0
+Alaska,2015,0
+Alaska,2016,0
+Alaska,2017,0
+Alaska,2018,0
+Alaska,2019,0
+Alaska,2020,0
+Arizona,1997,0
+Arizona,1998,0
+Arizona,1999,0
+Arizona,2000,0
+Arizona,2001,0
+Arizona,2002,0
+Arizona,2003,0
+Arizona,2004,0
+Arizona,2005,0
+Arizona,2006,0
+Arizona,2007,4
+Arizona,2008,12
+Arizona,2009,12
+Arizona,2010,12
+Arizona,2011,12
+Arizona,2012,12
+Arizona,2013,12
+Arizona,2014,12
+Arizona,2015,12
+Arizona,2016,12
+Arizona,2017,12
+Arizona,2018,12
+Arizona,2019,12
+Arizona,2020,12
+Arkansas,1997,0
+Arkansas,1998,0
+Arkansas,1999,0
+Arkansas,2000,0
+Arkansas,2001,0
+Arkansas,2002,0
+Arkansas,2003,0
+Arkansas,2004,0
+Arkansas,2005,0
+Arkansas,2006,0
+Arkansas,2007,0
+Arkansas,2008,0
+Arkansas,2009,0
+Arkansas,2010,0
+Arkansas,2011,0
+Arkansas,2012,0
+Arkansas,2013,0
+Arkansas,2014,0
+Arkansas,2015,0
+Arkansas,2016,0
+Arkansas,2017,0
+Arkansas,2018,0
+Arkansas,2019,0
+Arkansas,2020,0
+California,1997,0
+California,1998,0
+California,1999,0
+California,2000,0
+California,2001,0
+California,2002,0
+California,2003,0
+California,2004,0
+California,2005,0
+California,2006,0
+California,2007,0
+California,2008,0
+California,2009,3
+California,2010,12
+California,2011,12
+California,2012,12
+California,2013,12
+California,2014,12
+California,2015,12
+California,2016,12
+California,2017,12
+California,2018,12
+California,2019,12
+California,2020,12
+Colorado,1997,0
+Colorado,1998,0
+Colorado,1999,0
+Colorado,2000,0
+Colorado,2001,0
+Colorado,2002,0
+Colorado,2003,0
+Colorado,2004,0
+Colorado,2005,0
+Colorado,2006,0
+Colorado,2007,0
+Colorado,2008,0
+Colorado,2009,0
+Colorado,2010,0
+Colorado,2011,7
+Colorado,2012,12
+Colorado,2013,12
+Colorado,2014,12
+Colorado,2015,12
+Colorado,2016,12
+Colorado,2017,12
+Colorado,2018,12
+Colorado,2019,12
+Colorado,2020,12
+Connecticut,1997,0
+Connecticut,1998,0
+Connecticut,1999,0
+Connecticut,2000,0
+Connecticut,2001,0
+Connecticut,2002,0
+Connecticut,2003,0
+Connecticut,2004,0
+Connecticut,2005,0
+Connecticut,2006,0
+Connecticut,2007,0
+Connecticut,2008,0
+Connecticut,2009,3
+Connecticut,2010,12
+Connecticut,2011,12
+Connecticut,2012,12
+Connecticut,2013,12
+Connecticut,2014,12
+Connecticut,2015,12
+Connecticut,2016,12
+Connecticut,2017,12
+Connecticut,2018,12
+Connecticut,2019,12
+Connecticut,2020,12
+Delaware,1997,0
+Delaware,1998,0
+Delaware,1999,0
+Delaware,2000,8
+Delaware,2001,12
+Delaware,2002,12
+Delaware,2003,12
+Delaware,2004,12
+Delaware,2005,12
+Delaware,2006,12
+Delaware,2007,12
+Delaware,2008,12
+Delaware,2009,12
+Delaware,2010,12
+Delaware,2011,12
+Delaware,2012,12
+Delaware,2013,12
+Delaware,2014,12
+Delaware,2015,12
+Delaware,2016,12
+Delaware,2017,12
+Delaware,2018,12
+Delaware,2019,12
+Delaware,2020,12
+District of Columbia,1997,0
+District of Columbia,1998,0
+District of Columbia,1999,0
+District of Columbia,2000,0
+District of Columbia,2001,0
+District of Columbia,2002,0
+District of Columbia,2003,0
+District of Columbia,2004,0
+District of Columbia,2005,0
+District of Columbia,2006,0
+District of Columbia,2007,0
+District of Columbia,2008,0
+District of Columbia,2009,0
+District of Columbia,2010,6
+District of Columbia,2011,12
+District of Columbia,2012,12
+District of Columbia,2013,12
+District of Columbia,2014,12
+District of Columbia,2015,12
+District of Columbia,2016,12
+District of Columbia,2017,12
+District of Columbia,2018,12
+District of Columbia,2019,12
+District of Columbia,2020,12
+Florida,1997,0
+Florida,1998,0
+Florida,1999,0
+Florida,2000,0
+Florida,2001,0
+Florida,2002,0
+Florida,2003,0
+Florida,2004,0
+Florida,2005,0
+Florida,2006,0
+Florida,2007,0
+Florida,2008,0
+Florida,2009,0
+Florida,2010,3
+Florida,2011,12
+Florida,2012,12
+Florida,2013,12
+Florida,2014,12
+Florida,2015,12
+Florida,2016,12
+Florida,2017,12
+Florida,2018,12
+Florida,2019,12
+Florida,2020,12
+Georgia,1997,0
+Georgia,1998,0
+Georgia,1999,0
+Georgia,2000,0
+Georgia,2001,0
+Georgia,2002,0
+Georgia,2003,0
+Georgia,2004,0
+Georgia,2005,0
+Georgia,2006,0
+Georgia,2007,0
+Georgia,2008,7
+Georgia,2009,12
+Georgia,2010,12
+Georgia,2011,12
+Georgia,2012,12
+Georgia,2013,12
+Georgia,2014,12
+Georgia,2015,12
+Georgia,2016,12
+Georgia,2017,12
+Georgia,2018,12
+Georgia,2019,12
+Georgia,2020,12
+Hawaii,1997,0
+Hawaii,1998,0
+Hawaii,1999,0
+Hawaii,2000,0
+Hawaii,2001,0
+Hawaii,2002,0
+Hawaii,2003,0
+Hawaii,2004,0
+Hawaii,2005,0
+Hawaii,2006,0
+Hawaii,2007,0
+Hawaii,2008,0
+Hawaii,2009,0
+Hawaii,2010,0
+Hawaii,2011,12
+Hawaii,2012,12
+Hawaii,2013,12
+Hawaii,2014,12
+Hawaii,2015,12
+Hawaii,2016,12
+Hawaii,2017,12
+Hawaii,2018,12
+Hawaii,2019,12
+Hawaii,2020,12
+Idaho,1997,0
+Idaho,1998,0
+Idaho,1999,0
+Idaho,2000,0
+Idaho,2001,0
+Idaho,2002,0
+Idaho,2003,0
+Idaho,2004,0
+Idaho,2005,0
+Idaho,2006,0
+Idaho,2007,0
+Idaho,2008,0
+Idaho,2009,4
+Idaho,2010,12
+Idaho,2011,12
+Idaho,2012,12
+Idaho,2013,12
+Idaho,2014,12
+Idaho,2015,12
+Idaho,2016,12
+Idaho,2017,12
+Idaho,2018,12
+Idaho,2019,12
+Idaho,2020,12
+Illinois,1997,0
+Illinois,1998,0
+Illinois,1999,0
+Illinois,2000,0
+Illinois,2001,0
+Illinois,2002,0
+Illinois,2003,0
+Illinois,2004,0
+Illinois,2005,0
+Illinois,2006,0
+Illinois,2007,0
+Illinois,2008,0
+Illinois,2009,0
+Illinois,2010,7
+Illinois,2011,12
+Illinois,2012,12
+Illinois,2013,12
+Illinois,2014,12
+Illinois,2015,12
+Illinois,2016,12
+Illinois,2017,12
+Illinois,2018,12
+Illinois,2019,12
+Illinois,2020,12
+Indiana,1997,0
+Indiana,1998,0
+Indiana,1999,0
+Indiana,2000,0
+Indiana,2001,0
+Indiana,2002,0
+Indiana,2003,0
+Indiana,2004,0
+Indiana,2005,0
+Indiana,2006,0
+Indiana,2007,0
+Indiana,2008,0
+Indiana,2009,0
+Indiana,2010,0
+Indiana,2011,0
+Indiana,2012,0
+Indiana,2013,0
+Indiana,2014,0
+Indiana,2015,0
+Indiana,2016,0
+Indiana,2017,0
+Indiana,2018,9
+Indiana,2019,12
+Indiana,2020,12
+Iowa,1997,0
+Iowa,1998,0
+Iowa,1999,0
+Iowa,2000,0
+Iowa,2001,0
+Iowa,2002,0
+Iowa,2003,0
+Iowa,2004,0
+Iowa,2005,0
+Iowa,2006,0
+Iowa,2007,0
+Iowa,2008,0
+Iowa,2009,0
+Iowa,2010,0
+Iowa,2011,9
+Iowa,2012,12
+Iowa,2013,12
+Iowa,2014,12
+Iowa,2015,12
+Iowa,2016,12
+Iowa,2017,12
+Iowa,2018,12
+Iowa,2019,12
+Iowa,2020,12
+Kansas,1997,0
+Kansas,1998,0
+Kansas,1999,0
+Kansas,2000,0
+Kansas,2001,0
+Kansas,2002,0
+Kansas,2003,0
+Kansas,2004,0
+Kansas,2005,0
+Kansas,2006,0
+Kansas,2007,0
+Kansas,2008,0
+Kansas,2009,0
+Kansas,2010,0
+Kansas,2011,0
+Kansas,2012,0
+Kansas,2013,0
+Kansas,2014,0
+Kansas,2015,0
+Kansas,2016,0
+Kansas,2017,0
+Kansas,2018,0
+Kansas,2019,0
+Kansas,2020,0
+Kentucky,1997,0
+Kentucky,1998,0
+Kentucky,1999,0
+Kentucky,2000,0
+Kentucky,2001,0
+Kentucky,2002,0
+Kentucky,2003,0
+Kentucky,2004,0
+Kentucky,2005,0
+Kentucky,2006,0
+Kentucky,2007,0
+Kentucky,2008,0
+Kentucky,2009,0
+Kentucky,2010,4
+Kentucky,2011,12
+Kentucky,2012,12
+Kentucky,2013,12
+Kentucky,2014,12
+Kentucky,2015,12
+Kentucky,2016,12
+Kentucky,2017,12
+Kentucky,2018,12
+Kentucky,2019,12
+Kentucky,2020,12
+Louisiana,1997,0
+Louisiana,1998,0
+Louisiana,1999,0
+Louisiana,2000,0
+Louisiana,2001,0
+Louisiana,2002,0
+Louisiana,2003,0
+Louisiana,2004,0
+Louisiana,2005,0
+Louisiana,2006,0
+Louisiana,2007,0
+Louisiana,2008,0
+Louisiana,2009,0
+Louisiana,2010,4
+Louisiana,2011,12
+Louisiana,2012,12
+Louisiana,2013,12
+Louisiana,2014,10
+Louisiana,2015,0
+Louisiana,2016,0
+Louisiana,2017,0
+Louisiana,2018,0
+Louisiana,2019,0
+Louisiana,2020,6
+Maine,1997,0
+Maine,1998,0
+Maine,1999,0
+Maine,2000,1
+Maine,2001,12
+Maine,2002,12
+Maine,2003,12
+Maine,2004,12
+Maine,2005,12
+Maine,2006,12
+Maine,2007,12
+Maine,2008,12
+Maine,2009,12
+Maine,2010,12
+Maine,2011,12
+Maine,2012,12
+Maine,2013,12
+Maine,2014,12
+Maine,2015,12
+Maine,2016,12
+Maine,2017,12
+Maine,2018,12
+Maine,2019,12
+Maine,2020,12
+Maryland,1997,0
+Maryland,1998,0
+Maryland,1999,0
+Maryland,2000,0
+Maryland,2001,7
+Maryland,2002,12
+Maryland,2003,12
+Maryland,2004,12
+Maryland,2005,12
+Maryland,2006,12
+Maryland,2007,12
+Maryland,2008,12
+Maryland,2009,12
+Maryland,2010,12
+Maryland,2011,12
+Maryland,2012,12
+Maryland,2013,12
+Maryland,2014,12
+Maryland,2015,12
+Maryland,2016,12
+Maryland,2017,12
+Maryland,2018,12
+Maryland,2019,12
+Maryland,2020,12
+Massachusetts,1997,0
+Massachusetts,1998,0
+Massachusetts,1999,0
+Massachusetts,2000,0
+Massachusetts,2001,0
+Massachusetts,2002,11
+Massachusetts,2003,12
+Massachusetts,2004,12
+Massachusetts,2005,12
+Massachusetts,2006,12
+Massachusetts,2007,12
+Massachusetts,2008,12
+Massachusetts,2009,12
+Massachusetts,2010,12
+Massachusetts,2011,12
+Massachusetts,2012,12
+Massachusetts,2013,12
+Massachusetts,2014,12
+Massachusetts,2015,12
+Massachusetts,2016,12
+Massachusetts,2017,12
+Massachusetts,2018,12
+Massachusetts,2019,12
+Massachusetts,2020,12
+Michigan,1997,0
+Michigan,1998,0
+Michigan,1999,0
+Michigan,2000,0
+Michigan,2001,12
+Michigan,2002,12
+Michigan,2003,12
+Michigan,2004,12
+Michigan,2005,12
+Michigan,2006,12
+Michigan,2007,12
+Michigan,2008,12
+Michigan,2009,12
+Michigan,2010,12
+Michigan,2011,12
+Michigan,2012,12
+Michigan,2013,12
+Michigan,2014,12
+Michigan,2015,12
+Michigan,2016,12
+Michigan,2017,12
+Michigan,2018,12
+Michigan,2019,12
+Michigan,2020,12
+Minnesota,1997,0
+Minnesota,1998,0
+Minnesota,1999,0
+Minnesota,2000,0
+Minnesota,2001,0
+Minnesota,2002,0
+Minnesota,2003,0
+Minnesota,2004,0
+Minnesota,2005,0
+Minnesota,2006,0
+Minnesota,2007,10
+Minnesota,2008,12
+Minnesota,2009,12
+Minnesota,2010,12
+Minnesota,2011,12
+Minnesota,2012,12
+Minnesota,2013,12
+Minnesota,2014,12
+Minnesota,2015,12
+Minnesota,2016,12
+Minnesota,2017,12
+Minnesota,2018,12
+Minnesota,2019,12
+Minnesota,2020,12
+Mississippi,1997,0
+Mississippi,1998,0
+Mississippi,1999,0
+Mississippi,2000,0
+Mississippi,2001,0
+Mississippi,2002,0
+Mississippi,2003,0
+Mississippi,2004,0
+Mississippi,2005,0
+Mississippi,2006,0
+Mississippi,2007,0
+Mississippi,2008,0
+Mississippi,2009,0
+Mississippi,2010,4
+Mississippi,2011,12
+Mississippi,2012,12
+Mississippi,2013,12
+Mississippi,2014,12
+Mississippi,2015,12
+Mississippi,2016,12
+Mississippi,2017,12
+Mississippi,2018,12
+Mississippi,2019,9
+Mississippi,2020,0
+Missouri,1997,0
+Missouri,1998,0
+Missouri,1999,0
+Missouri,2000,0
+Missouri,2001,0
+Missouri,2002,0
+Missouri,2003,0
+Missouri,2004,0
+Missouri,2005,0
+Missouri,2006,0
+Missouri,2007,0
+Missouri,2008,0
+Missouri,2009,0
+Missouri,2010,0
+Missouri,2011,0
+Missouri,2012,0
+Missouri,2013,0
+Missouri,2014,0
+Missouri,2015,0
+Missouri,2016,0
+Missouri,2017,0
+Missouri,2018,0
+Missouri,2019,0
+Missouri,2020,0
+Montana,1997,0
+Montana,1998,0
+Montana,1999,0
+Montana,2000,0
+Montana,2001,0
+Montana,2002,0
+Montana,2003,0
+Montana,2004,0
+Montana,2005,0
+Montana,2006,0
+Montana,2007,0
+Montana,2008,0
+Montana,2009,7
+Montana,2010,12
+Montana,2011,12
+Montana,2012,12
+Montana,2013,12
+Montana,2014,12
+Montana,2015,12
+Montana,2016,12
+Montana,2017,12
+Montana,2018,12
+Montana,2019,12
+Montana,2020,12
+Nebraska,1997,0
+Nebraska,1998,0
+Nebraska,1999,0
+Nebraska,2000,0
+Nebraska,2001,0
+Nebraska,2002,0
+Nebraska,2003,0
+Nebraska,2004,0
+Nebraska,2005,0
+Nebraska,2006,0
+Nebraska,2007,0
+Nebraska,2008,0
+Nebraska,2009,0
+Nebraska,2010,0
+Nebraska,2011,0
+Nebraska,2012,12
+Nebraska,2013,12
+Nebraska,2014,12
+Nebraska,2015,12
+Nebraska,2016,12
+Nebraska,2017,12
+Nebraska,2018,12
+Nebraska,2019,12
+Nebraska,2020,12
+Nevada,1997,0
+Nevada,1998,0
+Nevada,1999,0
+Nevada,2000,0
+Nevada,2001,0
+Nevada,2002,0
+Nevada,2003,0
+Nevada,2004,0
+Nevada,2005,0
+Nevada,2006,0
+Nevada,2007,0
+Nevada,2008,0
+Nevada,2009,6
+Nevada,2010,12
+Nevada,2011,12
+Nevada,2012,12
+Nevada,2013,12
+Nevada,2014,12
+Nevada,2015,12
+Nevada,2016,12
+Nevada,2017,12
+Nevada,2018,12
+Nevada,2019,12
+Nevada,2020,12
+New Hampshire,1997,0
+New Hampshire,1998,0
+New Hampshire,1999,0
+New Hampshire,2000,0
+New Hampshire,2001,0
+New Hampshire,2002,0
+New Hampshire,2003,0
+New Hampshire,2004,0
+New Hampshire,2005,0
+New Hampshire,2006,0
+New Hampshire,2007,0
+New Hampshire,2008,0
+New Hampshire,2009,5
+New Hampshire,2010,12
+New Hampshire,2011,12
+New Hampshire,2012,12
+New Hampshire,2013,12
+New Hampshire,2014,12
+New Hampshire,2015,12
+New Hampshire,2016,12
+New Hampshire,2017,12
+New Hampshire,2018,12
+New Hampshire,2019,12
+New Hampshire,2020,12
+New Jersey,1997,0
+New Jersey,1998,0
+New Jersey,1999,0
+New Jersey,2000,0
+New Jersey,2001,0
+New Jersey,2002,0
+New Jersey,2003,0
+New Jersey,2004,0
+New Jersey,2005,0
+New Jersey,2006,0
+New Jersey,2007,0
+New Jersey,2008,0
+New Jersey,2009,0
+New Jersey,2010,6
+New Jersey,2011,12
+New Jersey,2012,12
+New Jersey,2013,12
+New Jersey,2014,12
+New Jersey,2015,12
+New Jersey,2016,12
+New Jersey,2017,12
+New Jersey,2018,12
+New Jersey,2019,12
+New Jersey,2020,12
+New Mexico,1997,0
+New Mexico,1998,0
+New Mexico,1999,0
+New Mexico,2000,0
+New Mexico,2001,0
+New Mexico,2002,0
+New Mexico,2003,0
+New Mexico,2004,0
+New Mexico,2005,0
+New Mexico,2006,0
+New Mexico,2007,0
+New Mexico,2008,0
+New Mexico,2009,0
+New Mexico,2010,6
+New Mexico,2011,12
+New Mexico,2012,12
+New Mexico,2013,12
+New Mexico,2014,12
+New Mexico,2015,12
+New Mexico,2016,12
+New Mexico,2017,12
+New Mexico,2018,12
+New Mexico,2019,12
+New Mexico,2020,12
+New York,1997,0
+New York,1998,0
+New York,1999,0
+New York,2000,0
+New York,2001,0
+New York,2002,0
+New York,2003,0
+New York,2004,0
+New York,2005,0
+New York,2006,0
+New York,2007,0
+New York,2008,9
+New York,2009,12
+New York,2010,12
+New York,2011,12
+New York,2012,12
+New York,2013,12
+New York,2014,12
+New York,2015,12
+New York,2016,12
+New York,2017,12
+New York,2018,12
+New York,2019,12
+New York,2020,12
+North Carolina,1997,0
+North Carolina,1998,0
+North Carolina,1999,0
+North Carolina,2000,0
+North Carolina,2001,0
+North Carolina,2002,0
+North Carolina,2003,0
+North Carolina,2004,0
+North Carolina,2005,0
+North Carolina,2006,0
+North Carolina,2007,0
+North Carolina,2008,0
+North Carolina,2009,0
+North Carolina,2010,3
+North Carolina,2011,12
+North Carolina,2012,12
+North Carolina,2013,12
+North Carolina,2014,12
+North Carolina,2015,12
+North Carolina,2016,12
+North Carolina,2017,12
+North Carolina,2018,12
+North Carolina,2019,12
+North Carolina,2020,12
+North Dakota,1997,0
+North Dakota,1998,0
+North Dakota,1999,0
+North Dakota,2000,0
+North Dakota,2001,12
+North Dakota,2002,12
+North Dakota,2003,12
+North Dakota,2004,12
+North Dakota,2005,12
+North Dakota,2006,12
+North Dakota,2007,12
+North Dakota,2008,12
+North Dakota,2009,12
+North Dakota,2010,12
+North Dakota,2011,12
+North Dakota,2012,12
+North Dakota,2013,12
+North Dakota,2014,12
+North Dakota,2015,12
+North Dakota,2016,12
+North Dakota,2017,12
+North Dakota,2018,12
+North Dakota,2019,12
+North Dakota,2020,12
+Ohio,1997,0
+Ohio,1998,0
+Ohio,1999,0
+Ohio,2000,0
+Ohio,2001,0
+Ohio,2002,0
+Ohio,2003,0
+Ohio,2004,0
+Ohio,2005,0
+Ohio,2006,0
+Ohio,2007,0
+Ohio,2008,0
+Ohio,2009,12
+Ohio,2010,12
+Ohio,2011,12
+Ohio,2012,12
+Ohio,2013,12
+Ohio,2014,12
+Ohio,2015,12
+Ohio,2016,12
+Ohio,2017,12
+Ohio,2018,12
+Ohio,2019,12
+Ohio,2020,12
+Oklahoma,1997,0
+Oklahoma,1998,0
+Oklahoma,1999,0
+Oklahoma,2000,0
+Oklahoma,2001,0
+Oklahoma,2002,0
+Oklahoma,2003,0
+Oklahoma,2004,0
+Oklahoma,2005,0
+Oklahoma,2006,0
+Oklahoma,2007,0
+Oklahoma,2008,0
+Oklahoma,2009,4
+Oklahoma,2010,12
+Oklahoma,2011,12
+Oklahoma,2012,12
+Oklahoma,2013,12
+Oklahoma,2014,12
+Oklahoma,2015,12
+Oklahoma,2016,12
+Oklahoma,2017,12
+Oklahoma,2018,12
+Oklahoma,2019,12
+Oklahoma,2020,12
+Oregon,1997,0
+Oregon,1998,0
+Oregon,1999,0
+Oregon,2000,0
+Oregon,2001,10
+Oregon,2002,12
+Oregon,2003,12
+Oregon,2004,12
+Oregon,2005,12
+Oregon,2006,12
+Oregon,2007,12
+Oregon,2008,12
+Oregon,2009,12
+Oregon,2010,12
+Oregon,2011,12
+Oregon,2012,12
+Oregon,2013,12
+Oregon,2014,12
+Oregon,2015,12
+Oregon,2016,12
+Oregon,2017,12
+Oregon,2018,12
+Oregon,2019,12
+Oregon,2020,12
+Pennsylvania,1997,0
+Pennsylvania,1998,0
+Pennsylvania,1999,0
+Pennsylvania,2000,0
+Pennsylvania,2001,0
+Pennsylvania,2002,0
+Pennsylvania,2003,0
+Pennsylvania,2004,0
+Pennsylvania,2005,0
+Pennsylvania,2006,0
+Pennsylvania,2007,0
+Pennsylvania,2008,0
+Pennsylvania,2009,12
+Pennsylvania,2010,12
+Pennsylvania,2011,12
+Pennsylvania,2012,12
+Pennsylvania,2013,12
+Pennsylvania,2014,12
+Pennsylvania,2015,12
+Pennsylvania,2016,12
+Pennsylvania,2017,12
+Pennsylvania,2018,12
+Pennsylvania,2019,12
+Pennsylvania,2020,12
+Rhode Island,1997,0
+Rhode Island,1998,0
+Rhode Island,1999,0
+Rhode Island,2000,0
+Rhode Island,2001,0
+Rhode Island,2002,0
+Rhode Island,2003,0
+Rhode Island,2004,0
+Rhode Island,2005,0
+Rhode Island,2006,0
+Rhode Island,2007,0
+Rhode Island,2008,0
+Rhode Island,2009,6
+Rhode Island,2010,12
+Rhode Island,2011,12
+Rhode Island,2012,12
+Rhode Island,2013,12
+Rhode Island,2014,12
+Rhode Island,2015,12
+Rhode Island,2016,12
+Rhode Island,2017,12
+Rhode Island,2018,12
+Rhode Island,2019,12
+Rhode Island,2020,12
+South Carolina,1997,0
+South Carolina,1998,0
+South Carolina,1999,0
+South Carolina,2000,0
+South Carolina,2001,6
+South Carolina,2002,12
+South Carolina,2003,12
+South Carolina,2004,12
+South Carolina,2005,12
+South Carolina,2006,12
+South Carolina,2007,12
+South Carolina,2008,12
+South Carolina,2009,12
+South Carolina,2010,12
+South Carolina,2011,12
+South Carolina,2012,12
+South Carolina,2013,12
+South Carolina,2014,12
+South Carolina,2015,12
+South Carolina,2016,12
+South Carolina,2017,12
+South Carolina,2018,12
+South Carolina,2019,12
+South Carolina,2020,12
+South Dakota,1997,0
+South Dakota,1998,0
+South Dakota,1999,0
+South Dakota,2000,0
+South Dakota,2001,0
+South Dakota,2002,0
+South Dakota,2003,0
+South Dakota,2004,0
+South Dakota,2005,0
+South Dakota,2006,0
+South Dakota,2007,0
+South Dakota,2008,0
+South Dakota,2009,0
+South Dakota,2010,0
+South Dakota,2011,0
+South Dakota,2012,0
+South Dakota,2013,0
+South Dakota,2014,0
+South Dakota,2015,0
+South Dakota,2016,0
+South Dakota,2017,0
+South Dakota,2018,0
+South Dakota,2019,0
+South Dakota,2020,0
+Tennessee,1997,0
+Tennessee,1998,0
+Tennessee,1999,0
+Tennessee,2000,0
+Tennessee,2001,0
+Tennessee,2002,0
+Tennessee,2003,0
+Tennessee,2004,0
+Tennessee,2005,0
+Tennessee,2006,0
+Tennessee,2007,0
+Tennessee,2008,0
+Tennessee,2009,0
+Tennessee,2010,0
+Tennessee,2011,0
+Tennessee,2012,0
+Tennessee,2013,0
+Tennessee,2014,0
+Tennessee,2015,0
+Tennessee,2016,0
+Tennessee,2017,0
+Tennessee,2018,0
+Tennessee,2019,0
+Tennessee,2020,0
+Texas,1997,0
+Texas,1998,0
+Texas,1999,0
+Texas,2000,0
+Texas,2001,1
+Texas,2002,12
+Texas,2003,12
+Texas,2004,12
+Texas,2005,12
+Texas,2006,12
+Texas,2007,12
+Texas,2008,12
+Texas,2009,12
+Texas,2010,12
+Texas,2011,12
+Texas,2012,12
+Texas,2013,12
+Texas,2014,12
+Texas,2015,12
+Texas,2016,12
+Texas,2017,12
+Texas,2018,12
+Texas,2019,12
+Texas,2020,12
+Utah,1997,0
+Utah,1998,0
+Utah,1999,0
+Utah,2000,0
+Utah,2001,0
+Utah,2002,0
+Utah,2003,0
+Utah,2004,0
+Utah,2005,0
+Utah,2006,0
+Utah,2007,0
+Utah,2008,0
+Utah,2009,0
+Utah,2010,0
+Utah,2011,0
+Utah,2012,0
+Utah,2013,0
+Utah,2014,0
+Utah,2015,0
+Utah,2016,0
+Utah,2017,0
+Utah,2018,0
+Utah,2019,0
+Utah,2020,0
+Vermont,1997,0
+Vermont,1998,0
+Vermont,1999,0
+Vermont,2000,0
+Vermont,2001,0
+Vermont,2002,0
+Vermont,2003,0
+Vermont,2004,0
+Vermont,2005,0
+Vermont,2006,0
+Vermont,2007,0
+Vermont,2008,0
+Vermont,2009,9
+Vermont,2010,12
+Vermont,2011,12
+Vermont,2012,12
+Vermont,2013,12
+Vermont,2014,12
+Vermont,2015,12
+Vermont,2016,12
+Vermont,2017,12
+Vermont,2018,12
+Vermont,2019,12
+Vermont,2020,12
+Virginia,1997,0
+Virginia,1998,0
+Virginia,1999,0
+Virginia,2000,0
+Virginia,2001,0
+Virginia,2002,0
+Virginia,2003,0
+Virginia,2004,0
+Virginia,2005,0
+Virginia,2006,0
+Virginia,2007,0
+Virginia,2008,0
+Virginia,2009,0
+Virginia,2010,0
+Virginia,2011,0
+Virginia,2012,0
+Virginia,2013,0
+Virginia,2014,0
+Virginia,2015,0
+Virginia,2016,0
+Virginia,2017,0
+Virginia,2018,0
+Virginia,2019,0
+Virginia,2020,0
+Washington,1997,0
+Washington,1998,0
+Washington,1999,0
+Washington,2000,0
+Washington,2001,0
+Washington,2002,0
+Washington,2003,0
+Washington,2004,5
+Washington,2005,12
+Washington,2006,12
+Washington,2007,12
+Washington,2008,12
+Washington,2009,12
+Washington,2010,12
+Washington,2011,12
+Washington,2012,12
+Washington,2013,12
+Washington,2014,12
+Washington,2015,12
+Washington,2016,12
+Washington,2017,12
+Washington,2018,12
+Washington,2019,12
+Washington,2020,12
+West Virginia,1997,0
+West Virginia,1998,0
+West Virginia,1999,0
+West Virginia,2000,0
+West Virginia,2001,0
+West Virginia,2002,0
+West Virginia,2003,0
+West Virginia,2004,0
+West Virginia,2005,0
+West Virginia,2006,0
+West Virginia,2007,0
+West Virginia,2008,0
+West Virginia,2009,12
+West Virginia,2010,12
+West Virginia,2011,12
+West Virginia,2012,12
+West Virginia,2013,12
+West Virginia,2014,12
+West Virginia,2015,12
+West Virginia,2016,12
+West Virginia,2017,12
+West Virginia,2018,12
+West Virginia,2019,12
+West Virginia,2020,12
+Wisconsin,1997,0
+Wisconsin,1998,0
+Wisconsin,1999,0
+Wisconsin,2000,0
+Wisconsin,2001,0
+Wisconsin,2002,0
+Wisconsin,2003,0
+Wisconsin,2004,3
+Wisconsin,2005,12
+Wisconsin,2006,12
+Wisconsin,2007,12
+Wisconsin,2008,12
+Wisconsin,2009,12
+Wisconsin,2010,12
+Wisconsin,2011,12
+Wisconsin,2012,12
+Wisconsin,2013,12
+Wisconsin,2014,12
+Wisconsin,2015,12
+Wisconsin,2016,12
+Wisconsin,2017,12
+Wisconsin,2018,12
+Wisconsin,2019,12
+Wisconsin,2020,12
+Wyoming,1997,0
+Wyoming,1998,0
+Wyoming,1999,0
+Wyoming,2000,0
+Wyoming,2001,0
+Wyoming,2002,0
+Wyoming,2003,0
+Wyoming,2004,0
+Wyoming,2005,0
+Wyoming,2006,0
+Wyoming,2007,0
+Wyoming,2008,0
+Wyoming,2009,0
+Wyoming,2010,0
+Wyoming,2011,0
+Wyoming,2012,0
+Wyoming,2013,0
+Wyoming,2014,0
+Wyoming,2015,0
+Wyoming,2016,0
+Wyoming,2017,0
+Wyoming,2018,0
+Wyoming,2019,0
+Wyoming,2020,0

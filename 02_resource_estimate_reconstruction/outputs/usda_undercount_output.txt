@@ -1,0 +1,10 @@
+objects: U H 
+U cols: id state state_name regime w n n_cov eod eld dis kids has_child n_adult pa_all pure_pa ssi tanf ss inc earn pov gross_pct net_pct inc_ok lim_own lim23 fin fin_doc fin_all bank ret oth veh_c veh_fed snap_amt THVAL_VEH TVEH_NUM dec h_n h_fin h_fin_all h_veh_fed h_inc 
+year col: dec 
+     dec  units_m people_m     n
+   <int>    <num>    <num> <int>
+1:  2019 15.22748 28.02773  2611
+2:  2022 17.86837 32.14481  2348
+3:  2023 16.34225 28.59283  1964
+4:  2024 17.79618 30.23078  1880
+QC FY2019 households (m): 18.77555  people (m): 37.13677  weight: FYWGT 
