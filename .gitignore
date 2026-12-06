@@ -4,6 +4,7 @@
 *.dta
 *.sas7bdat
 *.dat
-qc_analysis_file/qc_data/*
-!qc_analysis_file/qc_data/.gitkeep
+00_qc_analysis_file/qc_data/*
+!00_qc_analysis_file/qc_data/.gitkeep
 output/
+!01_error_rates_and_cost_shares/cost_share_simulation/caseload_draws.rds

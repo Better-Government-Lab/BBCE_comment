@@ -26,7 +26,7 @@ the comment.
 
 | Data | Files | Where |
 |---|---|---|
-| SNAP QC public use files | `qc_pub_fy2003.dta` to `qc_pub_fy2016.dta`; `qc_pub_fy2017.sav` to `qc_pub_fy2024.sav` (FY2020 and FY2021 are not used) | https://snapqcdata.net/datafiles. Put the FY2017-2024 `.sav` files in `00_qc_analysis_file/qc_data/`. Convert the files the reconstruction reads to CSV with `00_data_prep/qc_to_csv.R` (FY2016, 2019, 2020 and 2023). The FY2003-2016 `.dta` files are read only by `snap_policy/analyses/bbce_asset_errors/inputs/public_file_error_rates.R`. |
+| SNAP QC public use files | `qc_pub_fy2003.dta` to `qc_pub_fy2016.dta`; `qc_pub_fy2017.sav` to `qc_pub_fy2024.sav` (the analysis file does not use FY2020 or FY2021; the reconstruction reads FY2020, its pre-pandemic months) | https://snapqcdata.net/datafiles. Put the FY2017-2024 `.sav` files in `00_qc_analysis_file/qc_data/`. Convert the files the reconstruction reads to CSV with `00_data_prep/qc_to_csv.R` (FY2016, 2019, 2020 and 2023). `qc_to_csv.R` adds the STATENAME column that FNS's CSV downloads carry; the CSV downloads themselves work as well. `rebuild_usda_model_aug2009.R` reads `qc_pub_fy2009.dta` and `qc_pub_fy2016.dta` directly. `snap_policy/analyses/bbce_asset_errors/inputs/public_file_error_rates.R` reads `qc_data/` under `01_error_rates_and_cost_shares/snap_policy/`: put the FY2017-2019 and FY2022-2024 `.sav` files there, and the FY2003-2016 `.dta` files either there or in a folder named by the environment variable `QC_PRE2017_DIR`. |
 | Survey of Income and Program Participation (SIPP), 2020 panel file | `pu2020.csv` (in `pu2020_csv.zip`); December 2019 is MONTHCODE 12 | https://www2.census.gov/programs-surveys/sipp/data/datasets/2020/ |
 | SIPP, 2023, 2024 and 2025 files | `pu2023.sas7bdat`, `pu2024.sas7bdat`, `pu2025.sas7bdat` (December 2022, 2023 and 2024) | https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/ (and `/2024/`, `/2025/`). Put them in `00_qc_analysis_file/sipp_assets/`. |
 | SIPP 2008 panel, wave 4 | `w4/l08puw4.zip` (core), `w4/p08putm4.zip` (topical module 4), `l08puw1.sas`, `p08putm4.sas` | https://www2.census.gov/programs-surveys/sipp/data/datasets/2008/ |
@@ -42,7 +42,7 @@ documents the monthly BBCE table.
 
 ## Software
 
-R 4.5.1 with data.table 1.17.8, dplyr 1.1.4, tidyr 1.3.1, haven 2.5.5, here 1.0.2, lme4 1.1.38, and, for the QC analysis
+R 4.5.1 with data.table 1.17.8, dplyr 1.1.4, tidyr 1.3.1, haven 2.5.5, here 1.0.2, bit64 (for the survey's 64-bit household IDs), usmap (state FIPS codes in `bbce_rule_analysis.R`), and, for the QC analysis
 file, ranger 0.17.0, yardstick 1.3.2, ggplot2 4.0.0 and scales 1.4.0. Reading the annual report PDFs needs pdftools 3.9.0.
 
 ## Order to run
@@ -53,7 +53,9 @@ file, ranger 0.17.0, yardstick 1.3.2, ggplot2 4.0.0 and scales 1.4.0. Reading th
    comment used the file built on November 9, 2026 (snap_qc commit 9d0ef22; sha256 beginning 08e0e825).
 2. **Survey extracts.** `00_data_prep/sipp/sipp2020_extract.R pu2020.csv sipp_dec_2019.rds`, then
    `00_data_prep/sipp/usda_rb_extract.R pu2020.csv sipp_dec_2019.rds sipp_dec_2019_rb.rds`; for the August 2009 survey,
-   `00_data_prep/sipp/usda_sipp2008_prep.R` (its header gives the arguments). The December 2022-2024 extracts are written
+   first cut the August 2009 core records from the wave 4 core file (RHCALMN and RHCALYR in columns 26-31) with
+   `awk 'substr($0,26,6)=="082009"' l08puw4.dat > core_aug2009.dat`, then run `00_data_prep/sipp/usda_sipp2008_prep.R`
+   (its header gives the arguments). The December 2022-2024 extracts are written
    by `bbce_rule_analysis.R` itself, as caches in `sipp_assets/data/`, the first time it runs.
 3. **Caseload steps and error rates (Table C1, Appendix A, Part 3 table).** From `00_qc_analysis_file/`:
    `Rscript ../01_error_rates_and_cost_shares/bbce_rule_analysis.R`, then
@@ -67,7 +69,8 @@ file, ranger 0.17.0, yardstick 1.3.2, ggplot2 4.0.0 and scales 1.4.0. Reading th
    `Rscript analyses/bbce_asset_errors/bbce_asset_errors.R`.
 5. **Cost shares (Table C2 and the simulations).** From `00_qc_analysis_file/`:
    `Rscript ../01_error_rates_and_cost_shares/cost_share_simulation/1_resample_caseload_effects.R ../01_error_rates_and_cost_shares/caseload_effects_by_year_states.R ../01_error_rates_and_cost_shares/bbce_rule_analysis.R sipp_assets reg_model_data.rds ../01_error_rates_and_cost_shares/cost_share_simulation 1000`
-   (1,000 resamples; several hours), then
+   (1,000 resamples; several hours). Its output, `cost_share_simulation/caseload_draws.rds` (1.3 MB of draws, not
+   microdata), is included, so the next command can be run without this step. Then
    `Rscript 01_error_rates_and_cost_shares/cost_share_simulation/2_simulate_cost_share.R 01_error_rates_and_cost_shares/cost_share_simulation`
    from the repository root. Finally, from `01_error_rates_and_cost_shares/`: `Rscript cost_share_savings_vs_costs.R`.
 6. **The reconstruction (Part 2).** From `02_resource_estimate_reconstruction/`, after `mkdir data usda`, each of
@@ -82,7 +85,7 @@ file, ranger 0.17.0, yardstick 1.3.2, ggplot2 4.0.0 and scales 1.4.0. Reading th
    `build_sipp_units.R <folder with sipp_dec_2022..2024.rds> sipp_dec_2019.rds inputs/state_vehicle_rules.csv data/sipp_units.rds usda_common.R`,
    then `sipp_snap_undercount.R data/sipp_units.rds qc_pub_fy2019.csv`. Appendix B:
    `apply_2019_ria_equation.R qc_pub_fy2016.csv qc_pub_fy2023.csv inputs/state_vehicle_rules.csv`.
-7. **State checks (Part 3).** `03_state_checks/income_limits_2019_to_2024.R 00_qc_analysis_file/all_years.rds 00_qc_analysis_file/additional_data/bbce_income.csv`
+7. **State checks (Part 3).** `03_state_checks/income_limits_2019_to_2024.R 00_qc_analysis_file/all_years.rds 00_qc_analysis_file/additional_data/bbce_income.csv 03_state_checks/outputs`
    (about 90 seconds) and `03_state_checks/ria_state_table_check.R qc_pub_fy2023.csv qc_pub_fy2019.csv 02_resource_estimate_reconstruction/inputs/ria_2026_text_conversion.txt`.
 
 ## Where each figure in the comment comes from

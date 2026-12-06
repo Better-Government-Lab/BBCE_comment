@@ -1,4 +1,4 @@
-Table C2 check: states up 10 (10 in the draft); cost $ 830 million (830 in the draft)
+Table C2 check: states up 10 (10 in Table C2); cost $ 830 million (830 in Table C2)
 Alabama, Iowa, Michigan, Nebraska, New Jersey, North Carolina, North Dakota, Pennsylvania, Vermont, Wisconsin 
 On FY2024 official rates: up 11  cost $ 521 million: Colorado, Kentucky, Michigan, Minnesota, Nebraska, Nevada, New Hampshire, North Dakota, South Carolina, Vermont, West Virginia 
 Table C2 effect, benefit-weighted over the 40 states: 0.945 

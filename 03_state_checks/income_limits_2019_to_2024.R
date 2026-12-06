@@ -35,7 +35,7 @@ cat("USDA national check, FY2019 all over (incl non-BBCE, incl pure PA):",100*we
 h<-w[grp=="raised by FY2024"];cat("national pts:",sum((h$ovb_2024-h$ovb_2019)*h$hh_2024)/sum(w$hh_2024,na.rm=T),"\n")
 h2<-w[grp=="unchanged"];cat("unchanged national pts:",sum((h2$ovb_2024-h2$ovb_2019)*h2$hh_2024)/sum(w$hh_2024,na.rm=T)," n",nrow(h2),"\n")
 cat("sets:\n");print(w[,paste(state_name,collapse=", "),by=grp])
-fwrite(w,"income_limits_2019_to_2024_states.csv")
+fwrite(w,file.path(if(length(args)>=3) args[3] else ".","income_limits_2019_to_2024_states.csv"))
 cat("\n@@@ DiD\n")
 g<-as.data.table(w)[,.(state_name,grp)]; d2<-as.data.table(d)[fiscal_year%in%c(2019,2024)]; d2<-merge(d2,g,by="state_name"); d2[,ovb:=as.numeric(overb)]; d2<-d2[!is.na(ovb)]
 hh24<-d2[fiscal_year==2024,.(h=sum(FYWGT)),by=state_name]
