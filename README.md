@@ -120,5 +120,9 @@ file, ranger 0.17.0, yardstick 1.3.2, ggplot2 4.0.0 and scales 1.4.0. Reading th
   bootstrap ranges, the 1,000 resamples and the 10,000 simulations were not repeated; their outputs are included as written.
 - The scripts in `01_error_rates_and_cost_shares/` that start from `bbce_rule_analysis.R` evaluate parts of it by
   reading its text, so its section markers must stay as they are.
-- `bbce_rule_analysis.R` was written by Ben Molin. The `snap_qc` code in `qc_analysis_file/` is distributed under the
-  Apache License 2.0.
+- `bbce_rule_analysis.R` was written by Ben Molin.
+
+## License
+
+The code in this repository is released under the Apache License 2.0; see `LICENSE`. The `snap_qc` code in
+`qc_analysis_file/` is distributed under the same license.
