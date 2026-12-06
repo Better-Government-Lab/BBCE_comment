@@ -1,12 +1,10 @@
-# Variant of assets_over_limit_table_c6.R for Table C7 of the comment: all households in the equation sample, not only those over the limit. Args as rebuild_usda_model_dec2019.R; only the first four are used (vehicle rules: Code/state_vehicle_rules.csv).
-# Rebuild of the 2020 MATH SIPP+ steps from its public documentation, on the public December 2019 SIPP file.
-#   1. SNAP units from families, with adults split off at the guide's rates (Table XVI.2).
-#   2. Eligibility with the working paper's deductions, utility allowances, benefit formula, and state BBCE rules (Tables VIII.2-VIII.9).
-#   3. Participants selected from all eligible units: starting probability from a QC-versus-SIPP logit, then ten rounds of raking
-#      to the pre-pandemic FY2020 QC caseload on the 13 documented controls, probability capped at 1.
-#   4. Resource equation (ours) fit on selected units that pass the federal income tests in BBCE states, applied to FY2023 QC.
-# Not rebuilt: simulated SSI/TANF, state weights, noncitizen and time-limit exclusions, the 2023 SIPP patch files.
-# Usage: Rscript rebuild_usda_model_dec2019.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> <reps>
+# Same as assets_over_limit_table_c6.R, for all households in the equation sample, not only those over the limit: Table C7
+# (shares over the limit, including 28.5 and 30.1 percent for non-reporters at the two weights; the equation applied to FY2023
+# QC; and the 64 percent of households it covers).
+# Usage: cd 02_resource_estimate_reconstruction; Rscript assets_all_households_table_c7.R <same eight arguments as
+#   rebuild_usda_model_dec2019.R>
+# Reads: as rebuild_usda_model_dec2019.R.
+# Writes: prints to the console; saved as outputs/assets_all_households_table_c7_output.txt.
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison

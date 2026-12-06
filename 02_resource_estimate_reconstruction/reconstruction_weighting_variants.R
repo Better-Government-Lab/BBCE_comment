@@ -1,8 +1,11 @@
-# Which fitting samples reproduce USDA's weighted figures with nothing tuned?
-# Same eligibility, selection, and equation sample as nonreporter_share_reproduces_usda.R (shared block of state_estimates_check.R). Each sample below uses either the
-# official SIPP weights (times the rebuilt model's selection probability where the model selects) or no weights; none has a free parameter.
-# The 58% and 65% samples, which scale the non-reporters to a set share, are shown for reference.
-# Usage: Rscript reconstruction_weighting_variants.R <same eight arguments as state_estimates_check.R>
+# Which fitting samples reproduce the Department's weighted figures with nothing tuned? Runs the shared code of
+# state_estimates_check.R and fits the equation on samples that use the official SIPP weights (times the rebuilt selection
+# probability where the model selects) or no weights. The 58 and 65 percent samples are shown for reference. Gives the
+# 55 percent end of the 55 to 66 percent range (Tables C3 and C4).
+# Usage: cd 02_resource_estimate_reconstruction; Rscript reconstruction_weighting_variants.R <same eight arguments as
+#   rebuild_usda_model_dec2019.R>
+# Reads: as rebuild_usda_model_dec2019.R, and state_estimates_check.R (run as text).
+# Writes: prints to the console; saved as outputs/reconstruction_weighting_variants_output.txt.
 suppressPackageStartupMessages(library(data.table))
 ARGS <- commandArgs(TRUE)
 src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)

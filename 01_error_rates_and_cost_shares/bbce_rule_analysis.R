@@ -1,45 +1,20 @@
 # =============================================================================
-# bbce_rule_analysis.R
+# bbce_rule_analysis.R, written by Ben Molin.
 #
-# Who loses SNAP if BBCE is removed (FR 2026-22936), and what it does to the
-# payment error rate, following USDA's Regulatory Impact Analysis (docket
-# FNA-2026-0661-0002) on newer data.
-#
-# USDA's RIA method:
-#   Income:  share of BBCE-state households over the federal gross (130%)
-#            and/or net (100%) limits, from QC (FY2019).
-#   Assets:  a model fit on SIPP (December 2019) predicts the probability that
-#            each income-eligible QC household (FY2023) is over the federal
-#            resource limit.
-#   Both:    households failing both tests are counted under income.
-#   USDA does not estimate the effect on payment error rates.
-#
-# This script runs two versions side by side on FY2024 QC and SIPP 2023-2025
-# (December 2022-2024):
-#   USDA-style:  the RIA's structure as published. Income on QC-verified
-#                income; asset probability taken at face value; no special
-#                treatment of states that already have an asset test.
-#   Improved:    income on the income the agency actually used (what decides
-#                eligibility); asset probability times a survey-error factor
-#                (SIPP also shows households "over the limit" in states where
-#                the asset test already applies); states with their own asset
-#                test lose only households between $3,000 and that limit;
-#                a state adjustment from each state's own SIPP data.
-# Both use the same countable-resource rules (7 CFR 273.8) and each state's
-# vehicle policy.
-#
-# Outputs (output/rule_analysis/, under the working directory):
-#   rule_analysis_output.txt   everything printed
-#   state_results.csv          by state, both versions next to USDA's Appendix C
-#   loss_comparison.csv        % losing SNAP by state: USDA Appendix C vs this analysis
-#   loss_comparison_unadjusted.csv   the same, estimates without adjustments 1-3
-#   loss_comparison_usda_style.csv   the same, USDA's RIA method on newer data
-#   error_rates.csv            payment error rate now and without BBCE, by state and group
-#
-# Inputs: SIPP files and caches in sipp_assets/ (pu<year>.sas7bdat,
-# data/sipp_dec_<year>.rds), state_vehicle_rules.csv there; all_years.rds and
-# final.rds at the repo root; additional_data/ (bbce_asset.csv, bbce_income.csv,
-# standard_deductions.csv, year_data.csv, fns_payment_error_rates_fy2024.csv).
+# Who would lose SNAP if BBCE ended, and what that would do to the payment error rate, following the method of USDA's
+# Regulatory Impact Analysis (docket FNA-2026-0661) on FY2024 QC cases and the SIPP for December 2022-2024. Other scripts
+# use its Part A, the survey model of households over the resource limit, for the comment's own resource estimate.
+# Usage: cd 00_qc_analysis_file; Rscript ../01_error_rates_and_cost_shares/bbce_rule_analysis.R
+# Reads: sipp_assets/pu2023.sas7bdat to pu2025.sas7bdat (SIPP, Census Bureau) or their caches in sipp_assets/data/;
+#   sipp_assets/state_vehicle_rules.csv; all_years.rds and final.rds (from the QC analysis-file build); additional_data/
+#   (bbce_asset.csv, bbce_income.csv, standard_deductions.csv, year_data.csv, fns_payment_error_rates_fy2024.csv).
+# Writes: in output/rule_analysis/ under 00_qc_analysis_file/: rule_analysis_output.txt (everything printed),
+#   state_results.csv, loss_comparison.csv, loss_comparison_unadjusted.csv, loss_comparison_usda_style.csv, error_rates.csv.
+#   On the first run, the SIPP caches sipp_assets/data/sipp_dec_2022.rds to sipp_dec_2024.rds.
+# Note: runs two versions side by side. "USDA-style" follows the RIA as published. "Improved" tests income on the income the
+#   agency used, multiplies the asset probability by a survey-error factor, and limits losses in states that already have
+#   an asset test (see the README). caseload_effects_by_year*.R and 1_resample_caseload_effects.R run Part A by reading this
+#   file's text up to the "# PART B. QC" line, so the section markers must stay as they are.
 # =============================================================================
 
 suppressPackageStartupMessages({

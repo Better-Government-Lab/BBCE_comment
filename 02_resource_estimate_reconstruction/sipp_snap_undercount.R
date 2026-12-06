@@ -1,5 +1,8 @@
-# SIPP-reported SNAP units in December 2019 against FY2019 QC households.
-# Usage: Rscript sipp_snap_undercount.R sipp_units.rds qc_pub_fy2019.csv
+# Counts SNAP units that report SNAP in the December 2019 SIPP against FY2019 QC households: the net shortfall of about 19 percent
+# (15.2 million against 18.8 million) in the note to Table C4.
+# Usage: cd 02_resource_estimate_reconstruction; Rscript sipp_snap_undercount.R data/sipp_units.rds qc_pub_fy2019.csv
+# Reads: data/sipp_units.rds (from build_sipp_units.R) and the FY2019 QC file (CSV).
+# Writes: prints to the console; saved as outputs/sipp_snap_undercount_output.txt.
 suppressMessages(library(data.table))
 a <- commandArgs(trailingOnly = TRUE)
 x <- readRDS(a[1])

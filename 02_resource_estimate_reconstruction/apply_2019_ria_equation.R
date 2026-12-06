@@ -1,9 +1,12 @@
-# Apply the asset ineligibility equation printed in USDA's 2019 BBCE impact analysis (docket FNS-2018-0037-0002, Appendix A,
-# "Table V.2. SNAP Asset Ineligibility Equation Coefficients, FY 2010", source August 2009 SIPP) to QC households.
-# Usage: Rscript apply_2019_ria_equation.R qc_pub_fy2016.csv qc_pub_fy2023.csv state_vehicle_rules.csv [eldgross]
-# The table prints odds ratios to three decimals. Two coefficients cannot be read from it: the constant (printed 0.000) and
-# age squared (printed 1.001, so the coefficient is anywhere from 0.0005 to 0.0015; at age 80 that is 3.2 to 9.6 in log odds).
-# Both are set here so FY2016 QC returns the 2019 analysis's figures; the other published figures are checks.
+# Applies the resource equation printed in the 2019 RIA (docket FNS-2018-0037-0002, Appendix A, Table V.2, fit on the August
+# 2009 SIPP) to QC households: FY2016, to check it against the 2019 RIA's figures, and FY2023, for Appendix B (4.4 percent).
+# Usage: cd 02_resource_estimate_reconstruction; Rscript apply_2019_ria_equation.R qc_pub_fy2016.csv qc_pub_fy2023.csv
+#   inputs/state_vehicle_rules.csv [eldgross]
+# Reads: the two QC files (CSV, from 00_data_prep/qc_to_csv.R or snapqcdata.net) and the state vehicle rules. The coefficients
+#   are typed into this script.
+# Writes: prints to the console; saved as outputs/apply_2019_ria_equation_output.txt.
+# Note: two coefficients cannot be read from the printed table: the constant (printed 0.000) and age squared (printed 1.001, so
+#   anywhere from 0.0005 to 0.0015). Both are set so that FY2016 QC returns the 2019 RIA's figures; the other figures are checks.
 suppressMessages(library(data.table))
 a <- commandArgs(TRUE); ELDGROSS <- length(a) >= 4 && a[4] == "eldgross"
 OR <- c(midwest = 1.510, south = 1.056, west = 0.356, vg = 2.121, veh_all = 1.966, veh_most = 1.305, vg_veh_all = 0.198, k_u5 = 1.450, k_517 = 0.611, k_mix = 0.853, k_3p = 0.487,

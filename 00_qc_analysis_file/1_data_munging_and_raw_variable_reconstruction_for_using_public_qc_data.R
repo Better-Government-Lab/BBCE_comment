@@ -1,4 +1,13 @@
-# Constraints: see methods/known_constraints.md#munging
+# Builds the analysis file of QC cases from the public QC files: for each case, the income and deductions the state agency
+# budgeted, rebuilt from the allotment issued and the error findings, beside the amounts QC verified.
+# Taken from the snap_qc project (https://github.com/giannella/snap_qc, commit 9d0ef22; Apache License 2.0, see LICENSE).
+# Usage: cd 00_qc_analysis_file; Rscript 1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R
+# Reads: qc_data/qc_pub_fy2017.sav to qc_pub_fy2024.sav (snapqcdata.net); additional_data/ (program parameters by year and
+#   state); features.R (helper functions).
+# Writes: all_years.rds, corrected.rds, final.rds and reg_model_data.rds in this folder. reg_model_data.rds is the analysis file
+#   the caseload scripts in 01_error_rates_and_cost_shares/ read; all_years.rds is read by 03_state_checks/.
+#
+# Known constraints of the reconstruction are documented in the snap_qc repository (methods/known_constraints.md).
 #
 # Key variables generated or derived in this script:
 #
@@ -1366,12 +1375,9 @@ if (cpi_inflate_vars) {
   
   # Inflation adjust variables
   cpi_vars <- c("rawearn", "rawunearn", "rawmedded", "rawdepded", "rawcsded", "rawrent", "rawutil")
-  # the review-year amounts, kept for the state workbook's input block: a
-  # state pastes amounts in its own review year's dollars and the workbook
-  # repeats this inflation step itself
+  # keep the review-year (nominal) amounts beside the inflated ones
   for (v in c(cpi_vars, "rawhomeless_ded")) df[[paste0(v, "_nominal")]] <- df[[v]]
-  # keyed on the review's fiscal year, so the workbook can repeat the step
-  # from REVIEW_FISCAL_YEAR alone
+  # inflate from each case's review fiscal year
   df <- cpi_inflate(df, cpi_vars, modeling_target_year, year_col = "fiscal_year",
                     overwrite = TRUE)
   df$rawhomeless_ded[!is.na(df$rawhomeless_ded) & df$rawhomeless_ded > 0] <- year_data$homeless_standard[year_data$year == modeling_target_year]

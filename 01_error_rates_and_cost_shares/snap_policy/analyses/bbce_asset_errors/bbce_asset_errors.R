@@ -1,20 +1,16 @@
-# Resource (asset) errors and broad-based categorical eligibility (BBCE).
-#
-# Reads methods/qc_annual_reports/tables/resource_error_shares_by_state_fy.csv
-# and writes results/:
-#   - descriptive tables of the resource share of variances and its
-#     percentage-point contribution to the official payment error rate, by
-#     the state's asset test;
-#   - difference-in-differences estimates of what adopting BBCE did to
-#     resource errors, FY2002-2014;
-#   - the states that put an asset test back, before and after;
-#
-#   Rscript analyses/bbce_asset_errors/bbce_asset_errors.R
-#
-# Needs dplyr, tidyr and here. The regressions are written out in base R
-# (lm with state and year dummies, standard errors clustered by state) so
-# that no estimation package is required.
-
+# Resource (asset) errors and BBCE: what the QC annual reports and the public QC files show about errors where an asset test
+# applies, and what adopting BBCE did to them. Produces Appendix A, Step 4 (7.7 percent of error dollars and 1.05 points in the
+# nine asset-testing states) and the reasons for the midpoint, and the Part 1 footnote on overpayment rates (at adoption and by
+# asset test).
+# Usage: cd 01_error_rates_and_cost_shares/snap_policy; Rscript analyses/bbce_asset_errors/bbce_asset_errors.R
+# Reads: methods/qc_annual_reports/tables/ (from build_resource_error_shares.R); methods/reconstruction_fy2003_2024/tables/
+#   bbce_limits_by_state_month.csv; in analyses/bbce_asset_errors/inputs/: removal_by_year*.csv (from caseload_effects_by_year.R),
+#   public_file_error_rates_by_state_fy.csv and public_file_overpayments_by_factor.csv (from public_file_error_rates.R),
+#   benefits_by_state_fy2024.csv, and files from earlier runs of bbce_rule_analysis.R (caseload_steps_*.csv,
+#   removal_split_by_state.csv), used only for comparison.
+# Writes: analyses/bbce_asset_errors/results/tab_*.csv; prints a summary.
+# Note: needs dplyr, tidyr and here. The regressions use base R (lm with state and year dummies, standard errors clustered by
+#   state).
 suppressMessages({library(dplyr); library(tidyr)})
 HERE_DIR <- "analyses/bbce_asset_errors"
 stopifnot(normalizePath(here::here()) == normalizePath(getwd()))
@@ -166,9 +162,7 @@ cat("\nnever-treated controls\n"); print(cs, row.names = FALSE)
 cat("\nasset test put back\n"); print(as.data.frame(back), row.names = FALSE)
 
 # ---- 4. what removing BBCE would do to error rates ------------------------------
-# README.md says how each file in inputs/ was made. Three come from the BBCE
-# removal script (bbce_rule_analysis.R, which is not in this repository) and
-# one from SIPP.
+# The header lists where each file in inputs/ comes from.
 INP <- file.path(HERE_DIR, "inputs")
 ben <- utils::read.csv(file.path(INP, "benefits_by_state_fy2024.csv"))
 stopifnot(nrow(ben) == 53, setequal(ben$state, unique(d$state)))
@@ -382,7 +376,7 @@ wr(lv2 %>% group_by(window) %>% summarise(state_years = n(), overpayment_rate = 
    "tab_removal_adoption_dollars_levels.csv")
 
 # (f) The estimate, measured on the snap_qc modelling frame ("the file").
-# inputs/caseload_effects_by_year.R applies the rule to the QC cases in the frame (reg_model_data.rds), which
+# caseload_effects_by_year.R (in 01_error_rates_and_cost_shares/) applies the rule to the QC cases in the frame (reg_model_data.rds), which
 # holds the amounts the agency budgeted beside the amounts QC verified. For the BBCE states of a
 # year together, and for each state, it gives in points of the benefits of the frame's cases:
 #   now             the error rate now
@@ -447,7 +441,7 @@ coverage <- bind_rows(c(lapply(c(2019, 2022, 2023, 2024), function(y) cov_row("A
                         list(cov_row("BBCE states", 2024, pf %>% filter(fiscal_year == 2024, state %in% bb_names), sp %>% filter(bbce_by_qc)))))
 wr(coverage, "tab_removal_file_coverage.csv")
 
-# Not used: the same calculation on every FY2024 case of the public file (the removal script's own run,
+# Not used: the same calculation on every FY2024 case of the public file (an earlier run of bbce_rule_analysis.R,
 # inputs/caseload_steps_*.csv and removal_split_by_state.csv). For the cases outside the frame it takes
 # QC's amounts as the agency's, so those QC finds over the limits all leave and none stays.
 old_sp <- utils::read.csv(file.path(INP, "removal_split_by_state.csv")); old_sp <- old_sp[old_sp$state == "All BBCE States", ]
@@ -464,7 +458,7 @@ wr(public_file_run, "tab_removal_estimate_public_file.csv")
 # compare whole-allotment overpayments (section (e)) between groups of states and credit the
 # difference to the income limit. That measure covers every cause of a whole-allotment
 # overpayment, of which income over the limit is one, and nothing in the rule would take
-# the group off the caseload. The readings are kept so the page can show what they imply.
+# the group off the caseload. The readings are kept for reference.
 r24 <- dol %>% filter(fiscal_year >= 2022, state != "Alaska")
 wi <- function(x) weighted.mean(x$ineligible_over, x$benefits_millions)
 gap24 <- wi(r24 %>% filter(bbce_asset_test == "federal")) - wi(r24 %>% filter(bbce_asset_test == "none"))
@@ -498,7 +492,7 @@ wr(proj_sum, "tab_removal_projection_summary.csv")
 # Not used as an estimate: the state share of benefit costs (7 U.S.C. 2013(a)(2), from fiscal year 2028):
 # none below 6 percent, 5 percent from 6, 10 percent from 8, 15 percent from 10. The brackets are set on
 # official rates, so this table adds a change measured on the frame to the official FY2025 rate, the
-# latest published. The two are different measures; the page shows the table as an illustration.
+# latest published. The two are different measures, so the table is an illustration only.
 br <- fr24 %>% mutate(with_estimate = error_rate_fy2025 + change, state_share_now = share_of(error_rate_fy2025), state_share_estimate = share_of(with_estimate),
                       added_cost_millions = round(benefits / 1e6 * (state_share_estimate - state_share_now) / 100))
 wr(br %>% transmute(state, asset_rule, error_rate_fy2025, with_estimate = round(with_estimate, 2), state_share_now, state_share_estimate,
@@ -558,5 +552,3 @@ cat("\nadoption, dollar measures, two-way fixed effects\n"); print(utils::read.c
 cat("\nadoption, dollar measures, never-treated controls\n"); print(cs2[cs2$event_time %in% c("post_1_to_3", "pre_m4_to_m2"), c("outcome", "event_time", "estimate", "se", "ci_low", "ci_high")], row.names = FALSE)
 print(utils::read.csv(file.path(RES, "tab_removal_adoption_dollars_levels.csv")), row.names = FALSE)
 
-# (The original analysis also writes a report page from report/template.html; that step only formats the tables above
-# and is left out of this copy.)

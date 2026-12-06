@@ -1,5 +1,8 @@
-# Add the variables the rebuild needs (shelter, medical, child care, child support, family pointers) to the December 2019 extract.
-# Usage: Rscript usda_rb_extract.R pu2020.csv sipp_dec_2019.rds sipp_dec_2019_rb.rds
+# Adds the variables the model rebuild needs (shelter, medical, child care, child support, family pointers) to the December
+# 2019 extract.
+# Usage: Rscript 00_data_prep/sipp/usda_rb_extract.R pu2020.csv sipp_dec_2019.rds sipp_dec_2019_rb.rds
+# Reads: pu2020.csv and sipp_dec_2019.rds (from sipp2020_extract.R).
+# Writes: sipp_dec_2019_rb.rds, the survey file every reconstruction script in 02_resource_estimate_reconstruction/ starts from.
 suppressMessages(library(data.table))
 a <- commandArgs(TRUE)
 add <- c("TRENTMORT", "TUTILS", "EUTILITIES", "EENERGY_ASST", "TMDPAY", "THIPAYC", "TPAYWK", "TAMOUNTPAID", "RFAMREF", "EPNSPOUSE", "EPNCOHAB",

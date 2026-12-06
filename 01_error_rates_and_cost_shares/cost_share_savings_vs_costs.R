@@ -1,18 +1,12 @@
-# Savings against added cost share in the ten states of Table C2.
-# Comment, Part 1 ("These Costs Bear on the Department's Statements About the Burden on States"): the ten states together
-# would save about $120 million a year by paying their share on fewer benefits, and would pay about $740 million a year
-# more under the higher share after allowing for the smaller benefit total.
-#
-# For each state that moves to a higher cost share in Table C2:
-#   savings = current state share x FY2025 benefits x share of benefits the rule removes
-#   added   = 5 percentage points  x FY2025 benefits x (1 - share of benefits the rule removes)
-# The share of benefits the rule removes is the state's pooled FY2023-2024 estimate (households leaving on income plus
-# households leaving on assets, as shares of benefits) from caseload_effects_by_year_states.R.
-#
-#   Rscript cost_share_savings_vs_costs.R
-# run from this folder. Reads removal_pooled_fy2023_2024_states.csv (this folder), cost_share_simulation/state_inputs.csv,
-# cost_share_simulation/caseload_point_estimates.csv, cost_share_simulation/fns_benefits_fy2025.csv and
-# ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv.
+# The ten states of Table C2: what they would save by paying their share on fewer benefits, and what they would pay under the
+# higher share (Part 1: about $120 million against $740 million a year).
+# Usage: cd 01_error_rates_and_cost_shares; Rscript cost_share_savings_vs_costs.R
+# Reads: removal_pooled_fy2023_2024_states.csv (this folder, from caseload_effects_by_year_states.R); in cost_share_simulation/,
+#   state_inputs.csv (included), caseload_point_estimates.csv (from 1_resample_caseload_effects.R) and fns_benefits_fy2025.csv;
+#   ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv.
+# Writes: prints to the console; saved as outputs/cost_share_savings_vs_costs_output.txt.
+# Note: savings = current state share x FY2025 benefits x share of benefits the rule removes;
+#   added = 5 percentage points x FY2025 benefits x (1 - share of benefits the rule removes).
 suppressMessages(library(data.table))
 share <- function(r) { r <- round(r, 2); 5 * ((r >= 6) + (r >= 8) + (r >= 10)) }   # section 10105 thresholds
 

@@ -1,54 +1,8 @@
-# caseload_effects_by_year.R with shares of people added to steps(). Writes to the folder given as the fourth argument.
-# The caseload steps of ending BBCE on each year's QC cases: FY2019, FY2022,
-# FY2023 and FY2024, from the snap_qc modelling frame (reg_model_data.rds).
-# The FY2024 rows are the caseload pieces of the estimate.
-#
-# Writes, in inputs/:
-#   removal_by_year.csv               the steps by year and group of states
-#   removal_by_year_states.csv        the same by state, with BBCE status and benefits
-#   removal_by_year_tests.csv         BBCE states: the change by income test and for assets
-#   removal_by_year_cliff_nature.csv  BBCE states: the households over the limits that stay,
-#                                     by nature, timing and element of their first error
-#
-# The frame holds, for each case, the amounts the agency budgeted (rebuilt from
-# the allotment issued and the error findings) and the amounts QC verified.
-# That is what the step for households over the limits needs: a household the
-# agency has under the federal income limits that QC finds over them stays on
-# the caseload without BBCE, and its whole allotment is then in error, in place
-# of the error counted now.
-#
-# The rules are those of the BBCE removal script (bbce_rule_analysis.R, not in
-# this repository), Parts B and D, applied to each year with that year's
-# poverty guidelines, BBCE status and error threshold. Part A of that script
-# (the SIPP model of households over the resource limit) is evaluated as it
-# is, with the survey factor taken from households that pass the income tests
-# (the two-line change in removal_script_additions.R).
-#
-# Needs, outside this repository:
-#   - bbce_rule_analysis.R, its SIPP December caches (data/sipp_dec_2022.rds,
-#     _2023, _2024) and state_vehicle_rules.csv, the last two in one folder
-#     (00_qc_analysis_file/sipp_assets/ in this repository),
-#   - 00_qc_analysis_file/ as the working directory, for the additional_data/
-#     tables that script reads,
-#   - the analysis file reg_model_data.rds, built from the public QC files by
-#     00_qc_analysis_file/1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R
-#     (237,557 cases, FY2017-2019 and FY2022-2024).
-#
-#   cd 00_qc_analysis_file
-#   Rscript <this file> <bbce_rule_analysis.R> <folder with the caches> <reg_model_data.rds> <output folder>
-#
-# What the frame leaves out. It has the cases whose agency amounts could be
-# rebuilt: 91 to 92 percent of the households on the public QC file in each
-# year, and no cases from Alaska, Hawaii, Guam or the Virgin Islands. Every
-# figure this script writes is measured on the frame's cases: the error rate
-# now, the changes, and the shares of households and benefits.
-# The removal script run on all FY2024 public-file cases (inputs/caseload_steps_*)
-# gives the cases outside the frame the QC-verified result as the agency's, so
-# none of them can be a household the agency has under the limits and QC finds
-# over. Restricted to the frame's cases it gives the figures written here.
-#
-# The asset model is fit on SIPP December 2022-2024. For FY2019 and FY2022 it
-# predicts with the earliest of those years.
+# Same as caseload_effects_by_year.R, plus the shares of people (not only households and benefits) that leave on the income
+# and resource tests, printed in a final "== people ==" block.
+# Usage: as caseload_effects_by_year.R, from 00_qc_analysis_file/, but with an output folder of its own: it writes files with
+#   the same names as caseload_effects_by_year.R and caseload_effects_by_year_states.R.
+# Writes: removal_by_year*.csv in the output folder; prints the shares of people.
 args <- commandArgs(trailingOnly = TRUE)
 stopifnot(length(args) == 4, file.exists(args[1]), dir.exists(args[2]), file.exists(args[3]), dir.exists(args[4]))
 YEARS <- c(2019, 2022, 2023, 2024)

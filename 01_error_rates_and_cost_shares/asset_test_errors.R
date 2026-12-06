@@ -1,18 +1,15 @@
-# Step 4 of Appendix A: the errors states would make in applying an asset test they do not apply now, by state and fiscal year,
-# and the benefit-weighted averages in Table C1 ("Households QC finds over the new asset limit") and in the Appendix A table
-# (Approach A, Approach B, and their midpoint).
-#   Approach A, the same share of error dollars: resource errors become 7.66 percent of the state's error dollars, as in the
-#     nine states that applied the federal asset test in FY2022 and FY2023: added = (rate - now) x s / (1 - s) - now.
-#   Approach B, the same amount: resource errors rise to 1.05 points of the error rate: added = 1.05 - now.
-#   now = the state's resource errors today (its resource share of errors times its official error rate). Neither is below zero.
-#   States with their own asset limit under $10,000 (Texas) add the errors expected from lowering a limit already applied:
-#     the resource errors of the states with raised limits in FY2022-2023, times the proportion more survey households over the
-#     federal limit than over $5,000. States with no BBCE, or with the federal limit, add nothing.
-# Policy is as it stands now (Idaho and Indiana without BBCE, Louisiana with the federal limit): the *_current_policy files.
-#   Rscript asset_test_errors.R
-# run from this folder. Reads removal_by_year_states_current_policy.csv and state_limit_bands.csv (this folder),
-# snap_policy/analyses/bbce_asset_errors/results/tab_removal_projection_by_state.csv and tab_resource_errors_by_asset_test.csv,
-# and ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2023.csv and _fy2024.csv.
+# Step 4 of Appendix A: the errors states would make in applying an asset test they do not apply now, by state, FY2023 and
+# FY2024, and the benefit-weighted averages in Table C1 ("Households QC finds over the new asset limit") and in the Appendix A
+# table (Approach A, Approach B, midpoint). Policy as it stands now: Idaho and Indiana without BBCE, Louisiana at the federal limit.
+# Usage: cd 01_error_rates_and_cost_shares; Rscript asset_test_errors.R
+# Reads: removal_by_year_states_current_policy.csv and state_limit_bands.csv (this folder, from caseload_effects_by_year_states.R);
+#   snap_policy/analyses/bbce_asset_errors/results/tab_removal_projection_by_state.csv and tab_resource_errors_by_asset_test.csv
+#   (from bbce_asset_errors.R); ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2023.csv and _fy2024.csv.
+# Writes: prints to the console; saved as outputs/asset_test_errors_output.txt.
+# Note: Approach A makes resource errors 7.66 percent of a state's error dollars, as in the nine states that applied the federal
+#   test in FY2022-2023: added = (rate - now) x s / (1 - s) - now. Approach B raises them to 1.05 points: added = 1.05 - now.
+#   "now" is the state's resource errors today; neither is below zero. Texas, with its own $5,000 limit, adds the errors
+#   expected from lowering a limit it already applies.
 suppressMessages(library(data.table))
 S_SHARE <- 0.0766; FLAT <- 1.05
 RES <- "snap_policy/analyses/bbce_asset_errors/results"

@@ -1,12 +1,17 @@
-# How many states would move to a higher SNAP cost share if BBCE ended, in a year for which no data have been seen.
-# Each replay draws (1) the national level of the year, (2) each state's payment error rate, (3) the caseload effects of the rule
-# (from 1_resample_caseload_effects.R), and (4) the errors states would make in applying an asset test (the nine states that apply the
-# federal test, FY2022 and FY2023, weighted by benefits). It then compares each state's cost share with and without the rule.
-#   Rscript 2_simulate_cost_share.R <this folder>
-# Reads, besides the files in this folder: the outputs of caseload_effects_by_year_states.R in the folder above, the tables of
-# snap_policy/analyses/bbce_asset_errors/ (results/ and inputs/), and the FNS payment error rate tables in
-# 00_qc_analysis_file/additional_data/.
-# Thresholds: 6, 8 and 10 percent; each is 5 percentage points of benefit costs (section 10105, Public Law 119-21).
+# How many states would move to a higher cost share if BBCE ended: Table C2 and the 10,000 simulations in Part 1 and Appendix A.
+# Each simulation draws each state's payment error rate (in one version from its own FY2022-2025 rates, in the other from a
+# model of state rates), the rule's caseload effects (from 1_resample_caseload_effects.R), and the errors of a newly applied
+# asset test (from the nine states that applied the federal test in FY2022 and FY2023, weighted by benefits), then compares each
+# state's cost share with and without the rule.
+# Usage (from the repository root): Rscript 01_error_rates_and_cost_shares/cost_share_simulation/2_simulate_cost_share.R
+#   01_error_rates_and_cost_shares/cost_share_simulation
+# Reads: in this folder, caseload_draws.rds, caseload_point_estimates.csv, state_inputs.csv and fns_benefits_fy2025.csv; in the
+#   folder above, removal_by_year_states.csv and removal_pooled_fy2023_2024_current_policy.csv (from
+#   caseload_effects_by_year_states.R); snap_policy/analyses/bbce_asset_errors/results/tab_non_bbce_states_recent_years.csv and
+#   inputs/benefits_by_state_fy2024.csv; 00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2017.csv to _fy2025.csv.
+# Writes: simulation_results.csv, simulation_results_own_rates.csv, simulation_by_state.csv, simulation_by_state_own_rates.csv
+#   and simulation_main_draws.csv in this folder; prints a summary, saved as 2_output.txt. Its first line checks Table C2.
+# Note: thresholds are 6, 8 and 10 percent; each step is 5 percentage points of benefit costs (section 10105, Public Law 119-21).
 suppressMessages(library(data.table)); options(width = 220)
 OUT <- normalizePath(commandArgs(trailingOnly = TRUE)[1]); SE <- dirname(OUT); N <- 10000; SEED <- 20261130
 H <- paste0(file.path(SE, "snap_policy", "analyses", "bbce_asset_errors"), "/")       # tables written by bbce_asset_errors.R

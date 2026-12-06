@@ -1,9 +1,18 @@
+# Shared definitions for the reconstruction scripts, loaded with source() (its path is each script's third argument): state
+# names by FIPS code, BBCE status, resource limits, poverty guidelines, the SIPP asset variables, and the countable value of
+# vehicles under each state's vehicle rule. Not run on its own.
+# State names by two-digit FIPS code
 fips <- c("01"="Alabama","02"="Alaska","04"="Arizona","05"="Arkansas","06"="California","08"="Colorado","09"="Connecticut","10"="Delaware","11"="District of Columbia","12"="Florida","13"="Georgia","15"="Hawaii","16"="Idaho","17"="Illinois","18"="Indiana","19"="Iowa","20"="Kansas","21"="Kentucky","22"="Louisiana","23"="Maine","24"="Maryland","25"="Massachusetts","26"="Michigan","27"="Minnesota","28"="Mississippi","29"="Missouri","30"="Montana","31"="Nebraska","32"="Nevada","33"="New Hampshire","34"="New Jersey","35"="New Mexico","36"="New York","37"="North Carolina","38"="North Dakota","39"="Ohio","40"="Oklahoma","41"="Oregon","42"="Pennsylvania","44"="Rhode Island","45"="South Carolina","46"="South Dakota","47"="Tennessee","48"="Texas","49"="Utah","50"="Vermont","51"="Virginia","53"="Washington","54"="West Virginia","55"="Wisconsin","56"="Wyoming")
 NONBBCE <- c(2, 5, 20, 28, 29, 46, 47, 49, 56); STTEST <- c(48, 16, 18, 31)     # FY2024 BBCE status: no BBCE; BBCE with its own asset limit
+# Federal resource limits by fiscal year: base, and with an elderly or disabled member
 LIM <- list("2023" = c(2750, 4250), "2024" = c(2750, 4250), "2025" = c(3000, 4500))
+# Poverty guidelines by year: 48 states (base, per added person), Alaska, Hawaii
 FPL <- list("2023" = c(13590, 4720, 16990, 5900, 15630, 5430), "2024" = c(14580, 5140, 18210, 6430, 16770, 5910), "2025" = c(15060, 5380, 18810, 6730, 17310, 6190))
+# SIPP asset variables: bank accounts, stocks and funds, bonds, other investments, annuities, real estate equity
 A <- c("TVAL_BANK", "TVAL_STMF", "TVAL_BOND", "TOINVVAL", "TANNVAL", "TEQ_RE")
+# Federal vehicle rule: fair market value above this amount counts as a resource
 VEH_FMV_EXCL <- 4650
+# Countable vehicle value under a state rule (val: market values; rank: vehicles by value; n_excl: vehicles excluded)
 state_veh <- function(rule, val, debt, rank, n_excl, n_emp) {
   switch(rule,
     all_excluded = 0,
@@ -15,6 +24,7 @@ state_veh <- function(rule, val, debt, rank, n_excl, n_emp) {
     tx           = sum(pmax(0, val - fifelse(rank == 1, 22500, 8700))),
     stop("Unknown vehicle rule: ", rule))
 }
+# Countable vehicle value for each unit: vehicles owned by unit members and not used to produce income, under the state rule
 count_veh <- function(g, memb) {
   v <- rbindlist(lapply(1:3, function(i) g[, .(id, i = i, val = as.numeric(get(sprintf("TVEH%dVAL", i))), debt = as.numeric(get(sprintf("TVEH%dDEBTVAL", i))),
                                                inc = get(sprintf("EVEH%dUSE", i)) %in% 1,
@@ -34,4 +44,5 @@ count_veh <- function(g, memb) {
                       veh_rule == "per_parent", fifelse(has_child, pmin(n_adult, 2), 0), default = 0)]
   v[, .(veh_c = state_veh(veh_rule[1], val, debt, rank, n_excl[1], n_emp_stu[1])), by = id]
 }
+# The SIPP vehicle variables count_veh reads
 VV <- c("THVAL_VEH", "TVEH_NUM", sprintf("TVEH%dVAL", 1:3), sprintf("TVEH%dDEBTVAL", 1:3), sprintf("EVEH%dUSE", 1:3), sprintf("EVEH%dOWNER%d", rep(1:3, each = 3), rep(1:3, 3)))

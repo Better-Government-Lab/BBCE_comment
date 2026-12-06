@@ -1,24 +1,13 @@
-# Reads the SNAP Quality Control annual reports and the payment error rate
-# sheets published by USDA and writes, by state and fiscal year:
-#   - the share of variances that fall under the program factor "resources"
-#     (bank accounts, vehicles, other assets), among all errors, overpayments
-#     and underpayments;
-#   - the official overpayment, underpayment and payment error rates;
-#   - the product of the two, in percentage points of the error rate;
-#   - the state's broad-based categorical eligibility (BBCE) status that year.
-#
-# Inputs (see sources.csv and download_reports.R):
-#   additional_data/qc_annual_reports/snap_qc_annual_report_fyYYYY.pdf
-#   additional_data/qc_payment_error_rates/snap_per_fyYYYY.pdf
-#   methods/reconstruction_fy2003_2024/tables/bbce_limits_by_state_month.csv
-#   additional_data/bbce_asset.csv                    (BBCE in Guam and the Virgin Islands; a check)
-#   additional_data/snap_state_options_all_years.csv  (a check)
-#   additional_data/state_data.csv
-#
-#   Rscript methods/qc_annual_reports/build_resource_error_shares.R
-#
-# Outputs: tables/ and checks/ beside this script. README.md describes them.
-
+# Reads the SNAP QC annual reports and payment error rate sheets and writes, by state and fiscal year, the share of variances
+# under the program factor "resources" (among all errors, overpayments and underpayments), the official overpayment,
+# underpayment and payment error rates, their product in percentage points, and the state's BBCE status. bbce_asset_errors.R
+# reads the tables.
+# Usage: cd 01_error_rates_and_cost_shares/snap_policy; Rscript methods/qc_annual_reports/build_resource_error_shares.R
+#   (needed only if the PDFs change; its tables are included)
+# Reads: additional_data/qc_annual_reports/snap_qc_annual_report_fyYYYY.pdf and additional_data/qc_payment_error_rates/
+#   snap_per_fyYYYY.pdf (from download_reports.R); methods/reconstruction_fy2003_2024/tables/bbce_limits_by_state_month.csv;
+#   additional_data/bbce_asset.csv and snap_state_options_all_years.csv (checks) and state_data.csv.
+# Writes: tables/ and checks/ beside this script (described in methods/qc_annual_reports/README.md).
 suppressMessages({library(dplyr); library(tidyr); library(pdftools)})
 HERE_DIR <- "methods/qc_annual_reports"
 stopifnot(normalizePath(here::here()) == normalizePath(getwd()))

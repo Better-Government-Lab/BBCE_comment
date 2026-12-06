@@ -1,5 +1,10 @@
-# Build SNAP-unit and household files from December SIPP person records (2019, 2022, 2023, 2024)
-# Usage: Rscript build_sipp_units.R <dir with sipp_dec_2022..2024.rds> <sipp_dec_2019.rds> <state_vehicle_rules.csv> <out.rds> <common.R>
+# Builds SNAP-unit and household files from the December SIPP person records of 2019, 2022, 2023 and 2024, for the
+# household-level shortfall in the note to Table C4.
+# Usage: cd 02_resource_estimate_reconstruction; Rscript build_sipp_units.R <folder with sipp_dec_2022.rds to sipp_dec_2024.rds>
+#   sipp_dec_2019.rds inputs/state_vehicle_rules.csv data/sipp_units.rds usda_common.R
+# Reads: the December extracts (sipp_dec_2019.rds from 00_data_prep/sipp/sipp2020_extract.R; 2022-2024 from the caches that
+#   bbce_rule_analysis.R writes in 00_qc_analysis_file/sipp_assets/data/), the vehicle rules and usda_common.R.
+# Writes: data/sipp_units.rds; prints unit counts, saved as outputs/build_sipp_units_output.txt.
 suppressPackageStartupMessages(library(data.table))
 a <- commandArgs(TRUE); source(a[5])
 veh_rules <- fread(a[3], header = TRUE); veh_rules[, adult_cap := fcoalesce(as.numeric(adult_cap), Inf)]

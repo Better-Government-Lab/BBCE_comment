@@ -1,16 +1,18 @@
-# Rebuild of USDA's resource model on the August 2009 SIPP (2008 panel, wave 4), the survey behind the 2019 RIA's equation.
-# Same steps as the December 2019 rebuild (state_estimates_check.R, lines 6-192): SNAP units, eligibility, participant selection matched to QC totals,
-# a logistic equation for resources over the limit fit on selected units in BBCE states, applied to QC households.
-# What changes: the survey (2008 panel variables, built by usda_sipp2008_prep.R), August 2009 policy (FY2009), the QC months the selection
-# matches (April-September 2009, after the ARRA benefit increase), the BBCE states and limits (FY2009, from bbce_income.csv and bbce_asset.csv),
-# the federal asset limits ($2,000; $3,000 with an elderly or disabled member), and the 2009 guide's 12 selection controls (no noncitizen control).
-# Kept as in the December 2019 rebuild, so that differences come from the survey: the unit-formation rule, the countable-asset definition
-# (bank accounts, bonds, stocks and funds, other investments; not retirement accounts or real estate), state vehicle rules, and the equation's form.
-# Approximations: FY2009 utility allowances are the FY2020 values times 0.88 (CPI fuels and utilities, 2009 against 2019); Alaska and Hawaii
-# deductions and allotments are scaled from the 48-state values with FY2020 ratios; child support paid and the student rule are not modeled.
-# The equation is applied to FY2016 QC, to compare with the 2019 RIA (households 4.1, people 3.8, benefits 3.9, children 3.4, elderly 5.8,
-# disabled 1.3, earnings 3.9, no children 4.6), and to FY2023 QC, to compare with the December 2019 rebuild.
-# Usage: Rscript rebuild_usda_model_aug2009.R <sipp_aug_2009.rds> <state_vehicle_rules.csv> <usda_common.R> <qc_pub_fy2009.dta> <qc_pub_fy2016.dta> <qc_pub_fy2023.csv> <bbce_income.csv> <bbce_asset.csv>
+# Rebuilds the Department's model on the August 2009 SIPP (2008 panel, wave 4), the survey behind the 2019 RIA's equation, with
+# the steps of the December 2019 rebuild. Unit formation, the asset definition, state vehicle rules and the equation's form are
+# kept the same, so that differences come from the survey. Applies the equation to FY2016 QC, to compare with the 2019 RIA, and
+# to FY2023 QC: the first steps of the decomposition of the rise from 4.1 to 11.5 percent (Part 2).
+# Usage: cd 02_resource_estimate_reconstruction; Rscript rebuild_usda_model_aug2009.R sipp_aug_2009.rds
+#   inputs/state_vehicle_rules.csv usda_common.R qc_pub_fy2009.dta qc_pub_fy2016.dta qc_pub_fy2023.csv inputs/bbce_income.csv
+#   inputs/bbce_asset.csv. Run again with ASSETDEF=guide2009 for the 2009 model's narrower asset list. EXTRA_SHARES (comma-
+#   separated) adds rows at other shares of non-reporters.
+# Reads: sipp_aug_2009.rds (from 00_data_prep/sipp/usda_sipp2008_prep.R), the QC files, usda_common.R and the BBCE tables.
+# Writes: data/rebuild_2009.rds (or data/rebuild_2009_guide2009.rds), read by decompose_rise_4.1_to_11.5.R; prints to the
+#   console, saved as outputs/rebuild_usda_model_aug2009_output.txt and rebuild_usda_model_aug2009_guide2009_output.txt.
+# Note: August 2009 policy (FY2009 BBCE states and limits; federal asset limits of $2,000, or $3,000 with an elderly or disabled
+#   member); selection matched to April-September 2009 QC with the 2009 guide's 12 controls. FY2009 utility allowances are the
+#   FY2020 values times 0.88; Alaska and Hawaii are scaled from the 48-state values; child support paid and the student rule
+#   are not modeled.
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); options(width = 220)
 num <- function(x) fcoalesce(as.numeric(x), 0)

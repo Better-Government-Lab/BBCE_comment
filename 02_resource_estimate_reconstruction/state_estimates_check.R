@@ -1,8 +1,8 @@
-# Why the sample that reproduces USDA's national resource figures does not reproduce its state table (RIA Appendix C).
-# Same eligibility, selection, and non-reporter sample as nonreporter_share_reproduces_usda.R (first part, unchanged, through the weights W0).
-# Then: the state table, what USDA's state pattern varies with, and equations with state-level terms (vehicle rule, region, gross income limit).
-# Usage: Rscript state_estimates_check.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> 0
-# Variant: pass state_vehicle_rules_viii8.csv and usda_common_vehicle_rules_viii8.R to use the vehicle rules in the 2020 working paper's Table VIII.8 (output state_estimates_check_viii8_output.txt).
+# Why the sample that reproduces the Department's national figures does not reproduce its state table (RIA Appendix C), and the state-level check in the comment's Limitations (correlation 0.81 with state vehicle rules and region). Same eligibility, selection and sample as nonreporter_share_reproduces_usda.R.
+# Usage: cd 02_resource_estimate_reconstruction; Rscript state_estimates_check.R <same eight arguments as rebuild_usda_model_dec2019.R, with 0 draws>. For the Limitations figure, pass inputs/state_vehicle_rules_viii8.csv and usda_common_vehicle_rules_viii8.R instead (output state_estimates_check_viii8_output.txt).
+# Reads: as rebuild_usda_model_dec2019.R. Writes: usda/state_gap.rds; prints to the console, saved as outputs/state_estimates_check_output.txt.
+# Note: decompose_rise_4.1_to_11.5.R, reconstruction_variants.R and reconstruction_weighting_variants.R run this file's code from line 6 through the line
+#   "wcor <- function", so this header must stay exactly five lines.
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison

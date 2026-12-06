@@ -1,11 +1,12 @@
-# Could USDA's national resource figures have been reached another way?
-# Same eligibility, selection, and equation sample as nonreporter_share_reproduces_usda.R (the shared block of state_estimates_check.R). Varies, one at a time:
-#   1. The year of the resource limits applied to the survey. The RIA's Scenario B and footnotes 78 and 94 name the FY2023 limits ($2,750; $4,250
-#      with an elderly or disabled member); the comment's reconstruction used the December 2019 limits ($2,250; $3,500).
-#   2. The resource measure: financial assets only; the federal vehicle rule in every state; plus annuities and other real estate; plus retirement accounts.
-#   3. The universes: units over the federal income limits in the fitting sample; QC households over the income limits, or pure PA, in the application.
-#   4. Whether the eight published figures single out a sample: each sample's equation shifted (constant only) so that it gives 11.5% of households.
-# Usage: Rscript reconstruction_variants.R <same eight arguments as state_estimates_check.R; the eighth is the number of bootstrap draws>. To split the bootstrap across processes, set BOOT_CHUNK (added to the seed) and BOOT_RDS (path for the raw draws).
+# Could the Department's national resource figures have been reached another way? Runs the shared code of
+# state_estimates_check.R, then varies one thing at a time: the year of the resource limits applied to the survey (FY2023,
+# $2,750 and $4,250, against December 2019, $2,250 and $3,500); the resource measure (financial assets only; the federal vehicle
+# rule in every state; adding annuities and other real estate; adding retirement accounts); the universes; and whether the eight
+# published figures single out a sample once each equation's constant is shifted to give 11.5 percent.
+# Usage: cd 02_resource_estimate_reconstruction; Rscript reconstruction_variants.R <same eight arguments as
+#   rebuild_usda_model_dec2019.R; the eighth is the number of bootstrap draws>. BOOT_CHUNK and BOOT_RDS split the bootstrap.
+# Reads: as rebuild_usda_model_dec2019.R, and state_estimates_check.R (run as text).
+# Writes: prints to the console; saved as outputs/reconstruction_variants_output.txt.
 suppressPackageStartupMessages(library(data.table))
 ARGS <- commandArgs(TRUE)
 src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)

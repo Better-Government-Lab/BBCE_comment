@@ -1,28 +1,17 @@
-# Error rates computed from the public QC case files, by state and fiscal year.
-#
-# Writes inputs/public_file_error_rates_by_state_fy.csv. This is the one
-# step of the analysis that reads the QC case files (qc_data/, README.md at
-# the repository root). Its output is tracked, so the analysis runs without
-# them.
-#
-#   Rscript analyses/bbce_asset_errors/inputs/public_file_error_rates.R
-#
-# The public file leaves out every household the QC reviewer found
-# ineligible, and every household whose overissuance equals its benefit
-# (QC technical documentation, FY2003, p. 18; STATUS takes only the values
-# 1 to 3 on the file). Their whole allotment counts in the official error
-# rate. So the official overpayment rate less the overpayment rate on the
-# public file is, up to the federal adjustment of state findings, the part
-# of the error rate that comes from households that should not have been
-# certified at all. The official underpayment rate has no such part, which
-# gives a check: the two underpayment rates should agree.
-#
-# For each file: benefits are RAWBEN, the error is AMTERR, the weight is
-# FYWGT, STATUS 2 is an overissuance and 3 an underissuance. An error counts
-# when it is over the tolerance in force: methods/reconstruction_fy2003_2024/
-# tables/year_data.csv by fiscal year, and within FY2009 $25 through March
-# 2009 and $50 from April (QC technical documentation, FY2009, p. 3).
-
+# Error rates computed from the public QC case files, by state and fiscal year, and overpayment dollars by program factor.
+# bbce_asset_errors.R uses them to split the official overpayment rate into whole-allotment overpayments and the rest (the
+# Part 1 footnote on overpayment rates).
+# Usage: cd 01_error_rates_and_cost_shares/snap_policy; Rscript analyses/bbce_asset_errors/inputs/public_file_error_rates.R
+# Reads: qc_data/ in this folder: qc_pub_fy2017.sav to fy2019.sav and fy2022.sav to fy2024.sav, and qc_pub_fy2003.dta to
+#   fy2016.dta there or in the folder named by the environment variable QC_PRE2017_DIR; methods/reconstruction_fy2003_2024/
+#   tables/year_data.csv (error tolerances); methods/qc_annual_reports/tables/resource_error_shares_by_state_fy.csv (state codes).
+# Writes: analyses/bbce_asset_errors/inputs/public_file_error_rates_by_state_fy.csv and public_file_overpayments_by_factor.csv.
+#   Both are included, so bbce_asset_errors.R runs without the QC files.
+# Note: the public file leaves out households found ineligible and households whose overissuance equals their benefit (QC
+#   technical documentation, FY2003, p. 18); the official rate counts their whole allotment. So the official overpayment rate
+#   less the public-file rate is the part that comes from whole-allotment errors, and the two underpayment rates should agree.
+#   Benefits are RAWBEN, errors AMTERR, weights FYWGT; STATUS 2 is an overissuance and 3 an underissuance. An error counts when
+#   it is over the tolerance in force (in FY2009, $25 through March and $50 from April; QC technical documentation, FY2009, p. 3).
 suppressMessages(library(dplyr))
 stopifnot(normalizePath(here::here()) == normalizePath(getwd()))
 QC_DIR <- "qc_data"; PRE <- Sys.getenv("QC_PRE2017_DIR", QC_DIR)

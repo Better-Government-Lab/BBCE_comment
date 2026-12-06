@@ -1,8 +1,12 @@
-# Uncertainty in the caseload effects of ending BBCE (Appendix A, Steps 1-3), by state, FY2023 and FY2024 QC cases pooled.
-# Each draw: (a) resamples SIPP households (clusters: SSUID) and refits the asset model, the survey-error factor, the state adjustments and the
-# own-limit rates; (b) resamples QC cases within state and year; (c) recomputes the three caseload steps for every state.
-# A second set of draws holds the SIPP model fixed, to measure how much of a state's estimate is QC sampling noise.
-#   cd 00_qc_analysis_file; Rscript 1_resample_caseload_effects.R <caseload_effects_by_year_states.R> <bbce_rule_analysis.R> <asset folder> <reg_model_data.rds> <out folder> <draws>
+# Uncertainty in the caseload effects of the rule (Appendix A, Steps 1-3), by state, FY2023 and FY2024 QC cases pooled, for the
+# simulations in Part 1. Each draw resamples SIPP households and refits the asset model, resamples QC cases within state and
+# year, and recomputes the caseload steps for every state. A second set of draws holds the SIPP model fixed.
+# Usage: cd 00_qc_analysis_file; Rscript ../01_error_rates_and_cost_shares/cost_share_simulation/1_resample_caseload_effects.R
+#   ../01_error_rates_and_cost_shares/caseload_effects_by_year_states.R ../01_error_rates_and_cost_shares/bbce_rule_analysis.R
+#   sipp_assets reg_model_data.rds ../01_error_rates_and_cost_shares/cost_share_simulation 1000
+# Reads: caseload_effects_by_year_states.R and bbce_rule_analysis.R (run as text); the SIPP caches; reg_model_data.rds.
+# Writes: caseload_draws.rds and caseload_point_estimates.csv in the output folder.
+# Note: 1,000 draws take several hours. caseload_draws.rds is included, so 2_simulate_cost_share.R runs without this step.
 A <- commandArgs(trailingOnly = TRUE); OUT <- A[5]; M <- as.integer(A[6])
 args <- c(A[2], A[3], A[4], tempdir())
 src0 <- readLines(A[1], warn = FALSE)

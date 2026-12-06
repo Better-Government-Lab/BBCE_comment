@@ -1,11 +1,14 @@
-# Rebuild of the 2020 MATH SIPP+ steps from its public documentation, on the public December 2019 SIPP file.
-#   1. SNAP units from families, with adults split off at the guide's rates (Table XVI.2).
-#   2. Eligibility with the working paper's deductions, utility allowances, benefit formula, and state BBCE rules (Tables VIII.2-VIII.9).
-#   3. Participants selected from all eligible units: starting probability from a QC-versus-SIPP logit, then ten rounds of raking
-#      to the pre-pandemic FY2020 QC caseload on the 13 documented controls, probability capped at 1.
-#   4. Resource equation (ours) fit on selected units that pass the federal income tests in BBCE states, applied to FY2023 QC.
-# Not rebuilt: simulated SSI/TANF, state weights, noncitizen and time-limit exclusions, the 2023 SIPP patch files.
-# Usage: Rscript rebuild_usda_model_dec2019.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> <reps>
+# Rebuilds the Department's microsimulation model (2020 MATH SIPP+) from its public documentation on the December 2019 SIPP:
+# SNAP units, eligibility, participants selected from all eligible units and adjusted toward the FY2020 QC caseload, and a
+# resource equation fit on the selected units in BBCE states and applied to FY2023 QC. Produces Table C3, row 4 (12.9 percent,
+# with 66 percent non-reporters) and the footnote that describes it.
+# Usage: cd 02_resource_estimate_reconstruction; mkdir data usda; Rscript rebuild_usda_model_dec2019.R sipp_dec_2019_rb.rds
+#   inputs/state_vehicle_rules.csv usda_common.R qc_pub_fy2020.csv qc_pub_fy2023.csv qc_pub_fy2019.csv
+#   inputs/ria_2026_text_conversion.txt <bootstrap draws>
+# Reads: sipp_dec_2019_rb.rds (from 00_data_prep/sipp/usda_rb_extract.R), the QC files (CSV), usda_common.R, and the RIA text
+#   (its Appendix C state table).
+# Writes: usda/rebuild.rds; prints to the console, saved as outputs/rebuild_usda_model_dec2019_output.txt.
+# Note: not rebuilt: simulated SSI and TANF, state weights, noncitizen and time-limit exclusions, the 2023 SIPP patch files.
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison

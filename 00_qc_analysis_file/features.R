@@ -1,3 +1,7 @@
+# Helper functions and program-parameter tables for the QC analysis-file build; sourced by
+# 1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R, not run on its own. From the snap_qc project.
+# Reads: the tables in additional_data/ (here() resolves to 00_qc_analysis_file/ through its .here file).
+#
 # Libraries
 library(here)
 library(dplyr)
@@ -112,8 +116,7 @@ cpi_inflate <- function(data, vars, base_year, year_col = "year",
 #'   2 = within `tolerance` of the standard, or above it
 #' The tolerance covers standards that change within a fiscal year while
 #' state_sua.csv holds one value per year (FY2023: Michigan $620 then $624,
-#' Louisiana $414 then $410). The workbook's tier formula mirrors it
-#' (make_input_workbook.py SUA_TOLERANCE).
+#' Louisiana $414 then $410).
 add_sua_tier <- function(data, util_col = "rawutil", anchor_col = "max_sua",
                          tolerance = 10) {
   data |>

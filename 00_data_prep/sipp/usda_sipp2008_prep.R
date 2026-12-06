@@ -1,9 +1,10 @@
-# Build an August 2009 person file from the 2008 SIPP panel, wave 4 (core file and topical module 4), for rebuild_usda_model_aug2009.R.
-# The 2019 RIA's resource equation was fit on August 2009 SIPP data (2019 RIA, Appendix A, Table V.2). August 2009 is a reference month for all four
-# wave 4 rotation groups. Topical module 4 holds assets and liabilities, vehicles, shelter and care costs, and medical spending.
-# Source files (Census Bureau, www2.census.gov/programs-surveys/sipp/data/datasets/2008/): w4/l08puw4.zip, w4/p08putm4.zip, l08puw1.sas, p08putm4.sas, w4/p08tm4d.txt.
-# core_aug2009.dat = the wave 4 core records with RHCALMN 08 and RHCALYR 2009 (columns 26-31), cut from l08puw4.dat with awk.
-# Usage: Rscript usda_sipp2008_prep.R <core_aug2009.dat> <l08puw1.sas> <p08putm4.dat> <p08putm4.sas> <out.rds>
+# Builds an August 2009 person file from the 2008 SIPP panel, wave 4: the core file and topical module 4, which holds assets,
+# vehicles, shelter and care costs, and medical spending. The 2019 RIA's resource equation was fit on August 2009 SIPP data.
+# Usage: Rscript 00_data_prep/sipp/usda_sipp2008_prep.R <core_aug2009.dat> <l08puw1.sas> <p08putm4.dat> <p08putm4.sas> <sipp_aug_2009.rds>
+# Reads: from www2.census.gov/programs-surveys/sipp/data/datasets/2008/: w4/l08puw4.zip, w4/p08putm4.zip, l08puw1.sas,
+#   p08putm4.sas (and w4/p08tm4d.txt for reference). core_aug2009.dat is the wave 4 core file cut to August 2009 (RHCALMN 08
+#   and RHCALYR 2009, columns 26-31): awk 'substr($0,26,6)=="082009"' l08puw4.dat > core_aug2009.dat
+# Writes: sipp_aug_2009.rds, read by 02_resource_estimate_reconstruction/rebuild_usda_model_aug2009.R.
 suppressPackageStartupMessages(library(data.table))
 a <- commandArgs(TRUE)
 lay <- function(f) { x <- readLines(f); m <- regmatches(x, regexec("^\\s*([A-Z0-9_]+)\\s+(\\$\\s*)?([0-9]+)\\s*-\\s*([0-9]+)", x)); m <- m[lengths(m) == 5]

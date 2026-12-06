@@ -1,10 +1,9 @@
-# Convert the public SNAP QC case files from FNS's SPSS (.sav, FY2017 on) or Stata (.dta, FY2016 and earlier) format to CSV,
-# the format the scripts in 02_resource_estimate_reconstruction/ and 03_state_checks/ read. Values are written as stored
-# (labels dropped) and variable names in upper case, as in the FY2017 and later files. The .sav files lack the STATENAME
-# column that FNS's CSV downloads carry, so it is added from 00_qc_analysis_file/additional_data/state_data.csv (the same
-# names as in the CSV downloads); nothing else changes.
-#   Rscript qc_to_csv.R <qc_pub_fyYYYY.sav or .dta> [<more files>]
-# Each CSV is written next to its source file with the same name (qc_pub_fyYYYY.csv).
+# Converts the public SNAP QC case files from SPSS (.sav, FY2017 on) or Stata (.dta, FY2016 and earlier) to CSV, the format
+# the scripts in 02_resource_estimate_reconstruction/ and 03_state_checks/ read. Values are written as stored, without labels,
+# with variable names in upper case, and the STATENAME column that FNS's CSV downloads carry is added.
+# Usage (any folder): Rscript 00_data_prep/qc_to_csv.R <qc_pub_fyYYYY.sav or .dta> [<more files>]
+# Reads: the QC files named (snapqcdata.net) and 00_qc_analysis_file/additional_data/state_data.csv (state names by FIPS code).
+# Writes: qc_pub_fyYYYY.csv next to each source file.
 suppressMessages(library(data.table))
 here_dir <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE)[1])))
 sd <- fread(file.path(here_dir, "..", "00_qc_analysis_file", "additional_data", "state_data.csv"), encoding = "UTF-8")

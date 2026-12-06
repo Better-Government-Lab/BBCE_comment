@@ -1,15 +1,14 @@
-# Variant of rebuild_usda_model_dec2019.R. Same eligibility and selection steps; the resource equation's sample is varied:
-# reporters of SNAP kept at their survey weight, non-reporting eligible units added at a set share,
-# weighted by the rebuilt selection probability (mixr), equally (mixf), or both groups by selection probability (mixs).
-# Same arguments as rebuild_usda_model_dec2019.R.
-# Rebuild of the 2020 MATH SIPP+ steps from its public documentation, on the public December 2019 SIPP file.
-#   1. SNAP units from families, with adults split off at the guide's rates (Table XVI.2).
-#   2. Eligibility with the working paper's deductions, utility allowances, benefit formula, and state BBCE rules (Tables VIII.2-VIII.9).
-#   3. Participants selected from all eligible units: starting probability from a QC-versus-SIPP logit, then ten rounds of raking
-#      to the pre-pandemic FY2020 QC caseload on the 13 documented controls, probability capped at 1.
-#   4. Resource equation (ours) fit on selected units that pass the federal income tests in BBCE states, applied to FY2023 QC.
-# Not rebuilt: simulated SSI/TANF, state weights, noncitizen and time-limit exclusions, the 2023 SIPP patch files.
-# Usage: Rscript rebuild_usda_model_dec2019.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> <reps>. To split the bootstrap across processes, set BOOT_CHUNK (added to the seed) and BOOT_RDS (path for the raw draws).
+# Same eligibility and participant selection as rebuild_usda_model_dec2019.R, with the resource equation fit on samples that mix
+# households that reported SNAP with eligible households that did not, at set shares. Finds the share of non-reporters that
+# reproduces the Department's 11.5 percent (about 58 percent) and gives the estimate at 23 percent and with reporters only:
+# Table C3, rows 1-3; Table C4; and the 7.9 million and 11.8 million households in Part 2.
+# Usage: as rebuild_usda_model_dec2019.R (same eight arguments). With bootstrap draws, the environment variables BOOT_CHUNK
+#   (added to the seed) and BOOT_RDS (a path for the raw draws) split the work across processes.
+# Reads: as rebuild_usda_model_dec2019.R.
+# Writes: prints to the console; saved as outputs/nonreporter_share_reproduces_usda_output.txt (run without draws; the
+#   comment's ranges used 200 draws).
+# Note: households that reported SNAP keep their survey weight; non-reporters are weighted by the rebuilt selection probability
+#   (mixr), equally (mixf), or both groups by selection probability (mixs).
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison

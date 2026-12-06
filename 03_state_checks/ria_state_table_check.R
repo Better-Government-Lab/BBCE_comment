@@ -1,5 +1,9 @@
-# What the QC file records about assets where an asset test applies, FY2023, against USDA's state totals.
-# Usage: Rscript ria_state_table_check.R <qc fy2023 csv> <qc fy2019 csv> <ria.txt>
+# What the QC file records about assets where an asset test applies (FY2023), and the resource-based losses implied by the RIA's
+# state table (Appendix C) once FY2019 income failures are subtracted: Texas, Idaho, Nebraska and Indiana (Part 3).
+# Usage (from the repository root): Rscript 03_state_checks/ria_state_table_check.R qc_pub_fy2023.csv qc_pub_fy2019.csv
+#   02_resource_estimate_reconstruction/inputs/ria_2026_text_conversion.txt
+# Reads: the two QC files (CSV) and the RIA text (its Appendix C table).
+# Writes: prints to the console; saved as outputs/ria_state_table_check_output.txt.
 suppressPackageStartupMessages(library(data.table)); a <- commandArgs(TRUE)
 cols <- c("STATE", "STATENAME", "FYWGT", "FSUSIZE", "FSNELDER", "FSNDIS", "FSGRINC", "FSNETINC", "FSBEN", "PURE_PA", "CAT_ELIG", "FSASSET", "LIQRESOR", "VEHICLEA", "GROSSCRN", "NETSCRN")
 rd <- function(f) { q <- fread(f, select = cols, showProgress = FALSE)[STATE <= 56]

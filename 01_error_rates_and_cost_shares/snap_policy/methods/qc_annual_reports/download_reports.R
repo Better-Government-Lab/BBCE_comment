@@ -1,14 +1,10 @@
-# Downloads the PDFs listed in sources.csv that are not already on disk:
-# the SNAP QC annual reports (https://www.fna.usda.gov/snap/qc/annual-reports)
-# and the payment error rate sheets (https://www.fna.usda.gov/snap/qc/per).
-#
-#   Rscript methods/qc_annual_reports/download_reports.R
-#
-# The site answers 403 to a client that does not send a browser user agent,
-# so one is sent. A file already on disk is left alone. After a download the
-# file's md5 is compared with the one recorded in sources.csv; a difference
-# means USDA has replaced the file since it was first retrieved.
-
+# Downloads the PDFs listed in sources.csv that are not already on disk: the SNAP QC annual reports
+# (https://www.fna.usda.gov/snap/qc/annual-reports) and the payment error rate sheets (https://www.fna.usda.gov/snap/qc/per).
+# Usage: cd 01_error_rates_and_cost_shares/snap_policy; Rscript methods/qc_annual_reports/download_reports.R
+# Reads: methods/qc_annual_reports/sources.csv (local path, URL and md5 of each PDF).
+# Writes: the PDFs, to the local paths in sources.csv.
+# Note: the site refuses clients that do not send a browser user agent, so one is sent. After a download the file's md5 is
+#   compared with sources.csv; a difference means USDA has replaced the file since it was first retrieved.
 HERE_DIR <- "methods/qc_annual_reports"
 stopifnot(normalizePath(here::here()) == normalizePath(getwd()))
 src <- utils::read.csv(file.path(HERE_DIR, "sources.csv"), stringsAsFactors = FALSE)

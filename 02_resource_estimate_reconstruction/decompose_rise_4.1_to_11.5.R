@@ -1,8 +1,12 @@
-# Split the newer-survey step (+5.0 points at 52% non-reporters) into the change in non-reporters' measured assets and the change in reporters'.
-# The equation is fit on pooled samples that take reporters from one survey and eligible non-reporters (weighted as the model picks them) from the other,
-# with reporters at 48% and non-reporters at 52% of the weight, and applied to FY2023 QC. Each household's over-limit status is against its own year's limit.
-# Both surveys use the same (broad) asset definition: August 2009 from data/rebuild_2009.rds (rebuild_usda_model_aug2009.R, broad run); December 2019 from state_estimates_check.R.
-# Usage: Rscript decompose_rise_4.1_to_11.5.R <same eight arguments as state_estimates_check.R>
+# Splits the step for the newer survey (+5.0 points at 52 percent non-reporters) into the change in non-reporters' measured
+# assets (+4.7) and the change in reporters' (+0.3): part of the decomposition of the rise from 4.1 to 11.5 percent (Part 2).
+# Usage: cd 02_resource_estimate_reconstruction; Rscript decompose_rise_4.1_to_11.5.R <same eight arguments as
+#   rebuild_usda_model_dec2019.R>. Run rebuild_usda_model_aug2009.R (broad asset list) first.
+# Reads: state_estimates_check.R (run as text, for the December 2019 sample) and data/rebuild_2009.rds (from
+#   rebuild_usda_model_aug2009.R).
+# Writes: prints to the console; saved as outputs/decompose_rise_4.1_to_11.5_output.txt.
+# Note: the equation is fit on pooled samples, reporters from one survey and non-reporters (weighted as the model picks them)
+#   from the other, at 48 and 52 percent of the weight, and applied to FY2023 QC; over-limit status uses each survey's own limit.
 suppressPackageStartupMessages(library(data.table)); ARGS <- commandArgs(TRUE)
 src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)
 invisible(capture.output(eval(parse(text = src[6:stop_at]))))
