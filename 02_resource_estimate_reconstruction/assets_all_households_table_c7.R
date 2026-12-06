@@ -1,7 +1,4 @@
-# Variant of usda_rebuild.R. Same eligibility and selection steps; the resource equation's sample is varied:
-# reporters of SNAP kept at their survey weight, non-reporting eligible units added at a set share,
-# weighted by the rebuilt selection probability (mixr), equally (mixf), or both groups by selection probability (mixs).
-# Same arguments as usda_rebuild.R.
+# Variant of assets_over_limit_table_c6.R for Table C7 of the comment: all households in the equation sample, not only those over the limit. Args as rebuild_usda_model_dec2019.R; only the first four are used (vehicle rules: Code/state_vehicle_rules.csv).
 # Rebuild of the 2020 MATH SIPP+ steps from its public documentation, on the public December 2019 SIPP file.
 #   1. SNAP units from families, with adults split off at the guide's rates (Table XVI.2).
 #   2. Eligibility with the working paper's deductions, utility allowances, benefit formula, and state BBCE rules (Tables VIII.2-VIII.9).
@@ -9,7 +6,7 @@
 #      to the pre-pandemic FY2020 QC caseload on the 13 documented controls, probability capped at 1.
 #   4. Resource equation (ours) fit on selected units that pass the federal income tests in BBCE states, applied to FY2023 QC.
 # Not rebuilt: simulated SSI/TANF, state weights, noncitizen and time-limit exclusions, the 2023 SIPP patch files.
-# Usage: Rscript usda_rebuild.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> <reps>. To split the bootstrap across processes, set BOOT_CHUNK (added to the seed) and BOOT_RDS (path for the raw draws).
+# Usage: Rscript rebuild_usda_model_dec2019.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> <reps>
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison
@@ -130,98 +127,23 @@ cat("Selected against QC, percent difference (the model's own national figures i
 tw <- c("size 3" = -20.9, "size 4" = -11.7, "k04 1" = -17.5, "k04 2" = -30.5, "k517 2" = -16.8, "nc TRUE" = 14.2, "br 61-80" = -13.2, "br 81-99" = -28.1, "gp 101-130" = -3.0, "ssi TRUE" = -5.3)
 for (j in seq_along(VARS)[1:12]) { v <- VARS[j]; x <- merge(CS[, .(sel = sum(w)), by = c(v)], TG[[j]], by = v, all = TRUE)[order(get(v))]
   lab <- paste(v, x[[v]]); cat("  ", paste(sprintf("%s %+.0f%%%s", lab, 100 * (fcoalesce(x$sel, 0) / x$target - 1), ifelse(lab %in% names(tw), sprintf(" [%+.0f]", tw[lab]), "")), collapse = "; "), "\n") }
-# ---------------- resource equation, applied to FY2023 QC
-qcols <- c("STATE", "STATENAME", "FYWGT", "FSUSIZE", "FSNKID", "FSNELDER", "FSNDIS", "FSEARN", "FSSSI", "FSTANF", "FSSOCSEC", "FSGRINC", "FSNETINC", "FSBEN", "PURE_PA")
-prep <- function(file, fpl, nonb) { q <- fread(file, select = qcols, showProgress = FALSE)
-  q[, k := fifelse(STATE == 2L, 3L, fifelse(STATE == 15L, 5L, 1L))]; q[, pov := ceiling((fpl[k] + fpl[k + 1L] * (FSUSIZE - 1)) / 12)]
-  q[, `:=`(eod = FSNELDER > 0 | FSNDIS > 0, gross_pct = 100 * FSGRINC / pov, net_pct = 100 * fcoalesce(as.numeric(FSNETINC), 0) / pov)]
-  q[, inc_ok := fifelse(eod, net_pct <= 100, gross_pct <= 130 & net_pct <= 100)]; q[, bbce := !(STATE %in% nonb) & STATE <= 56]; q[, exposed := (bbce & PURE_PA != 1 & inc_ok) %in% TRUE]; q }
-q   <- prep(a[5], c(13590, 4720, 16990, 5900, 15630, 5430), c(2, 5, 20, 28, 29, 46, 47, 49, 56))
-q19 <- prep(a[6], c(12140, 4320, 15180, 5400, 13960, 4970), NONB)
-feat <- function(n, child, eld, dis, earn, ss, ssi, tanf, gp) data.table(size_b = factor(pmin(n, 5), levels = 1:5), child = child, eld = eld, dis = dis, earn = earn, ss = ss, ssi = ssi, tanf = tanf,
-  inc_b = cut(gp, c(-Inf, 0, 50, 100, Inf), labels = c("0", "1-50", "51-100", "101+")))
-FQ <- q[, feat(FSUSIZE, FSNKID > 0, FSNELDER > 0, FSNDIS > 0 & FSNELDER == 0, FSEARN > 0, FSSOCSEC > 0, FSSSI > 0, FSTANF > 0, gross_pct)]
-tot <- q[, .(hh = sum(FYWGT), pers = sum(FYWGT * FSUSIZE), ben = sum(FYWGT * FSBEN))]
-groups <- list(children = quote(FSNKID > 0), elderly = quote(FSNELDER > 0), disabled = quote(FSNDIS > 0), earnings = quote(FSEARN > 0), nochild = quote(FSNKID == 0))
-TGT <- c(hh = 11.5, pers = 12.9, ben = 14.3, children = 13.3, elderly = 10.7, disabled = 3.7, earnings = 14.0, nochild = 10.6)
-FORM0 <- y ~ size_b + child + eld + dis + earn + ss + ssi + tanf + inc_b
-fitp <- function(d, wt, form = FORM0) { X <- d[, feat(n, has_child, eld, dis & !eld, earn > 0, ss, ssi, tanf, gross_pct)]; X[, y := as.numeric(d$fin + d$veh_c > d$lim)]; X[, w := wt / mean(wt)]
-  mdl <- suppressWarnings(glm(form, data = X[w > 0], weights = w, family = quasibinomial()))
-  pp <- numeric(nrow(q)); pp[q$exposed] <- predict(mdl, newdata = FQ[q$exposed], type = "response"); pp }
-summ <- function(pp) { q[, p := pp]; g <- sapply(groups, function(e) q[eval(e), 100 * sum(FYWGT * p) / sum(FYWGT)])
-  c(hh = q[, 100 * sum(FYWGT * p)] / tot$hh, pers = q[, 100 * sum(FYWGT * p * FSUSIZE)] / tot$pers, ben = q[, 100 * sum(FYWGT * p * FSBEN)] / tot$ben, g, avg_ben = q[, sum(FYWGT * p * FSBEN) / sum(FYWGT * p)]) }
-Q <- E[!(st %in% NONB) & !pure_pa & fed_inc]                           # the equation's sample: BBCE states, federal income tests passed, not pure PA
-ovr <- function(d, wt) 100 * weighted.mean(d$fin + d$veh_c > d$lim, wt)
-cat(sprintf("\nEquation sample (BBCE states, passes federal income tests, not pure PA): eligible %.1fM (reporting %.1fM), selected %.1fM, %.0f%% of selected did not report SNAP.\n",
-  Q[, sum(w)] / 1e6, Q[rpt == TRUE, sum(w)] / 1e6, Q[, sum(ws)] / 1e6, 100 * Q[, sum(ws[!rpt]) / sum(ws)]))
-cat(sprintf("Over the federal limit: reporting units %.1f%%, non-reporting eligible units %.1f%%, selected sample %.1f%%.\n", ovr(Q[rpt == TRUE], Q[rpt == TRUE]$w), ovr(Q[rpt == FALSE], Q[rpt == FALSE]$w), ovr(Q, Q$ws)))
-ol <- Q[fin + veh_c > lim]; cat(sprintf("Scenario B check: of selected over-limit units, %.0f%% hold under $5,000 (USDA: 25%%). Reporters only: %.0f%%.\n",
-  100 * ol[, weighted.mean(fin + veh_c < 5000, ws)], 100 * ol[rpt == TRUE, weighted.mean(fin + veh_c < 5000, w)]))
-mixr <- function(m, d = Q) { k <- m / (1 - m) * d[rpt == TRUE, sum(w)] / d[rpt == FALSE, sum(ws)]; fifelse(d$rpt, d$w, d$ws * k) }   # reporters at full weight; non-reporters by selection probability
-mixf <- function(m, d = Q) { k <- m / (1 - m) * d[rpt == TRUE, sum(w)] / d[rpt == FALSE, sum(w)]; fifelse(d$rpt, d$w, d$w * k) }     # reporters at full weight; non-reporters equal
-mixs <- function(m, d = Q) { k <- m / (1 - m) * d[rpt == TRUE, sum(ws)] / d[rpt == FALSE, sum(ws)]; fifelse(d$rpt, d$ws, d$ws * k) } # both by selection probability
-row <- function(nm, wt, d = Q) { v <- summ(fitp(d, wt)); data.table(model = nm, t(round(v[1:8], 1)), avg_ben = round(v[["avg_ben"]]), abs_err = round(mean(abs(v[1:8] - TGT)), 2)) }
-options(width = 220)
-cat(sprintf("\nEquation sample: eligible reporters %.2fM; eligible non-reporters %.2fM; selected reporters %.2fM (%.0f%% of eligible reporters); selected non-reporters %.2fM; selected total %.2fM.\n",
-  Q[rpt == TRUE, sum(w)] / 1e6, Q[rpt == FALSE, sum(w)] / 1e6, Q[rpt == TRUE, sum(ws)] / 1e6, 100 * Q[rpt == TRUE, sum(ws) / sum(w)], Q[rpt == FALSE, sum(ws)] / 1e6, Q[, sum(ws)] / 1e6))
-# QC universe of the equation sample
-qa <- fread(a[4], showProgress = FALSE, select = c("YRMONTH", qcols))[YRMONTH <= 202002 & STATE <= 56]
-qa[, k := fifelse(STATE == 2L, 3L, fifelse(STATE == 15L, 5L, 1L))]; qa[, pov := ceiling((FP[k] + FP[k + 1L] * (FSUSIZE - 1)) / 12)]
-qa[, `:=`(eod = FSNELDER > 0 | FSNDIS > 0, gp = 100 * FSGRINC / pov, np = 100 * fcoalesce(as.numeric(FSNETINC), 0) / pov)]; qa[, wq := FYWGT * 18631929 / sum(FYWGT)]
-qa[, ex := !(STATE %in% NONB) & PURE_PA != 1 & fifelse(eod, np <= 100, gp <= 130 & np <= 100)]
-cat(sprintf("QC, pre-pandemic FY2020: %.2fM units; in the equation's universe (BBCE state, not pure PA, passes federal income tests) %.2fM. FY2023: %.2fM of %.2fM.\n",
-  sum(qa$wq) / 1e6, qa[ex == TRUE, sum(wq)] / 1e6, q[exposed == TRUE, sum(FYWGT)] / 1e6, q[, sum(FYWGT)] / 1e6))
-cat(sprintf("All units with a member reporting SNAP: %.2fM. In BBCE states, not pure PA, passing federal income tests, eligible or not: %.2fM.\n",
-  U[rpt == TRUE, sum(w)] / 1e6, U[rpt == TRUE & !(st %in% NONB) & st <= 56 & !pure_pa & fed_inc, sum(w)] / 1e6))
-cat("\n== Over the federal limit, equation sample, by weighting\n")
-dg <- function(lab, d, wt) cat(sprintf("  %-52s all %.1f%%  elderly %.1f%%  non-elderly %.1f%%  (elderly share of units %.0f%%)\n", lab, ovr(d, wt), ovr(d[eld == TRUE], wt[d$eld]), ovr(d[eld == FALSE], wt[!d$eld]), 100 * sum(wt[d$eld]) / sum(wt)))
-R <- Q[rpt == TRUE]; N <- Q[rpt == FALSE]
-dg("reporters, survey weight", R, R$w); dg("reporters, weight x selection probability", R, R$ws); dg("non-reporters, survey weight", N, N$w); dg("non-reporters, weight x selection probability", N, N$ws)
-cat(sprintf("  mean selection probability, reporters: over the limit %.2f, under %.2f; elderly %.2f, non-elderly %.2f; elderly over %.2f, elderly under %.2f\n",
-  R[fin + veh_c > lim, weighted.mean(p, w)], R[fin + veh_c <= lim, weighted.mean(p, w)], R[eld == TRUE, weighted.mean(p, w)], R[eld == FALSE, weighted.mean(p, w)],
-  R[eld == TRUE & fin + veh_c > lim, weighted.mean(p, w)], R[eld == TRUE & fin + veh_c <= lim, weighted.mean(p, w)]))
-cat(sprintf("  mean selection probability, non-reporters: over the limit %.2f, under %.2f; elderly %.2f, non-elderly %.2f\n",
-  N[fin + veh_c > lim, weighted.mean(p, w)], N[fin + veh_c <= lim, weighted.mean(p, w)], N[eld == TRUE, weighted.mean(p, w)], N[eld == FALSE, weighted.mean(p, w)]))
-hh <- function(m, f = mixr, d = Q) summ(fitp(d, f(m, d)))[["hh"]]
-SH <- c(0.10, 0.19, 0.23, 0.30, 0.40, 0.45, 0.50, 0.55, 0.58, 0.60, 0.66, 0.70)
-cat("\n== Curve: households over the limit by non-reporter share\n")
-cv <- rbindlist(lapply(SH, function(m) { a1 <- summ(fitp(Q, mixr(m))); a2 <- summ(fitp(Q, mixs(m))); a3 <- summ(fitp(Q, mixf(m)))
-  data.table(share = 100 * m, kept_hh = round(a1[["hh"]], 2), kept_eld = round(a1[["elderly"]], 2), kept_err = round(mean(abs(a1[1:8] - TGT)), 2),
-             selw_hh = round(a2[["hh"]], 2), selw_eld = round(a2[["elderly"]], 2), selw_err = round(mean(abs(a2[1:8] - TGT)), 2), flat_hh = round(a3[["hh"]], 2), flat_eld = round(a3[["elderly"]], 2), flat_err = round(mean(abs(a3[1:8] - TGT)), 2)) }))
-print(cv)
-m0 <- uniroot(function(m) hh(m) - 11.5, c(0.4, 0.7), tol = 1e-4)$root
-merr <- optimize(function(m) { v <- summ(fitp(Q, mixr(m))); mean(abs(v[1:8] - TGT)) }, c(0.4, 0.7), tol = 1e-3)
-cat(sprintf("\nShare that gives 11.5%% of households (reporters kept): %.1f%%. Share that minimizes mean absolute error over the eight figures: %.1f%% (error %.2f).\n", 100 * m0, 100 * merr$minimum, merr$objective))
-cat(sprintf("At that share the sample holds %.2fM reporters and %.2fM non-reporters. With a %.2fM total, reporters would be %.2fM (%.0f%% of eligible reporters).\n",
-  Q[rpt == TRUE, sum(w)] / 1e6, m0 / (1 - m0) * Q[rpt == TRUE, sum(w)] / 1e6, Q[, sum(ws)] / 1e6, (1 - m0) * Q[, sum(ws)] / 1e6, 100 * (1 - m0) * Q[, sum(ws)] / Q[rpt == TRUE, sum(w)]))
-W0 <- mixr(m0)
-res <- rbind(row("reporters only", fifelse(Q$rpt, Q$w, 0)), row("23%, reporters kept", mixr(0.23)), row("rebuilt selection as documented (66%)", Q$ws), row(sprintf("%.1f%%, reporters kept", 100 * m0), W0),
-  row(sprintf("%.1f%%, both by selection probability", 100 * m0), mixs(m0)), row(sprintf("%.1f%%, all equal", 100 * m0), mixf(m0)))
-cat("\n== Applied to FY2023 QC. USDA: hh 11.5, pers 12.9, ben 14.3, children 13.3, elderly 10.7, disabled 3.7, earnings 14.0, nochild 10.6, avg_ben 411\n"); print(res)
-ol <- Q[fin + veh_c > lim]; wo <- W0[Q$fin + Q$veh_c > Q$lim]
-cat(sprintf("\nScenario B check at %.1f%%: of over-limit units, %.0f%% hold under $5,000 (USDA: 25%%). Raw over-limit share in the sample %.1f%%.\n", 100 * m0, 100 * weighted.mean(ol$fin + ol$veh_c < 5000, wo), ovr(Q, W0)))
-ria <- readLines(a[7], encoding = "UTF-8"); i0 <- grep("^All States \\| 16.9", ria); stt <- rbindlist(lapply(ria[(i0 + 1):(i0 + 55)], function(z) { x <- strsplit(z, " \\| ")[[1]]; if (length(x) == 4) data.table(name = gsub("\\*", "", x[1]), usda_hh = as.numeric(x[2])) }))
-I <- q19[, .(income19 = 100 * sum(FYWGT[PURE_PA != 1 & !inc_ok & bbce]) / sum(FYWGT)), by = STATE]
-stf <- function(lab, wt) { q[, p1 := fitp(Q, wt)]; A <- q[, .(assets = 100 * sum(FYWGT * p1) / sum(FYWGT), bbce23 = bbce[1]), by = .(STATE, name = STATENAME)]; S <- merge(merge(A, I, by = "STATE"), stt, by = "name"); Sb <- S[bbce23 == TRUE]
-  cat(sprintf("  %-40s Louisiana %.1f (USDA 8.7); Virginia %.1f (USDA 11.3); %d BBCE states: correlation of implied resource share %.2f; mean USDA minus ours %.1f\n", lab,
-    S[name == "Louisiana", assets], S[name == "Virginia", assets], nrow(Sb), cor(Sb$usda_hh - Sb$income19, Sb$assets), mean(Sb$usda_hh - Sb$income19 - Sb$assets))) }
-cat("\n== States\n"); stf("rebuilt selection as documented", Q$ws); stf(sprintf("%.1f%%, reporters kept", 100 * m0), W0)
-bk <- function(nb, ppa, fi, w) { g <- fifelse(nb, "1 state without BBCE", fifelse(ppa, "2 pure public assistance", fifelse(!fi, "3 over the federal income limits", "4 asset-tested group"))); x <- tapply(w, g, sum); round(100 * x / sum(x), 1) }
-cat("\n== Where units fall, percent\n")
-cat("QC, pre-pandemic FY2020 (18.63M):\n"); print(qa[, bk(STATE %in% NONB, PURE_PA == 1, fifelse(eod, np <= 100, gp <= 130 & np <= 100), wq)])
-UR <- U[rpt == TRUE & st <= 56]
-cat(sprintf("SIPP units with a member reporting SNAP (%.2fM):\n", UR[, sum(w)] / 1e6)); print(UR[, bk(st %in% NONB, pure_pa, fed_inc, w)])
-cat(sprintf("SIPP reporting units, simulated eligible only (%.2fM):\n", E[rpt == TRUE, sum(w)] / 1e6)); print(E[rpt == TRUE, bk(st %in% NONB, pure_pa, fed_inc, w)])
-cat(sprintf("Selected by the rebuilt model (%.2fM):\n", E[, sum(ws)] / 1e6)); print(E[, bk(st %in% NONB, pure_pa, fed_inc, ws)])
-cat(sprintf("Reporting units: all %.2fM; simulated eligible %.2fM; SSI or TANF reported by every member (pure PA) %.2fM; QC pure PA %.2fM\n", UR[, sum(w)] / 1e6, E[rpt == TRUE, sum(w)] / 1e6, UR[pure_pa == TRUE, sum(w)] / 1e6, qa[PURE_PA == 1, sum(wq)] / 1e6))
-cat(sprintf("People in reporting units %.2fM; people reporting SNAP %.2fM\n", UR[, sum(w * n)] / 1e6, UR[, sum(w * n_rpt)] / 1e6))
-if (REPS > 0) {
-CHUNK <- as.integer(Sys.getenv("BOOT_CHUNK", "0")); if (CHUNK > 0) set.seed(20261122 + CHUNK)   # chunked runs: a different seed for each process
-  G <- c(0.46, 0.52, 0.58, 0.64, 0.70)
-  bs <- t(replicate(REPS, { Eb <- E[sample(nrow(E), replace = TRUE)]; Eb[, p := select(Eb)]; Eb[, ws := w * p]; Qb <- Eb[!(st %in% NONB) & !pure_pa & fed_inc]
-    V <- lapply(G, function(m) summ(fitp(Qb, mixr(m, Qb)))); h <- sapply(V, function(v) v[["hh"]]); v <- V[[3]]
-    c(share_for_11.5 = 100 * approx(h, G, 11.5, rule = 2)$y, v[1:8], avg_ben = v[["avg_ben"]], abs_err = mean(abs(v[1:8] - TGT)), fn23 = summ(fitp(Qb, mixr(0.23, Qb)))[["hh"]], reporters_only = summ(fitp(Qb, fifelse(Qb$rpt, Qb$w, 0)))[["hh"]]) }))
-if (nzchar(Sys.getenv("BOOT_RDS"))) saveRDS(bs, Sys.getenv("BOOT_RDS"))
-  cat(sprintf("\n== Bootstrap (%d draws of eligible units): share needed for 11.5%%, and results at a fixed 58%%; households at 23%% and for reporters only; 95%% range\n", REPS)); print(round(apply(bs, 2, quantile, c(.025, .5, .975)), 1))
-}
+
+Q <- E[!(st %in% NONB) & !pure_pa & fed_inc]
+mixr <- function(m, d = Q) { k <- m / (1 - m) * d[rpt == TRUE, sum(w)] / d[rpt == FALSE, sum(ws)]; fifelse(d$rpt, d$w, d$ws * k) }
+wq <- function(x, w, p) { o <- order(x); x <- x[o]; w <- w[o]; sapply(p, function(pp) x[which(cumsum(w) / sum(w) >= pp)[1]]) }
+Q[, a := fin + veh_c]; Q[, over := a > lim]
+row <- function(lab, wt) { k <- wt > 0; d <- Q[k]; w <- wt[k]
+  cat(sprintf("%-34s n %5d (over %4d); over limit %5.1f%%; median $%s; p75 $%s; p90 $%s; zero %4.1f%%; under $2,250 %4.1f%%; $10,000+ %4.1f%%; $100,000+ %4.2f%%; $1M+ %4.2f%%; max $%s; eld/dis %3.0f%%\n",
+    lab, nrow(d), sum(d$over), 100 * weighted.mean(d$over, w), format(round(wq(d$a, w, .5)), big.mark = ","), format(round(wq(d$a, w, .75)), big.mark = ","), format(round(wq(d$a, w, .9)), big.mark = ","),
+    100 * weighted.mean(d$a <= 0, w), 100 * weighted.mean(d$a < 2250, w), 100 * weighted.mean(d$a >= 1e4, w), 100 * weighted.mean(d$a >= 1e5, w), 100 * weighted.mean(d$a >= 1e6, w),
+    format(round(max(d$a)), big.mark = ","), 100 * weighted.mean(d$eod, w))) }
+cat("\n== ALL households in the equation sample (BBCE states, pass federal income tests, not pure PA), Dec 2019 SIPP, FY2020 limits\n")
+row("reporters of SNAP", fifelse(Q$rpt, Q$w, 0))
+row("the 58% sample that matches USDA", mixr(0.577))
+row("eligible non-reporters (survey wt)", fifelse(Q$rpt, 0, Q$w))
+row("non-reporters as weighted in 58%", fifelse(Q$rpt, 0, Q$ws))
+W <- mixr(0.577); sh <- sum(W[!Q$rpt]) / sum(W)
+r1 <- Q[rpt == TRUE, weighted.mean(over, w)]; r2 <- Q[rpt == FALSE, weighted.mean(over, ws)]
+cat(sprintf("Mix: non-reporter share %.3f; over-limit rate reporters %.1f%%, non-reporters (selection wt) %.1f%%; mix %.1f%%; at 23%% non-reporters %.1f%%\n", sh, 100*r1, 100*r2, 100*((1-sh)*r1+sh*r2), 100*(.77*r1+.23*r2)))
+cat(sprintf("Share of over-limit households in the 58%% sample that are non-reporters: %.1f%%\n", 100 * sum(W[!Q$rpt & Q$over]) / sum(W[Q$over])))
 quit(save = "no")

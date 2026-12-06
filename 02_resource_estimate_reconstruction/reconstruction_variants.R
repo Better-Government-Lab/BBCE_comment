@@ -1,14 +1,14 @@
 # Could USDA's national resource figures have been reached another way?
-# Same eligibility, selection, and equation sample as usda_false_negative.R (the shared block of usda_state_gap.R). Varies, one at a time:
+# Same eligibility, selection, and equation sample as nonreporter_share_reproduces_usda.R (the shared block of state_estimates_check.R). Varies, one at a time:
 #   1. The year of the resource limits applied to the survey. The RIA's Scenario B and footnotes 78 and 94 name the FY2023 limits ($2,750; $4,250
 #      with an elderly or disabled member); the comment's reconstruction used the December 2019 limits ($2,250; $3,500).
 #   2. The resource measure: financial assets only; the federal vehicle rule in every state; plus annuities and other real estate; plus retirement accounts.
 #   3. The universes: units over the federal income limits in the fitting sample; QC households over the income limits, or pure PA, in the application.
 #   4. Whether the eight published figures single out a sample: each sample's equation shifted (constant only) so that it gives 11.5% of households.
-# Usage: Rscript usda_national_alternatives.R <same eight arguments as usda_state_gap.R; the eighth is the number of bootstrap draws>. To split the bootstrap across processes, set BOOT_CHUNK (added to the seed) and BOOT_RDS (path for the raw draws).
+# Usage: Rscript reconstruction_variants.R <same eight arguments as state_estimates_check.R; the eighth is the number of bootstrap draws>. To split the bootstrap across processes, set BOOT_CHUNK (added to the seed) and BOOT_RDS (path for the raw draws).
 suppressPackageStartupMessages(library(data.table))
 ARGS <- commandArgs(TRUE)
-src <- readLines("usda_state_gap.R"); stop_at <- grep("^wcor <- function", src)
+src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)
 invisible(capture.output(eval(parse(text = src[6:stop_at]))))
 a <- ARGS; REPS <- as.integer(a[8]); options(width = 250); CHUNK <- as.integer(Sys.getenv("BOOT_CHUNK", "0")); BOOT_RDS <- Sys.getenv("BOOT_RDS", "data/national_alternatives_boot.rds")
 
@@ -110,7 +110,7 @@ for (nm in names(DEF)[1:2]) { A <- DEF[[nm]]$a(Q); L <- DEF[[nm]]$l(Q); y <- A >
               sh(sprintf("%.1f%% non-reporters, reporters kept (no shift needed)", 100 * s1), Q, mixr(s1, Q), y))
   for (j in c("pers", "ben", "children", "elderly", "disabled", "earnings", "nochild")) set(S4, j = j, value = round(S4[[j]], 1))
   cat(sprintf("\n-- %s\n", nm)); print(S4) }
-cat("For comparison (usda_2019eq_output.txt): the 2019 equation with its constant raised to give 11.5% on FY2023 QC gives people 10.7, children 9.0, elderly 13.6, earnings 10.2.\n")
+cat("For comparison (apply_2019_ria_equation_output.txt): the 2019 equation with its constant raised to give 11.5% on FY2023 QC gives people 10.7, children 9.0, elderly 13.6, earnings 10.2.\n")
 
 # ================= 5. bootstrap
 if (REPS > 0) {

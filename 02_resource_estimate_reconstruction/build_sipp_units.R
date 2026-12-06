@@ -1,5 +1,5 @@
 # Build SNAP-unit and household files from December SIPP person records (2019, 2022, 2023, 2024)
-# Usage: Rscript usda_build.R <dir with sipp_dec_2022..2024.rds> <sipp_dec_2019.rds> <state_vehicle_rules.csv> <out.rds> <common.R>
+# Usage: Rscript build_sipp_units.R <dir with sipp_dec_2022..2024.rds> <sipp_dec_2019.rds> <state_vehicle_rules.csv> <out.rds> <common.R>
 suppressPackageStartupMessages(library(data.table))
 a <- commandArgs(TRUE); source(a[5])
 veh_rules <- fread(a[3], header = TRUE); veh_rules[, adult_cap := fcoalesce(as.numeric(adult_cap), Inf)]

@@ -1,5 +1,5 @@
 # Rebuild of USDA's resource model on the August 2009 SIPP (2008 panel, wave 4), the survey behind the 2019 RIA's equation.
-# Same steps as the December 2019 rebuild (usda_state_gap.R, lines 6-192): SNAP units, eligibility, participant selection matched to QC totals,
+# Same steps as the December 2019 rebuild (state_estimates_check.R, lines 6-192): SNAP units, eligibility, participant selection matched to QC totals,
 # a logistic equation for resources over the limit fit on selected units in BBCE states, applied to QC households.
 # What changes: the survey (2008 panel variables, built by usda_sipp2008_prep.R), August 2009 policy (FY2009), the QC months the selection
 # matches (April-September 2009, after the ARRA benefit increase), the BBCE states and limits (FY2009, from bbce_income.csv and bbce_asset.csv),
@@ -10,7 +10,7 @@
 # deductions and allotments are scaled from the 48-state values with FY2020 ratios; child support paid and the student rule are not modeled.
 # The equation is applied to FY2016 QC, to compare with the 2019 RIA (households 4.1, people 3.8, benefits 3.9, children 3.4, elderly 5.8,
 # disabled 1.3, earnings 3.9, no children 4.6), and to FY2023 QC, to compare with the December 2019 rebuild.
-# Usage: Rscript usda_rebuild_2009.R <sipp_aug_2009.rds> <state_vehicle_rules.csv> <usda_common.R> <qc_pub_fy2009.dta> <qc_pub_fy2016.dta> <qc_pub_fy2023.csv> <bbce_income.csv> <bbce_asset.csv>
+# Usage: Rscript rebuild_usda_model_aug2009.R <sipp_aug_2009.rds> <state_vehicle_rules.csv> <usda_common.R> <qc_pub_fy2009.dta> <qc_pub_fy2016.dta> <qc_pub_fy2023.csv> <bbce_income.csv> <bbce_asset.csv>
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); options(width = 220)
 num <- function(x) fcoalesce(as.numeric(x), 0)
@@ -55,7 +55,7 @@ p[, `:=`(TVEH1VAL = TCARVAL1, TVEH2VAL = TCARVAL2, TVEH3VAL = TCARVAL3, TVEH1DEB
          EVEH2OWNER1 = EA2OWN1, EVEH2OWNER2 = EA2OWN2, EVEH2OWNER3 = NA_integer_, EVEH3OWNER1 = EA3OWN1, EVEH3OWNER2 = EA3OWN2, EVEH3OWNER3 = NA_integer_,
          TVEH_NUM = pmin(num(EAUTONUM), 3), THVAL_VEH = num(TCARVAL1) + num(TCARVAL2) + num(TCARVAL3))]
 p[, hh_n := .N, by = hid]; p[, lowinc := sum(inc_i) / povm(.N, st[1]) <= 2.5, by = hid]; p[, u := runif(.N)]
-form_units <- function(pnum, age, fam, famref, sp, co, p1, p2, earn, lowinc, u) {            # as in usda_state_gap.R
+form_units <- function(pnum, age, fam, famref, sp, co, p1, p2, earn, lowinc, u) {            # as in state_estimates_check.R
   n <- length(pnum); unit <- famref; bad <- is.na(unit) | !(unit %in% pnum); if (any(bad)) unit[bad] <- ave(pnum, fam, FUN = min)[bad]
   if (n == 1L) return(unit)
   home <- unit; idx <- function(x) match(x, pnum)
@@ -148,7 +148,7 @@ cat(sprintf("Over the federal limit ($2,000 / $3,000): reporting units %.1f%%, e
 feat <- function(n, child, eld, dis, earn, ss, ssi, tanf, gp) data.table(size_b = factor(pmin(n, 5), levels = 1:5), child = child, eld = eld, dis = dis, earn = earn, ss = ss, ssi = ssi, tanf = tanf,
   inc_b = cut(gp, c(-Inf, 0, 50, 100, Inf), labels = c("0", "1-50", "51-100", "101+")))
 FORM0 <- y ~ size_b + child + eld + dis + earn + ss + ssi + tanf + inc_b
-G16 <- c(6, 10, 11, 12, 15, 24, 25, 26, 30, 32, 37, 38, 53, 55, 4, 9, 23, 33, 34, 41, 44, 50, 17, 27, 35, 48, 19, 42, 36, 1, 8, 13, 16, 21, 28, 31, 39, 40, 45, 54)   # FY2016 BBCE states, as in usda_2019eq.R
+G16 <- c(6, 10, 11, 12, 15, 24, 25, 26, 30, 32, 37, 38, 53, 55, 4, 9, 23, 33, 34, 41, 44, 50, 17, 27, 35, 48, 19, 42, 36, 1, 8, 13, 16, 21, 28, 31, 39, 40, 45, 54)   # FY2016 BBCE states, as in apply_2019_ria_equation.R
 q16 <- rdta(a[5], QV)[STATE <= 56]
 q16[, eod := FSNELDER > 0 | FSNDIS > 0]; q16[, inc_ok := fifelse(eod, fcoalesce(FSNETINC, 0) <= NETSCRN, FSGRINC <= GROSSCRN & fcoalesce(FSNETINC, 0) <= NETSCRN)]
 q16[, gross_pct := 100 * FSGRINC / (GROSSCRN / 1.3)]; q16[, exposed := (STATE %in% G16 & PURE_PA != 1 & inc_ok) %in% TRUE]

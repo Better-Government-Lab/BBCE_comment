@@ -1,6 +1,6 @@
 # Apply the asset ineligibility equation printed in USDA's 2019 BBCE impact analysis (docket FNS-2018-0037-0002, Appendix A,
 # "Table V.2. SNAP Asset Ineligibility Equation Coefficients, FY 2010", source August 2009 SIPP) to QC households.
-# Usage: Rscript usda_2019eq.R qc_pub_fy2016.csv qc_pub_fy2023.csv state_vehicle_rules.csv [eldgross]
+# Usage: Rscript apply_2019_ria_equation.R qc_pub_fy2016.csv qc_pub_fy2023.csv state_vehicle_rules.csv [eldgross]
 # The table prints odds ratios to three decimals. Two coefficients cannot be read from it: the constant (printed 0.000) and
 # age squared (printed 1.001, so the coefficient is anywhere from 0.0005 to 0.0015; at age 80 that is 3.2 to 9.6 in log odds).
 # Both are set here so FY2016 QC returns the 2019 analysis's figures; the other published figures are checks.

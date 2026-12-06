@@ -1,5 +1,5 @@
 # SIPP-reported SNAP units in December 2019 against FY2019 QC households.
-# Usage: Rscript usda_undercount.R sipp_units.rds qc_pub_fy2019.csv
+# Usage: Rscript sipp_snap_undercount.R sipp_units.rds qc_pub_fy2019.csv
 suppressMessages(library(data.table))
 a <- commandArgs(trailingOnly = TRUE)
 x <- readRDS(a[1])

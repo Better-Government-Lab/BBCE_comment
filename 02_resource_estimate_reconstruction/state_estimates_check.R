@@ -1,8 +1,8 @@
 # Why the sample that reproduces USDA's national resource figures does not reproduce its state table (RIA Appendix C).
-# Same eligibility, selection, and non-reporter sample as usda_false_negative.R (first part, unchanged, through the weights W0).
+# Same eligibility, selection, and non-reporter sample as nonreporter_share_reproduces_usda.R (first part, unchanged, through the weights W0).
 # Then: the state table, what USDA's state pattern varies with, and equations with state-level terms (vehicle rule, region, gross income limit).
-# Usage: Rscript usda_state_gap.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> 0
-# Variant: pass state_vehicle_rules_t88.csv and usda_common_t88.R to use the vehicle rules in the 2020 working paper's Table VIII.8 (output usda_state_gap_t88_output.txt).
+# Usage: Rscript state_estimates_check.R <sipp_dec_2019_rb.rds> <state_vehicle_rules.csv> <usda_common.R> <qc fy2020 csv> <qc fy2023 csv> <qc fy2019 csv> <ria.txt> 0
+# Variant: pass state_vehicle_rules_viii8.csv and usda_common_vehicle_rules_viii8.R to use the vehicle rules in the 2020 working paper's Table VIII.8 (output state_estimates_check_viii8_output.txt).
 suppressPackageStartupMessages(library(data.table)); set.seed(20261122)
 a <- commandArgs(TRUE); source(a[3]); REPS <- as.integer(a[8])
 OPT <- if (length(a) >= 9) strsplit(a[9], ",")[[1]] else c("ssfix", "medfull", "national")   # documented steps that can be switched off for comparison
@@ -166,7 +166,7 @@ MW <- c(17, 18, 26, 39, 55, 19, 20, 27, 29, 31, 38, 46); SO <- c(10, 11, 12, 13,
 reg <- function(s) factor(fifelse(s %in% NE, "NE", fifelse(s %in% MW, "MW", fifelse(s %in% SO, "S", "W"))), levels = c("NE", "MW", "S", "W"))
 vcls <- function(r) factor(fifelse(r == "all_excluded", "none", fifelse(r == "excess_each", "all", "some")), levels = c("none", "some", "all"))
 vcls4 <- function(r) factor(fifelse(r == "all_excluded", "none", fifelse(r == "excess_each", "federal", fifelse(r %in% c("one_hh", "ar_emp"), "one per unit", "per adult or larger"))), levels = c("none", "per adult or larger", "one per unit", "federal"))
-# general BBCE gross income limit, percent of poverty: December 2019 (working paper Table VIII.2) and FY2023 (as in usda_2019eq.R)
+# general BBCE gross income limit, percent of poverty: December 2019 (working paper Table VIII.2) and FY2023 (as in apply_2019_ria_equation.R)
 G19 <- c("1" = 130, "4" = 185, "9" = 185, "34" = 185, "41" = 185, "50" = 185, "6" = 200, "10" = 200, "11" = 200, "12" = 200, "15" = 200, "24" = 200, "32" = 200, "37" = 200, "53" = 200, "54" = 200, "55" = 200,
          "8" = 200, "25" = 200, "30" = 200, "38" = 200, "13" = 130, "16" = 130, "17" = 165, "18" = 130, "19" = 160, "21" = 130, "23" = 185, "26" = 200, "27" = 165, "35" = 165, "31" = 130, "33" = 185,
          "36" = 150, "39" = 130, "45" = 130, "40" = 130, "42" = 160, "44" = 185, "48" = 165)

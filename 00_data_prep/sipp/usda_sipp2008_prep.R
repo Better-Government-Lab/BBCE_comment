@@ -1,4 +1,4 @@
-# Build an August 2009 person file from the 2008 SIPP panel, wave 4 (core file and topical module 4), for usda_rebuild_2009.R.
+# Build an August 2009 person file from the 2008 SIPP panel, wave 4 (core file and topical module 4), for rebuild_usda_model_aug2009.R.
 # The 2019 RIA's resource equation was fit on August 2009 SIPP data (2019 RIA, Appendix A, Table V.2). August 2009 is a reference month for all four
 # wave 4 rotation groups. Topical module 4 holds assets and liabilities, vehicles, shelter and care costs, and medical spending.
 # Source files (Census Bureau, www2.census.gov/programs-surveys/sipp/data/datasets/2008/): w4/l08puw4.zip, w4/p08putm4.zip, l08puw1.sas, p08putm4.sas, w4/p08tm4d.txt.

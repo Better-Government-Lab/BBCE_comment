@@ -26,14 +26,14 @@
 # Needs, outside this repository:
 #   - bbce_rule_analysis.R, its SIPP December caches (data/sipp_dec_2022.rds,
 #     _2023, _2024) and state_vehicle_rules.csv, the last two in one folder
-#     (qc_analysis_file/sipp_assets/ in this repository),
-#   - qc_analysis_file/ as the working directory, for the additional_data/
+#     (00_qc_analysis_file/sipp_assets/ in this repository),
+#   - 00_qc_analysis_file/ as the working directory, for the additional_data/
 #     tables that script reads,
 #   - the analysis file reg_model_data.rds, built from the public QC files by
-#     qc_analysis_file/1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R
+#     00_qc_analysis_file/1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R
 #     (237,557 cases, FY2017-2019 and FY2022-2024).
 #
-#   cd qc_analysis_file
+#   cd 00_qc_analysis_file
 #   Rscript <this file> <bbce_rule_analysis.R> <folder with the caches> <reg_model_data.rds> <output folder>
 #
 # What the frame leaves out. It has the cases whose agency amounts could be

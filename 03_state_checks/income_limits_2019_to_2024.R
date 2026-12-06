@@ -3,8 +3,8 @@
 # Comment: Part 3, "The Income-Based Estimate Does Not Reflect State Policies Adopted Since 2019", and the Summary's 9.1 and 4.8 percent
 # (over_all for FY2024 and FY2019 in the first table printed).
 #   Rscript income_limits_2019_to_2024.R <all_years.rds> <bbce_income.csv>
-# all_years.rds is written by qc_analysis_file/1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R;
-# bbce_income.csv is in qc_analysis_file/additional_data/.
+# all_years.rds is written by 00_qc_analysis_file/1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R;
+# bbce_income.csv is in 00_qc_analysis_file/additional_data/.
 suppressMessages({library(dplyr);library(data.table)})
 args<-commandArgs(trailingOnly=TRUE)
 a<-readRDS(args[1])

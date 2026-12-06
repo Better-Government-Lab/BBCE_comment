@@ -2,7 +2,7 @@
 # Each draw: (a) resamples SIPP households (clusters: SSUID) and refits the asset model, the survey-error factor, the state adjustments and the
 # own-limit rates; (b) resamples QC cases within state and year; (c) recomputes the three caseload steps for every state.
 # A second set of draws holds the SIPP model fixed, to measure how much of a state's estimate is QC sampling noise.
-#   cd qc_analysis_file; Rscript 1_resample_caseload_effects.R <removal_by_year_states.R> <bbce_rule_analysis.R> <asset folder> <reg_model_data.rds> <out folder> <draws>
+#   cd 00_qc_analysis_file; Rscript 1_resample_caseload_effects.R <caseload_effects_by_year_states.R> <bbce_rule_analysis.R> <asset folder> <reg_model_data.rds> <out folder> <draws>
 A <- commandArgs(trailingOnly = TRUE); OUT <- A[5]; M <- as.integer(A[6])
 args <- c(A[2], A[3], A[4], tempdir())
 src0 <- readLines(A[1], warn = FALSE)

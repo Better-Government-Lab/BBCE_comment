@@ -7,19 +7,19 @@
 #   savings = current state share x FY2025 benefits x share of benefits the rule removes
 #   added   = 5 percentage points  x FY2025 benefits x (1 - share of benefits the rule removes)
 # The share of benefits the rule removes is the state's pooled FY2023-2024 estimate (households leaving on income plus
-# households leaving on assets, as shares of benefits) from removal_by_year_states.R.
+# households leaving on assets, as shares of benefits) from caseload_effects_by_year_states.R.
 #
 #   Rscript cost_share_savings_vs_costs.R
 # run from this folder. Reads removal_pooled_fy2023_2024_states.csv (this folder), cost_share_simulation/state_inputs.csv,
 # cost_share_simulation/caseload_point_estimates.csv, cost_share_simulation/fns_benefits_fy2025.csv and
-# ../qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv.
+# ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv.
 suppressMessages(library(data.table))
 share <- function(r) { r <- round(r, 2); 5 * ((r >= 6) + (r >= 8) + (r >= 10)) }   # section 10105 thresholds
 
 inp <- fread("cost_share_simulation/state_inputs.csv")
 pt  <- fread("cost_share_simulation/caseload_point_estimates.csv")
 ben <- fread("cost_share_simulation/fns_benefits_fy2025.csv")[, .(state, benefits = as.numeric(benefits_fy2025))]
-r25 <- fread("../qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv")[, .(state, r = as.numeric(payment_error_rate))]
+r25 <- fread("../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2025.csv")[, .(state, r = as.numeric(payment_error_rate))]
 pool <- fread("removal_pooled_fy2023_2024_states.csv")[, .(state, lost_pct = income_leavers_benefits_pct + asset_leavers_benefits_pct)]
 
 # Table C2: FY2025 official rate plus the estimated change (caseload steps plus asset-test errors), as in 2_simulate_cost_share.R

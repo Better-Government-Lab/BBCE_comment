@@ -114,4 +114,4 @@ err7 = mean absolute gap from USDA's seven other figures (people, benefits, five
 5:                   all eligible units at survey weight -0.06  12.3  13.4     11.9    12.6      3.0     12.1    11.3     387  1.16
 6:                 non-reporters only (selection weight) -0.42  12.8  14.2     13.4    11.3      3.4     13.0    10.5     410  0.33
 7: 65.2% non-reporters, reporters kept (no shift needed)  0.00  12.7  14.2     13.0    10.7      3.2     13.3    10.7     409  0.28
-For comparison (usda_2019eq_output.txt): the 2019 equation with its constant raised to give 11.5% on FY2023 QC gives people 10.7, children 9.0, elderly 13.6, earnings 10.2.
+For comparison (apply_2019_ria_equation_output.txt): the 2019 equation with its constant raised to give 11.5% on FY2023 QC gives people 10.7, children 9.0, elderly 13.6, earnings 10.2.

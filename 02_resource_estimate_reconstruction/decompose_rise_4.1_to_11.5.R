@@ -1,10 +1,10 @@
 # Split the newer-survey step (+5.0 points at 52% non-reporters) into the change in non-reporters' measured assets and the change in reporters'.
 # The equation is fit on pooled samples that take reporters from one survey and eligible non-reporters (weighted as the model picks them) from the other,
 # with reporters at 48% and non-reporters at 52% of the weight, and applied to FY2023 QC. Each household's over-limit status is against its own year's limit.
-# Both surveys use the same (broad) asset definition: August 2009 from data/rebuild_2009.rds (usda_rebuild_2009.R, broad run); December 2019 from usda_state_gap.R.
-# Usage: Rscript usda_survey_step_split.R <same eight arguments as usda_state_gap.R>
+# Both surveys use the same (broad) asset definition: August 2009 from data/rebuild_2009.rds (rebuild_usda_model_aug2009.R, broad run); December 2019 from state_estimates_check.R.
+# Usage: Rscript decompose_rise_4.1_to_11.5.R <same eight arguments as state_estimates_check.R>
 suppressPackageStartupMessages(library(data.table)); ARGS <- commandArgs(TRUE)
-src <- readLines("usda_state_gap.R"); stop_at <- grep("^wcor <- function", src)
+src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)
 invisible(capture.output(eval(parse(text = src[6:stop_at]))))
 Q19 <- Q; Q09 <- readRDS("data/rebuild_2009.rds")$Q
 part <- function(d, rep) { x <- d[rpt == rep]; x[, `:=`(y = as.numeric(fin + veh_c > lim), wt = if (rep) w else ws)]; x[, wt := wt / sum(wt)]

@@ -3,14 +3,14 @@
 # (from 1_resample_caseload_effects.R), and (4) the errors states would make in applying an asset test (the nine states that apply the
 # federal test, FY2022 and FY2023, weighted by benefits). It then compares each state's cost share with and without the rule.
 #   Rscript 2_simulate_cost_share.R <this folder>
-# Reads, besides the files in this folder: the outputs of removal_by_year_states.R in the folder above, the tables of
+# Reads, besides the files in this folder: the outputs of caseload_effects_by_year_states.R in the folder above, the tables of
 # snap_policy/analyses/bbce_asset_errors/ (results/ and inputs/), and the FNS payment error rate tables in
-# qc_analysis_file/additional_data/.
+# 00_qc_analysis_file/additional_data/.
 # Thresholds: 6, 8 and 10 percent; each is 5 percentage points of benefit costs (section 10105, Public Law 119-21).
 suppressMessages(library(data.table)); options(width = 220)
 OUT <- normalizePath(commandArgs(trailingOnly = TRUE)[1]); SE <- dirname(OUT); N <- 10000; SEED <- 20261130
 H <- paste0(file.path(SE, "snap_policy", "analyses", "bbce_asset_errors"), "/")       # tables written by bbce_asset_errors.R
-QC <- paste0(file.path(dirname(SE), "qc_analysis_file", "additional_data"), "/")     # FNS official payment error rates by state
+QC <- paste0(file.path(dirname(SE), "00_qc_analysis_file", "additional_data"), "/")     # FNS official payment error rates by state
 
 # ---- inputs
 rd <- function(y, f = sprintf("%sfns_payment_error_rates_fy%d.csv", QC, y)) { x <- fread(f); x <- x[, c(1, ncol(x)), with = FALSE]; setnames(x, c("state", "r")); x[, `:=`(y = y, r = as.numeric(r))][] }

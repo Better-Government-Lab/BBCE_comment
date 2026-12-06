@@ -12,7 +12,7 @@
 #   Rscript asset_test_errors.R
 # run from this folder. Reads removal_by_year_states_current_policy.csv and state_limit_bands.csv (this folder),
 # snap_policy/analyses/bbce_asset_errors/results/tab_removal_projection_by_state.csv and tab_resource_errors_by_asset_test.csv,
-# and ../qc_analysis_file/additional_data/fns_payment_error_rates_fy2023.csv and _fy2024.csv.
+# and ../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy2023.csv and _fy2024.csv.
 suppressMessages(library(data.table))
 S_SHARE <- 0.0766; FLAT <- 1.05
 RES <- "snap_policy/analyses/bbce_asset_errors/results"
@@ -24,7 +24,7 @@ st <- fread("removal_by_year_states_current_policy.csv")[!state %in% c("All stat
 st[, benefits := as.numeric(benefits)]
 
 one_year <- function(y) {
-  off <- fread(sprintf("../qc_analysis_file/additional_data/fns_payment_error_rates_fy%d.csv", y))[, .(state, o = as.numeric(payment_error_rate))]
+  off <- fread(sprintf("../00_qc_analysis_file/additional_data/fns_payment_error_rates_fy%d.csv", y))[, .(state, o = as.numeric(payment_error_rate))]
   d <- merge(merge(st[fiscal_year == y], off, by = "state"), proj, by = "state")
   d[, now := resource_share_now * o / 100]
   d[, `:=`(A = pmax(0, (o - now) * S_SHARE / (1 - S_SHARE) - now), B = pmax(0, FLAT - now))]

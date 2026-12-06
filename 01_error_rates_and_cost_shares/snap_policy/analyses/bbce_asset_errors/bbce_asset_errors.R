@@ -382,7 +382,7 @@ wr(lv2 %>% group_by(window) %>% summarise(state_years = n(), overpayment_rate = 
    "tab_removal_adoption_dollars_levels.csv")
 
 # (f) The estimate, measured on the snap_qc modelling frame ("the file").
-# inputs/removal_by_year.R applies the rule to the QC cases in the frame (reg_model_data.rds), which
+# inputs/caseload_effects_by_year.R applies the rule to the QC cases in the frame (reg_model_data.rds), which
 # holds the amounts the agency budgeted beside the amounts QC verified. For the BBCE states of a
 # year together, and for each state, it gives in points of the benefits of the frame's cases:
 #   now             the error rate now

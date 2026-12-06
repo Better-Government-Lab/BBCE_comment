@@ -1,5 +1,5 @@
 # What the QC file records about assets where an asset test applies, FY2023, against USDA's state totals.
-# Usage: Rscript qc_assets_check.R <qc fy2023 csv> <qc fy2019 csv> <ria.txt>
+# Usage: Rscript ria_state_table_check.R <qc fy2023 csv> <qc fy2019 csv> <ria.txt>
 suppressPackageStartupMessages(library(data.table)); a <- commandArgs(TRUE)
 cols <- c("STATE", "STATENAME", "FYWGT", "FSUSIZE", "FSNELDER", "FSNDIS", "FSGRINC", "FSNETINC", "FSBEN", "PURE_PA", "CAT_ELIG", "FSASSET", "LIQRESOR", "VEHICLEA", "GROSSCRN", "NETSCRN")
 rd <- function(f) { q <- fread(f, select = cols, showProgress = FALSE)[STATE <= 56]

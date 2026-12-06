@@ -1,11 +1,11 @@
 # Which fitting samples reproduce USDA's weighted figures with nothing tuned?
-# Same eligibility, selection, and equation sample as usda_false_negative.R (shared block of usda_state_gap.R). Each sample below uses either the
+# Same eligibility, selection, and equation sample as nonreporter_share_reproduces_usda.R (shared block of state_estimates_check.R). Each sample below uses either the
 # official SIPP weights (times the rebuilt model's selection probability where the model selects) or no weights; none has a free parameter.
 # The 58% and 65% samples, which scale the non-reporters to a set share, are shown for reference.
-# Usage: Rscript usda_weights_check.R <same eight arguments as usda_state_gap.R>
+# Usage: Rscript reconstruction_weighting_variants.R <same eight arguments as state_estimates_check.R>
 suppressPackageStartupMessages(library(data.table))
 ARGS <- commandArgs(TRUE)
-src <- readLines("usda_state_gap.R"); stop_at <- grep("^wcor <- function", src)
+src <- readLines("state_estimates_check.R"); stop_at <- grep("^wcor <- function", src)
 invisible(capture.output(eval(parse(text = src[6:stop_at]))))
 a <- ARGS; options(width = 250)
 Q[, lim23 := fifelse(eod, 4250, 2750)]
