@@ -30,7 +30,7 @@ The comment makes three kinds of estimates, and the code has a folder for each.
 | Folder | What it holds | When it runs |
 |---|---|---|
 | `00_qc_analysis_file/` | The build of the QC analysis file (`1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R` and `features.R`); the program-parameter tables it reads (`additional_data/`); and the folders for the raw QC files (`qc_data/`) and for the SIPP files the survey model reads (`sipp_assets/`). Copied from the `snap_qc` project (https://github.com/giannella/snap_qc). Several scripts in `01_` run with this folder as the working directory. | First |
-| `00_data_prep/` | `qc_to_csv.R`, which converts the QC files to the CSV form the reconstruction and state checks read, and `sipp/`, which extracts the survey records the reconstruction uses. | First |
+| `00_data_prep/` | `sipp/`, which extracts the survey records the reconstruction uses. | First |
 | `01_error_rates_and_cost_shares/` | Ben Molin's `bbce_rule_analysis.R` (the survey model, and the rule applied to fiscal year (FY) 2024 cases); the caseload scripts; the asset-test errors; the cost-share simulation (`cost_share_simulation/`); and `snap_policy/`, the part of the lab's SNAP policy analysis that measures resource errors from the QC annual reports and overpayment rates from the public files. | After `00_` |
 | `02_resource_estimate_reconstruction/` | The rebuild of the Department's model and its variants; the decomposition of the rise from 4.1 to 11.5 percent; the survey undercount; and the 2019 equation applied to FY2023 cases. Shared definitions are in `usda_common.R`, and inputs are in `inputs/`. | After `00_data_prep/`. Independent of `01_`, except that two scripts read SIPP caches written by `bbce_rule_analysis.R` |
 | `03_state_checks/` | Households over the federal income limits in states that raised their limits after FY2019, and the resource losses implied by the RIA's state table. | After `00_` |
@@ -45,7 +45,7 @@ Arrows show which script reads which script's output. Square brackets name what 
 ```
 DATA PREPARATION
   QC files (.sav, .dta) --> 00_qc_analysis_file/1_data_munging...R --> reg_model_data.rds, all_years.rds, final.rds
-  QC files (.sav, .dta) --> 00_data_prep/qc_to_csv.R --> qc_pub_fyYYYY.csv
+  QC files (CSV downloads: FY2016, 2019, 2020, 2023) --> read as downloaded by the reconstruction and state checks
   SIPP 2020 panel --> 00_data_prep/sipp/sipp2020_extract.R --> sipp_dec_2019.rds
                   --> 00_data_prep/sipp/usda_rb_extract.R --> sipp_dec_2019_rb.rds
   SIPP 2008 panel, wave 4 --> 00_data_prep/sipp/usda_sipp2008_prep.R --> sipp_aug_2009.rds
@@ -118,7 +118,7 @@ Some scripts run parts of other scripts, read as text. Do not change these parts
 
 | Data | Files | Where |
 |---|---|---|
-| SNAP QC public use files | `qc_pub_fy2003.dta` to `qc_pub_fy2016.dta`; `qc_pub_fy2017.sav` to `qc_pub_fy2024.sav`. The analysis file does not use FY2020 or FY2021; the reconstruction reads FY2020, its pre-pandemic months. | https://snapqcdata.net/datafiles. See the notes below the table for where to put each file. |
+| SNAP QC public use files | `qc_pub_fy2003.dta` to `qc_pub_fy2016.dta`; `qc_pub_fy2017.sav` to `qc_pub_fy2024.sav`; the CSV files for FY2016, 2019, 2020 and 2023 (`qcfy2016_csv.zip` and so on). The analysis file does not use FY2020 or FY2021; the reconstruction reads FY2020, its pre-pandemic months. | https://snapqcdata.net/datafiles. See the notes below the table for where to put each file. |
 | Survey of Income and Program Participation (SIPP), 2020 panel file | `pu2020.csv` (in `pu2020_csv.zip`); December 2019 is MONTHCODE 12 | https://www2.census.gov/programs-surveys/sipp/data/datasets/2020/ |
 | SIPP, 2023, 2024 and 2025 files | `pu2023.sas7bdat`, `pu2024.sas7bdat`, `pu2025.sas7bdat` (December 2022, 2023 and 2024) | https://www2.census.gov/programs-surveys/sipp/data/datasets/2023/ (and `/2024/`, `/2025/`). Put them in `00_qc_analysis_file/sipp_assets/`. |
 | SIPP 2008 panel, wave 4 | `w4/l08puw4.zip` (core), `w4/p08putm4.zip` (topical module 4), `l08puw1.sas`, `p08putm4.sas` | https://www2.census.gov/programs-surveys/sipp/data/datasets/2008/ |
@@ -131,9 +131,9 @@ Some scripts run parts of other scripts, read as text. Do not change these parts
 Where to put the QC files:
 
 - Put the FY2017-2024 `.sav` files in `00_qc_analysis_file/qc_data/`.
-- Convert the files the reconstruction and state checks read (FY2016, 2019, 2020 and 2023) to CSV with
-  `00_data_prep/qc_to_csv.R`. It adds the STATENAME column that FNS's CSV downloads carry, so the CSV downloads work as
-  well.
+- The reconstruction and state checks read the CSV files for FY2016, 2019, 2020 and 2023 as downloaded; they can be in
+  any folder. For FY2020, use the full-year file (`qcfy2020_csv.zip`), not the two period files; the scripts keep its
+  pre-pandemic months.
 - `rebuild_usda_model_aug2009.R` reads `qc_pub_fy2009.dta` and `qc_pub_fy2016.dta` directly.
 - `public_file_error_rates.R` reads `qc_data/` under `01_error_rates_and_cost_shares/snap_policy/`. Put the FY2017-2019
   and FY2022-2024 `.sav` files there. Put the FY2003-2016 `.dta` files either there or in a folder named by the
@@ -157,8 +157,7 @@ household IDs) and usmap (for the numeric state codes in `bbce_rule_analysis.R`)
    `Rscript 1_data_munging_and_raw_variable_reconstruction_for_using_public_qc_data.R`.
    It writes `all_years.rds`, `corrected.rds`, `final.rds` and `reg_model_data.rds` (237,557 cases, FY2017-2019 and
    FY2022-2024). The comment used the file built on November 9, 2026 (snap_qc commit 9d0ef22; sha256 beginning 08e0e825).
-2. **QC files as CSV, and survey extracts.** From any folder, run `Rscript 00_data_prep/qc_to_csv.R qc_pub_fy2016.dta
-   qc_pub_fy2019.sav qc_pub_fy2020.sav qc_pub_fy2023.sav`. Then run
+2. **Survey extracts.** From the repository root, run
    `Rscript 00_data_prep/sipp/sipp2020_extract.R pu2020.csv sipp_dec_2019.rds` and
    `Rscript 00_data_prep/sipp/usda_rb_extract.R pu2020.csv sipp_dec_2019.rds sipp_dec_2019_rb.rds`.
    For the August 2009 survey, cut the August 2009 core records from the wave 4 core file (RHCALMN and RHCALYR are in

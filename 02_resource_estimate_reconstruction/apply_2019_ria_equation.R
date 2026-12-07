@@ -2,7 +2,7 @@
 # 2009 SIPP) to QC households: FY2016, to check it against the 2019 RIA's figures, and FY2023, for Appendix B (4.4 percent).
 # Usage: cd 02_resource_estimate_reconstruction; Rscript apply_2019_ria_equation.R qc_pub_fy2016.csv qc_pub_fy2023.csv
 #   inputs/state_vehicle_rules.csv [eldgross]
-# Reads: the two QC files (CSV, from 00_data_prep/qc_to_csv.R or snapqcdata.net) and the state vehicle rules. The coefficients
+# Reads: the two QC files (CSV, as downloaded from snapqcdata.net) and the state vehicle rules. The coefficients
 #   are typed into this script.
 # Writes: prints to the console; saved as outputs/apply_2019_ria_equation_output.txt.
 # Note: two coefficients cannot be read from the printed table: the constant (printed 0.000) and age squared (printed 1.001, so
