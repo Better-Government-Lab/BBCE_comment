@@ -103,7 +103,9 @@ Three groups of files pass results between scripts, and their names are easy to 
 
   Run `caseload_effects_by_year_people.R` with an output folder of its own, so it does not overwrite either set.
 - **Files ending `_current_policy.csv`.** These apply state policy as it stands now: Idaho and Indiana out of BBCE, and
-  Louisiana at the federal asset limit. Table C1, Table C2 and the asset-test errors use them.
+  Louisiana at the federal asset limit. Table C1, Table C2 and the asset-test errors use them. The cost-share simulation
+  applies the same policy (Idaho and Indiana left out, no asset-test errors added for Louisiana); one version keeps FY2023-24
+  policy for comparison.
 - **`state_inputs.csv`** in `cost_share_simulation/`. An included table of each state's policy, its own asset limit, its
   resource share of error dollars, and the asset-test errors used in Table C2.
 
