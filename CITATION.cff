@@ -17,7 +17,7 @@ authors:
     affiliation: "Better Government Lab, Georgetown University and the University of Michigan"
 repository-code: "https://github.com/Better-Government-Lab/BBCE_comment"
 license: Apache-2.0
-version: "1.0"
+version: "1.0.1"
 date-released: "2026-12-06"
 keywords:
   - SNAP
