@@ -1,5 +1,9 @@
 # Code for the Better Government Lab comment on the proposed rule ending BBCE
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24917305.svg)](https://doi.org/10.5281/zenodo.24917305)
+
+Version 1.0, the code as used in the comment, is archived at https://doi.org/10.5281/zenodo.24917305.
+
 This repository holds the code behind the Better Government Lab's public comment on a proposed rule from the U.S.
 Department of Agriculture (the Department), "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility"
 (docket FNA-2026-0661), and on its Regulatory Impact Analysis (RIA). The rule would end broad-based categorical
