@@ -262,7 +262,8 @@ write.csv(bands, file.path(args[4], "state_limit_bands.csv"), row.names = FALSE)
 # state BBCE policies (USDA's BBCE charts and state sources). Idaho and Indiana are taken to have
 # ended BBCE, so the rule changes nothing there. Louisiana is taken to keep BBCE with an asset test at the federal
 # limit, so no household there leaves on assets; its income figures are left as measured. Indiana's change is in the
-# policy file (bbce_asset.csv); Idaho's and Louisiana's are not confirmed. Alaska and Arkansas adopted BBCE after
+# policy file (bbce_asset.csv). FNS's BBCE chart (last updated November 2026) confirms all three: it no longer lists Idaho
+# or Indiana, and it lists Louisiana with the SNAP asset limit. Alaska and Arkansas adopted BBCE after
 # these cases and cannot be measured on them.
 CUR_NO_BBCE <- c("Idaho", "Indiana"); CUR_FEDERAL_ASSET_TEST <- c("Louisiana")
 cur <- pool %>% mutate(off = state_name %in% CUR_NO_BBCE, sim_keep = sim_keep | off, sim_inelig_i = sim_inelig_i & !off,
