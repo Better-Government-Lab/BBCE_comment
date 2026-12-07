@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for the Better Government Lab's comment on the proposed rule ending broad-based categorical eligibility (docket FNA-2026-0661)"
+abstract: >-
+  Code behind the Better Government Lab's public comment on the U.S. Department of Agriculture's proposed rule
+  "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility" (docket FNA-2026-0661) and its
+  Regulatory Impact Analysis. It estimates the rule's effect on state payment error rates and benefit cost shares,
+  reconstructs the Department's estimate of households over the federal resource limit, and checks the analysis's
+  state figures, using public SNAP Quality Control files and the Survey of Income and Program Participation.
+authors:
+  - family-names: Giannella
+    given-names: Eric
+    affiliation: "Better Government Lab, Georgetown University and the University of Michigan"
+  - family-names: Molin
+    given-names: Ben
+    affiliation: "Better Government Lab, Georgetown University and the University of Michigan"
+repository-code: "https://github.com/Better-Government-Lab/BBCE_comment"
+license: Apache-2.0
+version: "1.0"
+date-released: "2026-12-06"
+keywords:
+  - SNAP
+  - broad-based categorical eligibility
+  - payment error rates
+  - regulatory impact analysis
+  - public comment
